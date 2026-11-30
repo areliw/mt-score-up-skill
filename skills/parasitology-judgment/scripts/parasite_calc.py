@@ -11,7 +11,7 @@ Subcommands
               digest's assumed value - the tool labels which one you used. --switch-above makes
               it remind you of the high-density counting rule.
   epg         Kato thick smear eggs per gram = eggs x 1000 / stool mass on the smear (mg)
-              (317331 §5.2: Kato = quantitative EPG survey; card FORK 1: counts, cannot speciate).
+              (317331 §5.2: Kato = quantitative EPG survey; card FORK 1: egg ID by shape, no protozoa).
               Template mass is an input (it differs by template).
   calibrate   ocular-micrometer factor: um per ocular division = stage divisions x um per stage
               division / ocular divisions (317331 §5.3: stage micrometer 0.01 mm = 10 um/div)
@@ -132,7 +132,7 @@ def main(argv=None):
         res = epg(a.eggs, a.smear_mg, a.smears)
         lines = ["eggs %g x 1000 / (%g mg x %d smear) = %.1f EPG  (factor %.2f per smear)"
                  % (a.eggs, a.smear_mg, a.smears, res["epg"], res["factor"]),
-                 "NOTE: Kato counts eggs; it cannot tell species apart (card FORK 1)."]
+                 "NOTE: Kato IDs helminth eggs by shape (look-alike eggs such as hookworm cannot be split); it misses protozoa; read hookworm within 30-60 min (eggs clear) (card FORK 1)."]
     elif a.cmd == "calibrate":
         f = calibrate(a.stage_div, a.ocular_div, a.um_per_stage_div)
         res = {"um_per_ocular_div": f}

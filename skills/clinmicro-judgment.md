@@ -4,7 +4,7 @@ title: ตัวช่วยตัดสินใจแล็บจุลชี�
 type: ADVISE
 needs: any
 author: "Phanuphong Tameesak - MT Score UP!"
-last_edited: 2026-10-08
+last_edited: 2026-12-01
 status: draft
 disclaimer: "Skill นี้เป็นตัวช่วย 'คิด' สำหรับการตัดสินใจในแล็บจุลชีววิทยาคลินิกเพื่อการศึกษา ไม่ตัดสินแทน และไม่ใช่คำสั่งวินิจฉัย/รักษา ทุกผลต้อง correlate กับ Gram stain + clinical + colony morphology และทำตาม SOP/QC ของห้องแล็บเสมอ ผู้นำไปใช้รับผิดชอบการตัดสินใจที่นำไปใช้จริง ความผิดพลาดในการรายงานเชื้อก่อโรค/ความไวต่อยา อาจกระทบความปลอดภัยของผู้ป่วยโดยตรง · ผู้สร้างไม่รับผิดต่อความเสียหายจากการนำไปใช้"
 ---
@@ -92,7 +92,7 @@ Urine colony count (loop 0.001 ml): ≥10⁵ CFU/ml pure/predominant = indicated
 - **Sterile fluid** (pleural/peritoneal/joint/CSF): เชื้อใดก็ significant → ลง BA/CA/MC + **thioglycollate (anaerobe, ดู 7 วัน)**; อย่ามองข้าม anaerobe ใน deep pus
 
 ### FORK 8 — Special-organism pathways (fungi · mycobacteria · zoonosis/Rickettsia)
-- **Fungi yeast-vs-mold:** KOH/calcofluor direct → SDA ± additive · ⚠️ **cycloheximide กด opportunistic mold (Aspergillus/Fusarium/Zygomycetes/Cryptococcus) + Nocardia** → ถ้าสงสัยพวกนี้ **อย่าใช้สื่อ cycloheximide จานเดียว** · Cryptococcus → CrAg เร็วกว่ารอเพาะ
+- **Fungi yeast-vs-mold:** KOH/calcofluor direct → SDA ± additive · ⚠️ **cycloheximide กด opportunistic mold (Aspergillus หลายชนิด/Fusarium/Zygomycetes/Cryptococcus)** · **Nocardia (แบคทีเรีย) ถูกกดโดย chloramphenicol** ที่ผสมใน Mycosel/Mycobiotic ไม่ใช่ cycloheximide → ถ้าสงสัยพวกนี้ **อย่าใช้สื่อ cycloheximide+chloramphenicol จานเดียว** (ลง SDA ธรรมดาคู่) · Cryptococcus → CrAg เร็วกว่ารอเพาะ
 - **Mycobacteria ladder:** ZN/auramine smear (sens ต่ำ 5,000–10,000/ml, **smear-neg ไม่ตัด TB**, แยก MTB/NTM ไม่ได้) → culture gold (MGIT 1–3wk เร็วกว่า LJ 6–8wk) → MTB-vs-NTM (niacin+/nitrate+/MPT64+) → DST/GeneXpert สำหรับ MDR
 - **Zoonosis/Rickettsia/Chlamydia:** serology+molecular เป็นหลัก, culture ทำไม่ได้/ต้อง BSL-3 → paired serology 4-fold + IFA + PCR · Weil-Felix = screening หยาบ ไม่ confirm · ⚠️ **Leptospira PCR ใช้ EDTA — ห้าม heparin** (heparin ยับยั้ง Taq); ส่วน *culture* heparin ได้/citrate-oxalate ฆ่าเชื้อ = คนละเหตุ · ผู้ป่วยหนัก ใช้ PCR/Giemsa buffy coat เร็วกว่ารอ serology
 
@@ -100,7 +100,7 @@ Urine colony count (loop 0.001 ml): ≥10⁵ CFU/ml pure/predominant = indicated
 - **Gram = triage อันดับ 1** กำหนด media/atmosphere/เดาเชื้อ/รายงาน direct ก่อน culture เสร็จ + บอกคุณภาพ specimen (squamous เยอะ=ปนน้ำลาย) + ชนิด WBC (PMN=bacterial · lympho=viral/TB)
 - ⚠️ **Gram misread:** over-decolorize (GP→ดู GN; colony เก่า decolorize ง่าย → ใช้ **fresh colony**) · under-decolorize (GN→ดู GP) · gram-variable (Gardnerella/Clostridium/เซลล์แก่) · stain precipitate ดูเป็น GPC → correlate รูปร่าง+culture, อย่ารายงานจาก smear ที่ control ไม่ผ่าน
 - **GPC fork:** catalase (Staph+/Strep−) → coagulase (aureus+/CoNS−; **slide=clumping 20วิ; ลบต้อง confirm tube 4ชม.**) → **novobiocin (S. saprophyticus = R)** · ⚠️ **catalase ห้ามทำบน blood agar** (RBC มี catalase → false+)
-- **GNB fork:** **oxidase แยกขั้ว** — ลบ = Enterobacterales (ferment glucose ทุกตัว) · บวก = Vibrio/Aeromonas (fermenter) หรือ NFGNB (Pseudomonas ox+ / Acinetobacter ox−) → lactose/TSI/IMViC/urease แยก genus
+- **GNB fork:** **oxidase แยกขั้ว** — ลบ = Enterobacterales (ferment glucose ทุกตัว) **หรือ** NFGNB ox− (Acinetobacter/Stenotrophomonas — TSI ไม่ ferment แยกจาก Enterobacterales) · บวก = Vibrio/Aeromonas (fermenter) หรือ NFGNB ox+ (Pseudomonas) → lactose/TSI/IMViC/urease แยก genus
 - **virulence → test:** **endotoxin (LPS) = เฉพาะ GNB** (ปล่อยตอนเซลล์แตก) · **exotoxin = จำเพาะ ตรวจตรงได้** (ELEK ของ diphtheria · Shiga toxin · C.diff toxin A/B · TSST-1) · capsule = target serotyping/วัคซีน
 
 ## กับดัก (Anti-patterns)
@@ -117,7 +117,7 @@ Urine colony count (loop 0.001 ml): ≥10⁵ CFU/ml pure/predominant = indicated
 10b. **AmpC inducible high-risk (IDSA 2023 core 3 ตัว: Enterobacter cloacae / Klebsiella aerogenes / Citrobacter freundii):** lab อาจรายงานไวต่อ 3rd-gen ceph ตอนแรก แต่เชื้อ **induce AmpC ขึ้นมา hydrolyze ceftriaxone ระหว่างรักษา** → flag เตือน "อย่าใช้ 3rd-gen ceph แม้ผล S" (ยาเชื่อถือได้ = cefepime/carbapenem) — ตรวจ phenotype ตรงไม่ได้ ต้องรู้จาก species. ⚠️ Hafnia alvei / Serratia / Morganella / Providencia / indole+ Proteus = หลักฐานจำกัด/**low-risk derepression (<5%) → รักษาตามผล AST จริง** (ceftriaxone ใช้ได้ถ้า S) อย่า over-flag.
 11. heparin ใน specimen PCR/Leptospira — heparin ยับยั้ง Taq (PCR fail) → PCR ใช้ **EDTA**; ส่วน citrate/oxalate ฆ่า Lepto เป็นเรื่อง *culture* (คนละ assay) → รู้ assay ปลายทางก่อนเลือก tube.
 12. เพาะ/รายงานหลังให้ ATB = no-growth ลวง — เก็บ culture ก่อนยาเสมอ · และอย่าตัด Cryptococcus เพราะ CSF cell count ปกติ → สั่ง CrAg/India ink เมื่อสงสัย.
-13. cycloheximide media จานเดียวกับที่สงสัย opportunistic mold — กด Aspergillus/Mucor/Cryptococcus/Nocardia → "no fungus" ลวงในผู้ป่วย immunocompromised.
+13. Mycosel (cycloheximide + chloramphenicol) จานเดียวกับที่สงสัย opportunistic mold/Nocardia — cycloheximide กด Aspergillus/Mucor/Cryptococcus · chloramphenicol กด Nocardia → "no fungus" ลวงในผู้ป่วย immunocompromised.
 14. anaerobe ด้วย swab + transport ธรรมดา/แช่เย็น = เชื้อตายก่อนถึงแล็บ → **aspirate (ไม่ใช่ swab) + anaerobic transport + ไม่แช่เย็น**; ฝี/แผลลึกต้องตั้ง anaerobe เสมอ.
 15. serology ไวรัส Flavivirus (dengue/JE/Zika) cross-react สูง → acute ใช้ **Ag/PCR (dengue NS1)**, IgG ต้อง paired; **enveloped virus ส่งเย็น/เปราะ** (RNA สลายง่าย).
 16. **CSU เก็บ C/S จากถุงเก็บปัสสาวะ (drainage bag)** — ฉี่ค้าง/โตเกินจริง → urine C/S บวกลวง; ที่ถูก = ดูดจาก sampling port หลัง clamp ให้ฉี่ใหม่คั่ง (ห้ามใช้ของจากถุงสำหรับ culture แม้เพิ่งเปลี่ยน).

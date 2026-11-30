@@ -4,7 +4,7 @@ title: ตัวช่วยตัดสินใจในแล็บปรส�
 type: ADVISE
 needs: any
 author: "Phanuphong Tameesak - MT Score UP!"
-last_edited: 2026-10-08
+last_edited: 2026-12-01
 status: draft
 disclaimer: "skill นี้ช่วย 'คิด' การตัดสินใจในแล็บปรสิตวิทยา เพื่อการศึกษา ไม่ใช่คำสั่งวินิจฉัย/รายงาน — ผลลบจาก stool/film ตัวอย่างเดียว 'ไม่ตัดโรคออก' การเลือก technique/stain/การตีความทุกครั้งต้องทำตาม SOP ของหน่วยงาน และยืนยันกับ MT ผู้รับผิดชอบ/แพทย์เสมอ · ผู้นำไปใช้รับผิดชอบการตัดสินใจที่นำไปใช้จริง · ผู้สร้างไม่รับผิดต่อความเสียหายจากการนำไปใช้"
 ---
@@ -50,7 +50,7 @@ disclaimer: "skill นี้ช่วย 'คิด' การตัดสิน
 | protozoan cyst + nematode egg ลอย | Zinc sulfate flotation (sp.gr.1.18–1.20) | |
 | roundworm/hookworm/whipworm egg | Brine/Willis flotation (1.20) | ลอย tapeworm/trematode/protozoa ไม่ได้ (egg หนัก/operculated จม) |
 | Cryptosporidium oocyst | Sheather's sugar (1.27) + modified acid-fast | |
-| นับความหนาแน่นไข่ (EPG) Ascaris/Trichuris/Opisthorchis | Kato / Kato-Katz thick smear (quantitative) | แยก species ไม่ได้ — แค่ count |
+| นับความหนาแน่นไข่ (EPG) Ascaris/Trichuris/Opisthorchis | Kato / Kato-Katz thick smear (quantitative) | บอกชนิดไข่ helminth ได้จากรูปร่าง (ไข่หน้าตาเหมือนกันแยกไม่ได้ เช่น hookworm) · **ไม่เห็น protozoa** · ไข่ hookworm ใสหายถ้าอ่านเกิน 30–60 นาที |
 
 Decision: คุณภาพ morphology (tropho สด) → direct · ความไว (egg/cyst น้อย) → formalin-ether · ปริมาณ/ระบาดวิทยา → Kato-Katz
 
@@ -95,7 +95,7 @@ Ag detection (Crypto/Giardia/Histolytica feces; Plasmodium/Wuchereria เลื�
 - misID — E. histolytica vs E. coli → histolytica: กิน RBC, karyosome centric, cyst ≤4 นิวเคลียส, chromatoid ปลายมน · coli: ไม่กิน RBC, karyosome eccentric, cyst ถึง 8 นิวเคลียส, ปลายแหลม. (histolytica vs dispar = PCR เท่านั้น)
 - Stain ผิด → ไม่เห็น oocyst/spore → HIV ท้องเสีย ต้องสั่ง modified acid-fast (+ mod.trichrome สำหรับ microsporidia)
 - เก็บ specimen ผิดเวลา → microfilaria กลางวัน, pinworm ในอุจจาระ, tropho ตรวจช้า = false-neg จาก timing
-- Artifact = parasite → pollen, plant cell, yeast, RBC/WBC, air bubble, starch, Charcot-Leyden → แยกด้วยขนาด/ผนัง/internal structure; วัด micrometer + ย้อม ก่อนรายงาน
+- Artifact = parasite → pollen, plant cell, yeast, RBC/WBC, air bubble, starch → แยกด้วยขนาด/ผนัง/internal structure; วัด micrometer + ย้อม ก่อนรายงาน · ⚠️ **Charcot-Leyden crystal ไม่ใช่ artifact** = ผลึกจาก eosinophil สลาย → **ต้องรายงาน** (หนุนพยาธิ/ภูมิแพ้ทางเดินอาหาร แม้ไม่เห็นตัวปรสิต)
 - Flotation ผิดชนิดงาน → Brine/Willis หา tapeworm/fluke egg = เจอศูนย์ (egg หนักเกินจะลอย) → sedimentation
 - specimen ปนเปื้อน → ปัสสาวะปน stool ทำลาย tropho · ดินปน = artifact → ปฏิเสธ/เก็บใหม่
 - ยาก่อนเก็บ → antacid/oil (งด 7–10 วัน), antibiotic (2–3 สัปดาห์), barium (3 สัปดาห์) บังเชื้อ → ถามประวัติยา

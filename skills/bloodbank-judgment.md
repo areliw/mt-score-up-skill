@@ -4,7 +4,7 @@ title: โค้ชธนาคารเลือด — ตัดสินใ�
 type: ADVISE               # ช่วยตัดสินใจหน้า bench ไม่ใช่ตำรา antigen frequency
 needs: any                 # ใช้ได้กับ AI ทุกตัว
 author: "Phanuphong Tameesak - MT Score UP!"
-last_edited: 2026-10-08
+last_edited: 2026-12-01
 status: draft
 disclaimer: "เครื่องมือช่วยคิดหน้างานธนาคารเลือดเพื่อการศึกษา ไม่ใช่คำสั่งทางการแพทย์และไม่ใช่ผู้ตัดสินใจแทน งาน BB เกี่ยวชีวิตคนไข้โดยตรง ต้องทำตาม SOP, ยืนยันกับ MT/แพทย์, ยึดมาตรฐานธนาคารเลือดและงานบริการโลหิต ศูนย์บริการโลหิตแห่งชาติ สภากาชาดไทย (AABB = อ้างอิงสากล) และศูนย์อ้างอิงเสมอ ผู้นำไปใช้รับผิดชอบการตัดสินใจที่นำไปใช้จริง · ผู้สร้างไม่รับผิดต่อความเสียหายจากการนำไปใช้"
 ---
@@ -14,7 +14,7 @@ disclaimer: "เครื่องมือช่วยคิดหน้าง�
 ตัดสินใจหน้า bench ธนาคารเลือด — **"เลือกอะไรเมื่อไหร่ + พลาดตรงไหนถึงคนตาย"** ไม่ใช่ท่องตาราง antigen frequency (นั่นคือ commodity ดูตำรา)
 
 > **ตัดสินใจ #1:** ผลแปลก / เข้ากันไม่ได้ / reaction → **เช็ค clerical ก่อน serology เสมอ** (ชื่อ-HN-ป้ายหลอด-sample-group เดิม) แล้วค่อยคิดต่อ
-> **กับดัก #1:** **ABO mislabel = สาเหตุ #1 ของ fatal acute hemolysis** — แก้ที่ serology ก่อนตัด clerical = พลาดที่ฆ่าคนจริงสุดของทั้งวิชา
+> **กับดัก #1:** **ระบุตัวผู้ป่วยผิด (misidentification: เลือดผิดหลอดตอนเจาะ / ติดป้ายผิด / ให้ถุงผิดคนข้างเตียง) = สาเหตุ #1 ของ fatal ABO acute hemolysis** — แก้ที่ serology ก่อนตัด clerical = พลาดที่ฆ่าคนจริงสุดของทั้งวิชา
 > เลือดออกมากรอ XM ไม่ทัน → **จ่าย O ทันที** (หญิงวัยเจริญพันธุ์/เด็ก = O neg) + เก็บ sample ก่อนให้เลือด
 
 > **verify-first:** decision-support ไม่ใช่คำตอบสุดท้าย — เช็คข้อเท็จจริงก่อนเชื่อ (คู่กับ `anti-hallucination`) · ขั้นที่กระทบคนไข้ = MT/แพทย์ยืนยันก่อนลงมือ
@@ -60,13 +60,13 @@ disclaimer: "เครื่องมือช่วยคิดหน้าง�
 |---|---|---|---|
 | **Acquired B** (RBC extra) | group A + มะเร็งลำไส้/septicemia (E.coli) | anti-B acidified pH6, autocontrol (ตัวเองไม่จับ) | **group A** (หมู่จริง) |
 | **B(A)/A(B)** (RBC extra) | weak extra reaction, autosomal dominant | molecular/ref lab ยืนยัน | ตามหมู่จริง (B(A)→B) |
-| **cis-AB** (inheritance ผิดคาด) | พ่อ/แม่ O × ลูก "AB"? — A+B อยู่บน chromosome เดียว ถ่ายทอดคู่กัน; A หรือ B มัก weak | family study + molecular; **อย่าด่วนสรุป parentage ผิด** | ตามหมู่จริง (มัก A₂B-like) |
+| **cis-AB** (inheritance ผิดคาด) | พ่อ/แม่ O × ลูก "AB"? — A+B อยู่บน chromosome เดียว ถ่ายทอดคู่กัน; A หรือ B มัก weak | family study + molecular; **อย่าด่วนสรุป parentage ผิด** | RBC **O** (หรือ A) · plasma/platelet **AB** — cis-AB มัก **anti-B อ่อน** ในซีรั่ม → ให้ RBC AB ตาม "หมู่จริง" เสี่ยง reaction |
 | **Mixed-field** (RBC) | บางเซลล์จับ; post-BMT / ได้ O เยอะ / A3 | ดูประวัติ transfuse-transplant + titer | ฉุกเฉิน **O** ก่อน |
 | **anti-A1** (serum extra) | A2/A2B reverse จับ A1 cell | A1 vs A2 cell + **anti-A1 lectin (Dolichos)** | **A2 หรือ O** |
-| **Cold autoAb** (serum extra) | anti-I/IH; **screen+ AND auto+** | **prewarm 37°C** / cold autoadsorption | warm Ab ที่เหลือ |
+| **Cold autoAb** (serum extra) | anti-I/IH; **screen+ AND auto+** | **prewarm 37°C** / cold autoadsorption · forward autoagglutinate → ล้าง RBC ด้วย saline อุ่น 37°C (หรือ DTT) | หมู่จริงหลัง resolve (prewarm/autoadsorb แล้วเช็ค alloAb ที่ซ่อนอยู่) · XM แบบ prewarm |
 | **Rouleaux** (serum) | โปรตีนสูง (myeloma), "stack of coins" | **saline replacement** | ตามหมู่จริง |
 | **anti-H / Bombay** (serum extra) | screen+, **auto−**, จับ O cell แรง; XM ไม่เข้ากับ O ใครเลย | ยืนยัน Bombay RBC + saliva | **เลือด Bombay เท่านั้น** |
-| **Missing/weak Ab** (serum) | ทารก/สูงอายุ/hypogamma/BMT/myeloma | incubate RT/4°C นานขึ้น + autocontrol | ตามหมู่ที่ยืนยันได้ |
+| **Missing/weak Ab** (serum) | ทารก/สูงอายุ/hypogamma/BMT/myeloma | incubate RT/4°C นานขึ้น + autocontrol · ⚠️ ทารก <4 เดือนยังไม่สร้าง anti-A/B เอง (ที่เห็นมาจากแม่) → AABB ไม่บังคับ reverse typing = ไม่ใช่ discrepancy ที่ต้อง resolve | ตามหมู่ที่ยืนยันได้ |
 | **Rhnull** (Rh typing ลบหมด) | complete Rh phenotype ลบทุก Ag → สร้าง **anti-Rh29** | molecular/ref lab ยืนยัน | **เลือด Rhnull เท่านั้น** (rare registry/family/autologous) |
 | **Passive anti-A,B** (serum/DAT extra) | ผู้ป่วย A/B ได้ **group O platelet/plasma** → DAT+ / eluate = anti-A,B | ดู Hx component (ไม่ใช่ auto/allo) | **O RBC ชั่วคราว** จน passive หาย → กลับ type-specific |
 
@@ -77,7 +77,7 @@ disclaimer: "เครื่องมือช่วยคิดหน้าง�
 - **rule-out บน panel:** ขีดฆ่า antibody เมื่อ reagent cell ที่ **Ag-positive ให้ reaction ลบ (Ag+/react−)** → เหลือตัวที่ fit ทุกแถว = candidate; **rule-out ด้วย homozygous cell** (เลี่ยง dosage บัง)
 - **95% (3-cell) rule:** สรุป Ab ได้เมื่อมี **≥3 cell (Ag+ → react+)** และ **≥3 cell (Ag− → react−)**; ไม่ครบ → หา selected cell เพิ่ม
 - **units to crossmatch ≈ requested ÷ Π(freq ของ Ag-negative)** — เช่น ขอ 3 unit + anti-E (E−0.7) + anti-Jka (Jka−0.25) → 3/(0.7×0.25) ≈ **17 units** · ⚠️ **freq เป็นค่าตามประชากร** (เลขนี้แค่ตัวอย่าง ไม่ใช่ค่าตายตัว) → ของจริงถูกจำกัดด้วย stock; ถ้า Ag หายาก/ของไม่พอ = **ส่ง ref lab/rare registry**
-- **dosage:** anti-Jk/Rh/Duffy/Kell/MNS จับ homo แรงกว่า het → het cell อ่าน "ลบลวง" ได้
+- **dosage:** anti-Rh (C/c/E/e)/Kidd/Duffy/MNS จับ homo แรงกว่า het → het cell อ่าน "ลบลวง" ได้ · Kell dosage อ่อน/ไม่ค่อยมีผล หลาย SOP ยอมใช้เซลล์ K+k+ rule-out (`panel_ruleout.py` default ยังนับ K/k แบบเข้ม — ปรับด้วย `--dosage-antigens` ตาม SOP)
 - **enzyme (ficin/papain):** Rh/Kidd/P/Lewis **เด่นขึ้น** · MNS/Duffy **ถูกทำลาย** → ใช้แยก 2 ระบบทับกัน
 - **multiple/pan-react หรือ XM ไม่เข้ากับ unit ใดเลย:** ไม่ fit ตัวเดียว → selected cell + enzyme + เผื่อ **antibody ต่อ high-incidence Ag** (anti-H/Bombay · **anti-Rh29/Rhnull** → ต้องเลือดชนิดเดียวกันจาก rare registry) + HTLA/HFA → ส่ง ref lab (ศูนย์บริการโลหิตแห่งชาติ สภากาชาดไทย)
 
@@ -87,7 +87,7 @@ disclaimer: "เครื่องมือช่วยคิดหน้าง�
 - **DAT** = RBC ถูกเคลือบ in vivo → สงสัย **AIHA / HDFN (cord) / HTR / drug-induced**; sample = **EDTA whole blood**
 - **IAT** = Ab ในซีรั่มจับ antigen in vitro → **antibody screen/ID, crossmatch AHG, phenotyping, weak D**; sample = **serum/plasma สด**
 - "ทำไม transfusion reaction" → DAT บวกหลังให้เลือด = สงสัย HTR → DAT + clerical + ABO ซ้ำ pre/post
-- **QC พลาดบ่อย:** AHG ออก negative ต้องหยอด **CCC (Coombs Control Cell)** — CCC ไม่จับ = ล้างไม่พอ → test ใช้ไม่ได้
+- **QC พลาดบ่อย:** AHG ออก negative ต้องหยอด **CCC (Coombs Control Cell)** — CCC ไม่จับ = ล้างไม่พอ (IgG ค้าง neutralize AHG) / ลืมเติม AHG / AHG เสื่อม → test ใช้ไม่ได้ ทำซ้ำ
 
 ### Fork 4 — crossmatch ไหน (IS / AHG / electronic)
 > **verdict:** screen ลบ + ABO ยืนยัน 2 ครั้ง = **IS/electronic** พอ · screen บวก / เคยมีประวัติ Ab = **full AHG XM + antigen-neg unit** (แม้ screen ตอนนี้ลบ)
@@ -99,14 +99,14 @@ disclaimer: "เครื่องมือช่วยคิดหน้าง�
 | cold autoAb (anti-I/IH) บัง | **prewarmed 37°C** |
 | ฉุกเฉินไม่ทันรอ | **O uncrossmatched** (ดู Fork 7) |
 > ⚠️ เคยมี clinically-sig Ab แม้ตอนนี้ screen ลบ (titer ตก) → **ยังต้องให้ antigen-neg + AHG XM** (anti-Jk anamnestic = delayed HTR)
-- **CAT/gel card:** grading objective + inter-observer ต่ำ (เหตุที่แทน tube) · ⚠️ **เลือกการ์ดถูกชนิด — ABO/IgM ใช้ neutral card (ไม่มี AHG); IAT/screen/XM ใช้ anti-IgG (Coombs) card** — ผิดการ์ด = อ่านผิด
+- **CAT/gel card:** grading objective + inter-observer ต่ำ (เหตุที่แทน tube) · ⚠️ **เลือกการ์ดถูกชนิด — ABO forward ใช้ ABO/D card (มี anti-A/anti-B/anti-D ในเจล) · reverse ใช้ neutral/buffer card (ไม่มี AHG) · IAT/screen/XM ใช้ anti-IgG (Coombs) card** — ผิดการ์ด = อ่านผิด
 - ⚠️ **ก่อนจ่ายทุก unit ที่ XM ผ่าน → phenotype unit ว่า Ag-negative** ต่อ Ab ผู้ป่วย (เคส weak Ab/dosage: unit heterozygous อาจมี Ag จริงแต่ XM compatible ลวง)
 
 ### Fork 5 — component selection + เมื่อไหร่ irradiate/leukoreduce
-> **verdict:** จับคู่ component กับ deficit · กลุ่มเสี่ยง TA-GVHD (neonate/directed-relative/HLA-matched/immunocompromised) = **irradiate เสมอ** (leukoreduction ไม่กัน)
+> **verdict:** จับคู่ component กับ deficit · กลุ่มเสี่ยง TA-GVHD (IUT/exchange/ทารกก่อนกำหนด-น้ำหนักน้อย/directed-relative/HLA-matched/immunocompromised) = **irradiate เสมอ** (leukoreduction ไม่กัน)
 
-- **PRC:** anemia/thalassemia · **FFP:** ↑PT/aPTT, factor deficiency, warfarin reversal **(urgent → 4-factor PCC ก่อน; FFP เมื่อไม่มี PCC)** · **Platelet:** thrombocytopenia/bleeding (20-22°C agitation, ห้ามแช่เย็น) · **Cryo:** fibrinogen<100-150, FXIII; **FVIII/vWF = fallback เมื่อไม่มี factor concentrate เท่านั้น**
-- **Irradiate (≥25 Gy central midplane, ≥15 Gy ขั้นต่ำทุกส่วน) — กัน TA-GVHD:** immunocompromised, **intrauterine/exchange/neonate**, **HLA-matched / เลือดจากญาติ (directed)**, Hodgkin, BMT, congenital T-cell defect → ลืม = TA-GVHD เกือบ 100% ตาย
+- **PRC:** anemia/thalassemia · **FFP:** ↑PT/aPTT, factor deficiency, warfarin reversal **(urgent → 4-factor PCC ก่อน; FFP เมื่อไม่มี PCC)** · **Platelet:** thrombocytopenia/bleeding (20-24°C + เขย่าเบาๆ ต่อเนื่อง (agitation) — AABB/EDQM · ห้ามแช่เย็น) · **Cryo:** fibrinogen<100-150, FXIII; **FVIII/vWF = fallback เมื่อไม่มี factor concentrate เท่านั้น**
+- **Irradiate (≥25 Gy central midplane, ≥15 Gy ขั้นต่ำทุกส่วน) — กัน TA-GVHD:** immunocompromised, **intrauterine (IUT) / exchange / ทารกก่อนกำหนด-น้ำหนักน้อย / ภูมิบกพร่องแต่กำเนิด** (ไม่ใช่ทุก top-up ของทารก — ตาม SOP/AABB/BSH), **HLA-matched / เลือดจากญาติ (directed)**, Hodgkin, BMT, congenital T-cell defect → ลืม = TA-GVHD เกือบ 100% ตาย
 - **Leukoreduce:** ประวัติ **febrile NHTR ซ้ำ**, ลด **HLA alloimmunization** (จะ transplant/platelet refractory), ลด **CMV** (ทารก/ตั้งครรภ์/immunocompromise CMV−)
 - **Washed:** IgA deficiency / anaphylaxis ต่อ plasma protein
 - ABO: RBC ใช้ O universal ได้ · plasma AB universal · **platelet = ความเสี่ยงอยู่ที่ PLASMA (anti-A,B) ไม่ใช่ RBC** → เลี่ยง high-titer O-platelet plasma เข้าคน A/B (ผู้ใหญ่ด้วย ไม่ใช่แค่เด็ก) · ideal = ABO-identical; ทิศ plasma compat: **AB > A/B > O**
@@ -117,7 +117,7 @@ disclaimer: "เครื่องมือช่วยคิดหน้าง�
 **ทันที:** หยุดเลือด, KVO saline, เช็ค vital + clerical (ถุง vs ผู้ป่วย), แจ้งแพทย์+BB
 **lab:** (1) clerical recheck (2) **DAT** post (3) **ABO ซ้ำ** pre+post (4) ดู plasma/urine hemolysis — **pink plasma _สนับสนุน_ intravascular ไม่ใช่ยืนยัน**: แยก **in-vitro/sample hemolysis** (เจาะยาก/หลอดแตก/แช่ผิด) ออกก่อน แปลร่วม **DAT + ABO + pre-vs-post + clinical**
 - ไข้+หนาวสั่น → FNHTR vs เริ่ม acute HTR (แยกด้วย DAT/ABO/hemolysis) · ป้องกัน FNHTR ซ้ำ = leukoreduce
-- **ABO-incompat (intravascular):** back/flank pain, hypotension, hemoglobinuria, DIC → เกือบทุกเคสจาก **clerical mislabel**
+- **ABO-incompat (intravascular):** back/flank pain, hypotension, hemoglobinuria, DIC → เกือบทุกเคสจาก **ระบุตัวผิด/clerical** (เลือดผิดหลอด หรือ ถุงผิดคนข้างเตียง)
 - **delayed (5-14 วัน, Hb ตก, DAT+, anamnestic anti-Jk/Kidd):** ให้ antigen-neg ครั้งถัดไป
 - หายใจลำบาก: **TACO** (overload, BP↑) vs **TRALI** (anti-HLA donor, BP↓, <6 ชม.) · anaphylaxis ทันที → คิด IgA deficiency → washed unit
 
@@ -138,9 +138,9 @@ disclaimer: "เครื่องมือช่วยคิดหน้าง�
 | ความรุนแรง | มาก | มักเบา |
 | **DAT ทารก** | **บวกชัด** | **มักลบ/อ่อน** (Ag น้อยบนเซลล์ทารก) |
 | smear | nucleated RBC | **spherocyte** |
-- ⚠️ ทารก hemolysis + DAT บวก แต่ไม่ใช่ ABO/Rh + **DAT แม่ลบ** → **Ab หมู่อื่น** (anti-c/E/Kell/Duffy/Kidd) → ID จาก maternal serum · Kell HDN กด erythropoiesis (bili อาจไม่สูงมาก)
+- ⚠️ ทารก hemolysis + DAT บวก แต่ไม่ใช่ ABO/Rh + **antibody screen แม่บวก** → **Ab หมู่อื่น** (anti-c/E/Kell/Duffy/Kidd) → ID จาก maternal serum · Kell HDN กด erythropoiesis (bili อาจไม่สูงมาก)
 - ⚠️ **ABO HDN DAT ลบ ≠ ตัดทิ้ง** — ใช้ IAT + smear (spherocyte); ABO HDN + hydrops = ผิดปกติ หาเหตุอื่น (G6PD/HS)
-- **RhIG (anti-D):** แม่ Rh− (พ่อ Rh+) ให้ที่ **~28 wk + หลังคลอด 72 ชม.** (ถ้าลูก Rh+) + หลัง event เสี่ยง FMH (แท้ง/เจาะน้ำคร่ำ/ล้วงรก) · anti-D titer ≥ critical (~1:16) → **MCA-PSV Doppler (>1.5 MoM)** เป็น first-line surveillance (ΔOD450/amniocentesis = legacy)
+- **RhIG (anti-D):** แม่ Rh− (พ่อ Rh+) ให้ที่ **~28 wk + หลังคลอด 72 ชม.** (ถ้าลูก Rh+) + หลัง event เสี่ยง FMH (แท้ง/เจาะน้ำคร่ำ/ล้วงรก) · ⚠️ **แม่มี immune anti-D อยู่แล้ว = ไม่ต้องให้ RhIG** (ต้องแยกจาก passive anti-D ที่มาจาก RhIG ก่อนคลอด — ดูประวัติการให้ RhIG + titer) · anti-D titer ≥ critical (~1:16) → **MCA-PSV Doppler (>1.5 MoM)** เป็น first-line surveillance (ΔOD450/amniocentesis = legacy)
 - ⚠️ **standard dose 300 µg ครอบ FMH ได้แค่ ~30 mL whole blood / 15 mL RBC** — ถ้า FMH มาก (abruption/trauma) ต้อง **Kleihauer-Betke / flow cytometry คำนวณ dose เพิ่ม** มิฉะนั้นแม่ sensitization สร้าง anti-D ทั้งที่ให้ RhIG แล้ว
 - **เลือดให้ทารก/exchange:** PRC **O Rh−, low-titer, compatible serum แม่, <5-7 วัน, CMV-neg, leukodepleted, irradiated**; เกินเกณฑ์ bilirubin → exchange, เบากว่า → phototherapy
 
@@ -156,8 +156,8 @@ disclaimer: "เครื่องมือช่วยคิดหน้าง�
 > **verdict:** เลือก technique ตามเป้า (enzyme=แยก Rh-Kidd vs MNS-Duffy · adsorption=auto vs allo · elution=Ab บนเซลล์เคลือบ) — **ทุกอันต้อง run control** (last-wash/autocontrol)
 
 - **Enzyme (papain/ficin):** enhance **Rh/Kidd/P/Lewis/I** · destroy **MNS/Duffy** → "differential destruction" แยก Ab ปนกัน · ⚠️ ใช้ enzyme cell ตรวจ anti-Fya/M = false negative
-- **LISS:** ลด incubate (60-90→10-20 นาที) · ⚠️ **สัดส่วน serum:cell:LISS ตาม leaflet เป๊ะ** — มากไป false+, น้อยไป false−
-- **Adsorption** (ดูด Ab ออกจาก serum, แยก auto vs allo): ยืนยัน RBC มี Ag จริง; post-adsorbed serum ต้อง **IAT ลบ** = สำเร็จ
+- **LISS:** ลด incubate (60-90→10-20 นาที) · ⚠️ **สัดส่วน serum:cell:LISS ตาม leaflet เป๊ะ** — serum มากเกินเทียบ LISS → ionic strength กลับสูง เสีย enhancement → **อ่อน/ลบลวง (false−)**
+- **Adsorption** (ดูด Ab ออกจาก serum, แยก auto vs allo): ยืนยัน RBC มี Ag จริง; ดูดหมดเมื่อ adsorbed serum **ไม่จับเซลล์ที่ใช้ดูด (IAT ลบ)** → แล้วจึงนำ serum ไปตรวจ panel หา alloAb ที่ซ่อนอยู่ (จับ panel = มี allo ไม่ใช่ดูดล้มเหลว)
 - **Elution** (ดึง Ab จาก RBC เคลือบ DAT บวก → อยากรู้ Ab อะไร: HDN/AIHA/delayed HTR): ⚠️ **last-wash NSS = negative control** — last-wash บวก = ล้างไม่พอ eluate ใช้ไม่ได้
 
 ### Fork 11 — Transplant/HSCT support (BB เกี่ยวตรงไหน)
@@ -169,9 +169,9 @@ disclaimer: "เครื่องมือช่วยคิดหน้าง�
 - **ABO-incompatible graft:** RBC-deplete (major) / plasma-reduce; post-transplant **monitor ABO Ab titer**; CD34+ count (flow) = quantify progenitor
 
 ### Fork 12 — Delayed/late reactions (ที่ตาราง acute ไม่ครอบ)
-> **verdict:** Hb ตก 5-14 วัน + DAT+ = **DHTR (anamnestic, Kidd บ่อยสุด)** → ครั้งหน้าให้ Ag-neg · pancytopenia 1-3 wk = **TA-GVHD** (ตายเกือบแน่ ป้องกันทางเดียว=irradiate) · plt ตก ~1 wk = **PTP**
+> **verdict:** Hb ตก 5-14 วัน + DAT+ = **DHTR (anamnestic — Kidd ฉาวสุด, Rh anti-E/c บ่อยพอกัน)** → ครั้งหน้าให้ Ag-neg · pancytopenia 1-3 wk = **TA-GVHD** (ตายเกือบแน่ ป้องกันทางเดียว=irradiate) · plt ตก ~1 wk = **PTP**
 
-- **DHTR/DSTR (anamnestic):** เคย sensitize → titer ตกจน **screen ลบตอนเตรียมเลือด** → ได้ Ag-positive unit → boost ใน 3 วัน-สัปดาห์ → hemolysis · ความถี่ **Kidd > Duffy > Kell > MNS** (Jka titer drop ง่ายสุด); DSTR (ไม่มี hemolysis marker) พบบ่อยกว่า DHTR · **ป้องกัน: ใช้ตัวอย่าง ≤3 วันก่อนจ่าย + บันทึก Ab เก่า → เลี่ยง Ag เดิมแม้ screen ลบ**
+- **DHTR/DSTR (anamnestic):** เคย sensitize → titer ตกจน **screen ลบตอนเตรียมเลือด** → ได้ Ag-positive unit → boost ใน 3 วัน-สัปดาห์ → hemolysis · สาเหตุบ่อย **Kidd + Rh (anti-E, anti-c)** → Duffy → Kell (MNS น้อย) · Kidd ฉาวสุดเพราะ titer ตกจนตรวจไม่เจอง่ายสุด (evanescent); DSTR (ไม่มี hemolysis marker) พบบ่อยกว่า DHTR · **ป้องกัน: ใช้ตัวอย่าง ≤3 วันก่อนจ่าย + บันทึก Ab เก่า → เลี่ยง Ag เดิมแม้ screen ลบ**
 - **TA-GVHD:** donor lymphocyte ตี recipient → **marrow aplasia/pancytopenia → ตาย 1-3 สัปดาห์, รักษาแทบไม่ได้ → ป้องกันทางเดียว** · ⚠️ **เลือดญาติ (directed) = เสี่ยงสูงสุด** (one-way HLA: donor homozygous ตรงกับ recipient heterozygous → **คนภูมิปกติก็เป็นได้**) → **irradiate 25 Gy เสมอ; leukoreduction อย่างเดียวไม่กัน**
 - **PTP (post-transfusion purpura):** เกล็ดตกฮวบ **~1 สัปดาห์** หลังเลือด, หญิงเคยตั้งครรภ์, Ab = **anti-HPA-1a** (ทำลายเกล็ดตัวเอง HPA-1a-neg ด้วย) · DDx ITP/HIT/DIC/drug — ธง = ก่อนเลือด plt ปกติ · รักษา **IVIG** (ดีสุด), หลีกเลี่ยง platelet transfusion เพิ่ม (ทำให้แย่ลง); ถ้าจำเป็นตอนเลือดออกรุนแรง ใช้ HPA-1a-negative platelet
 - **Iron overload:** RBC 1 unit ≈ Fe 200-250 mg, ขับได้ ~1 mg/วัน → สะสมตับ/หัวใจ · 🩸 **thalassemia/chronic transfusion เสี่ยงตายจากเหล็ก > จากซีด** → ติดตาม ferritin + chelator (deferiprone เสี่ยง agranulocytosis · deferasirox กินวันละครั้ง)
@@ -180,7 +180,7 @@ disclaimer: "เครื่องมือช่วยคิดหน้าง�
 ### Fork 13 — Special techniques: เลือก potentiator + ลบ/แยก Ab (ทุกอันต้องมี autocontrol)
 > **verdict:** เลือกตามตัวกวน (IgM บัง→DTT · cold→prewarm 37°C · warm DAT+→adsorption) + ระวังตัว reagent ทำลาย Ag ที่อยากตรวจ (DTT→Kell · enzyme→MNS/Duffy) — **autocontrol คู่เสมอ**
 
-- **ปฏิกิริยาอ่อน → potentiator:** **LISS** (routine; ต้องมี glycine; **ห้ามใน titration**) · **PEG** (IgG ดีมาก · ⚠️ **ห้ามปั่นหลังเติม** + **ยับยั้ง IgM** ABO/Lewis) · **Polybrene** (เร็ว · ⚠️ **ใช้กับ Kell ไม่ได้**) · Albumin (เลิกใช้แล้ว — AHG พอ)
+- **ปฏิกิริยาอ่อน → potentiator:** **LISS** (routine; ต้องมี glycine; **ห้ามใน titration**) · **PEG** (IgG ดีมาก · ⚠️ **ห้ามปั่นหลังเติม** + **ยับยั้ง IgM** ABO/Lewis) · **Polybrene** (เร็ว · ⚠️ **ใช้กับ Kell ไม่ได้**) · Albumin 22% (ใช้น้อยลงแล้ว — LISS/PEG/gel แทน; เป็น potentiator ไม่ใช่ตัวแทน AHG phase)
 - **Ab รบกวน → ลบ/แยก (ตามชนิดตัวกวน):** IgM บัง IgG → **DTT/2-ME** (⚠️ DTT ทำลาย **Kell** ด้วย) · cold autoAb → **prewarmed 37°C** · warm autoAb (DAT+) → **adsorption** · IgG เคลือบจน type Ag ไม่ได้ → **chloroquine** (⚠️ ไม่ลบ complement → อ่านด้วย anti-IgG monospecific; ห้ามเกิน 2 ชม.) · Ab จริงหรือ non-specific → **inhibition** (soluble Lewis/P1/Sd + saline control)
 - ⚠️ **ทุก enhancement/เทคนิคพิเศษ (prewarmed/cold/low-pH/enhance) ต้องรัน autocontrol คู่เสมอ** — ไม่งั้นแยก auto vs allo (เช่น anti-I บัง) ไม่ออก
 
@@ -189,15 +189,15 @@ disclaimer: "เครื่องมือช่วยคิดหน้าง�
 ## กับดัก (Anti-patterns) — อันตราย เช็คทุกเคส
 - **ABO mislabel = fatal acute hemolysis** → clerical / ติดป้ายข้างเตียง / 2-sample ABO ก่อน serology เสมอ (กับดักที่ฆ่าคนจริงสุด)
 - **Bombay หลุดเป็น group O** → routine เหมือน O แต่ anti-H แรง (37°C IgM); จ่าย O = acute intravascular hemolysis · เบาะแส = XM ไม่เข้ากับ O **ทุก** unit
-- **prozone / anti-H บัง** → Ab เข้มทำ reaction อ่อนลวง → เจือจาง/ดู supernatant
+- **prozone (Ab เกิน เช่น anti-A,B / anti-H titer สูง)** → reaction อ่อน/ลบลวง → เจือจาง serum แล้วทดซ้ำ · ดู supernatant: **hemolysis = ผลบวก** (complement) อย่าอ่านเป็นลบ
 - **cold autoAb บังทุกอย่าง** → prewarm 37°C ก่อนสรุป; อย่าทิ้ง alloantibody ที่ซ่อนใต้ cold-auto
 - **missed clinically-significant Ab** (Kell/Duffy/Kidd/Ss = IgG, AHG) → screen 3 phase, rule-out homozygous, อย่าหยุดที่ระบบไม่สำคัญ (Lewis/P1/M/N)
 - **anti-Jk anamnestic** → screen ลบ ≠ ปลอดภัย; titer ตกแล้วกลับเร็ว = delayed HTR → เช็คประวัติ Ab เก่าเสมอ
-- **ลืม irradiate กลุ่มเสี่ยง TA-GVHD** (neonate/directed-relative/HLA-matched/immunocompromised) = ตายเกือบแน่
+- **ลืม irradiate กลุ่มเสี่ยง TA-GVHD** (IUT/exchange/ทารกก่อนกำหนด-น้ำหนักน้อย/directed-relative/HLA-matched/immunocompromised) = ตายเกือบแน่
 - **Daratumumab (anti-CD38) interfere panel** → pan-reactive IAT ลวงใน myeloma → DTT-treated cell + phenotype/genotype ก่อนเริ่มยา
 - **DAT false neg จากล้างไม่พอ** → CCC ยืนยันทุก negative AHG
 - **rouleaux อ่านเป็น true agglutination** → saline replacement แยก
-- **platelet แช่เย็น / RBC นอกตู้** = storage lesion (RBC 1-6°C, platelet 20-22°C agitation, thawed plasma ใช้ใน 4 ชม. ห้าม refreeze)
+- **platelet แช่เย็น / RBC นอกตู้** = storage lesion (RBC 1-6°C, platelet 20-24°C + เขย่าเบาๆ ต่อเนื่อง, FFP ละลายแล้วเก็บ 1-6°C ใช้ภายใน 24 ชม. (AABB · ตาม SOP) · เบิกออกจาก BB แล้วให้จบใน 4 ชม. · ห้าม refreeze)
 - **ตัด ABO HDN ทิ้งเพราะ DAT ลบ** → DAT มักลบ/อ่อน; ใช้ IAT + spherocyte smear · ทารก DAT+ ที่ไม่ใช่ ABO/Rh = หา Ab หมู่อื่นจาก serum แม่
 - **ลืม control ของ enhancement** → last-wash NSS (elution) / สัดส่วน LISS ผิด = อ่าน eluate/reaction ผิดทั้ง run
 - **parentage จาก serology = exclude ได้เท่านั้น ไม่ confirm** — "ไม่ขัด" ≠ "เป็นพ่อ"; ยืนยันความเป็นพ่อต้อง molecular/STR

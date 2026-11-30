@@ -13,12 +13,12 @@
 | `anti-hallucination` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/anti-hallucination.md | 2026-10-08 |
 | `applied-microbiology-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/applied-microbiology-judgment.md | 2026-10-08 |
 | `blood-donor-component-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/blood-donor-component-judgment.md | 2026-10-08 |
-| `bloodbank-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/bloodbank-judgment.md | 2026-10-08 |
+| `bloodbank-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/bloodbank-judgment.md | 2026-12-01 |
 | `chemistry-interpretation-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/chemistry-interpretation-judgment.md | 2026-10-08 |
 | `choose-stat-test` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/choose-stat-test.md | 2026-06-04 |
 | `clinchem-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/clinchem-judgment.md | 2026-10-08 |
 | `clinical-correlation-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/clinical-correlation-judgment.md | 2026-10-08 |
-| `clinmicro-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/clinmicro-judgment.md | 2026-10-08 |
+| `clinmicro-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/clinmicro-judgment.md | 2026-12-01 |
 | `content-creator-copyright` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/content-creator-copyright.md | 2026-10-08 |
 | `content-creator-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/content-creator-judgment.md | 2026-06-04 |
 | `critical-appraisal-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/critical-appraisal-judgment.md | 2026-06-04 |
@@ -66,7 +66,7 @@
 | `never-lose-a-file` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/never-lose-a-file.md | 2026-10-08 |
 | `offload-to-automation` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/offload-to-automation.md | 2026-10-08 |
 | `optimization-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/optimization-judgment.md | 2026-10-08 |
-| `parasitology-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/parasitology-judgment.md | 2026-10-08 |
+| `parasitology-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/parasitology-judgment.md | 2026-12-01 |
 | `pathology-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/pathology-judgment.md | 2026-10-08 |
 | `pharmacology-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/pharmacology-judgment.md | 2026-10-08 |
 | `phi-data-handling` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/phi-data-handling.md | 2026-10-08 |

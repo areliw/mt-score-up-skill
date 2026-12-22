@@ -16,12 +16,28 @@ name: insights-leaderboard
 on:
   pull_request:
     paths:
+      - "README.md"
+      - "SKILL.md"
+      - ".github/workflows/insights.yml"
+      - "scripts/leaderboard.template.html.in"
+      - "scripts/build_triage.py"
+      - "scripts/ab_tier.py"
+      - "scripts/check_maturity_gate.py"
+      - "eval/ab-coverage.json"
       - "eval/_ab_slim.json"
       - "scripts/build_insights.py"
       - "skills/**"
   push:
     branches: [main]
     paths:
+      - "README.md"
+      - "SKILL.md"
+      - ".github/workflows/insights.yml"
+      - "scripts/leaderboard.template.html.in"
+      - "scripts/build_triage.py"
+      - "scripts/ab_tier.py"
+      - "scripts/check_maturity_gate.py"
+      - "eval/ab-coverage.json"
       - "eval/_ab_slim.json"
       - "scripts/build_insights.py"
       - "skills/**"
@@ -49,15 +65,9 @@ jobs:
             echo "insights in sync ✓"
           fi
 
-  deploy:
-    if: github.event_name != 'pull_request'
+  build:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -70,8 +80,18 @@ jobs:
           mkdir -p _site
           cp eval/leaderboard.html _site/index.html
           if [ -f eval/insights-data.json ]; then cp eval/insights-data.json _site/; fi
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

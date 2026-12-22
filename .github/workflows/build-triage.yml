@@ -8,12 +8,16 @@ name: check-triage-catalog
 on:
   pull_request:
     paths:
+      - "SKILL.md"
+      - ".github/workflows/build-triage.yml"
       - "skills/**"
       - "scripts/build_triage.py"
       - "prompts/triage.md"
   push:
     branches: [main]
     paths:
+      - "SKILL.md"
+      - ".github/workflows/build-triage.yml"
       - "skills/**"
       - "scripts/build_triage.py"
       - "prompts/triage.md"
@@ -30,21 +34,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Regenerate catalog — fail only on triage.md drift
+      - name: Regenerate and verify both routing files
         run: |
           python scripts/build_triage.py
-          # Gate ONLY prompts/triage.md — the routing-critical file, deterministic from
-          # frontmatter. skills/INDEX.md + dist/all-skills.md are regenerated convenience
-          # files whose byte output varies slightly by platform (Windows vs Linux runner);
-          # report their drift but do NOT fail the build. Regenerate them periodically.
-          if ! git diff --quiet -- prompts/triage.md; then
-            echo "::error::prompts/triage.md out of sync — run 'python scripts/build_triage.py' and commit prompts/triage.md."
-            git --no-pager diff -- prompts/triage.md
+          if ! git diff --quiet --ignore-cr-at-eol -- prompts/triage.md skills/INDEX.md; then
+            echo "::error::Routing files out of sync. Run python scripts/build_triage.py and commit the regenerated files."
+            git --no-pager diff --stat -- prompts/triage.md skills/INDEX.md
             exit 1
           fi
-          if ! git diff --quiet -- skills/INDEX.md dist/all-skills.md; then
-            echo "::warning::INDEX/bundle drifted (convenience files — not blocking)."
-            git --no-pager diff --stat -- skills/INDEX.md dist/all-skills.md
+          if ! git diff --quiet -- dist/all-skills.md; then
+            echo "::warning::Bundle drifted (convenience file, non-blocking)."
+            git --no-pager diff --stat -- dist/all-skills.md
           fi
           echo "triage routing catalog in sync ✓"
       - name: Overlap report (informational — does not fail build)

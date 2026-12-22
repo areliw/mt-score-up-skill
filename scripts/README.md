@@ -9,6 +9,7 @@
 | `recheck_standards.py` | CI: monthly check of current ISO editions on iso.org → refresh `STANDARDS.md` date stamps; flag a newer edition for human review (no silent edit). | ✅ (CI) |
 | `replace_personnel.py` | Swap personnel names across a rendered WI `.docx` (body + header/footer + tables). Writes a `.bak` backup; supports `--dry-run`. | ✅ |
 | `build_triage.py` | **Canonical catalog regen** — from skill frontmatter, rebuilds `prompts/triage.md` CATALOG, `skills/INDEX.md`, `dist/all-skills.md`. Run after **any** change under `skills/`. | ✅ canonical |
+| `build_insights.py` | Rebuilds the searchable Pages catalog and historical results from the README, skill files, evaluation records, registry and `leaderboard.template.html.in`. Run after changing any of these inputs. | ✅ canonical |
 | `validate_repo.py` | CI: frontmatter keys, canonical sections, internal markdown links across all skills. | ✅ (CI) |
 | `check_duplicates.py` | Advisory char-3gram Jaccard overlap report — flags merge/graft candidates (threshold 0.22). | advisory |
 | `ab_gate_check.py` | PR gate: changed skills must have an entry in `eval/_ab_slim.json`; warns if only `tier: manual`. See [`eval/AB-GATE.md`](../eval/AB-GATE.md). | CI gate (advisory) |

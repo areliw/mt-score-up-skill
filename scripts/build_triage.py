@@ -2,7 +2,7 @@
 """
 Auto-build the generated artifacts from the real skill files:
   1) the CATALOG block inside prompts/triage.md   (routing)
-  2) skills/INDEX.md                               (live raw-URL manifest = auto-sync)
+  2) skills/INDEX.md                               (routing table with raw URLs)
   3) dist/all-skills.md                            (ALL skills bundle, AI self-routes)
 
 All must stay in sync with skills/ so the router, the live links, and the bundle
@@ -16,6 +16,7 @@ from __future__ import annotations
 import re
 import sys
 from pathlib import Path
+from typing import NamedTuple
 
 if sys.platform == "win32":
     try:
@@ -84,13 +85,30 @@ def use_when(text: str) -> str:
     return joined[:170] + ("…" if len(joined) > 170 else "")
 
 
-def load_rows():
+class Card(NamedTuple):
+    name: str
+    intro: str
+    edited: str
+    triggers: str
+    title: str
+    needs: str
+    status: str
+
+
+def load_rows() -> list[Card]:
     rows = []
     for f in skill_files():
         t = f.read_text(encoding="utf-8")
-        rows.append((frontmatter_value(t, "skill") or f.stem, intro_line(t),
-                     frontmatter_value(t, "last_edited") or "—", use_when(t)))
-    rows.sort(key=lambda r: r[0])
+        name = frontmatter_value(t, "skill")
+        if name != f.stem or not re.fullmatch(r"[a-z0-9-]+", f.stem):
+            sys.exit(f"ERROR: {f.name}: skill must match the filename and be a valid slug")
+        rows.append(Card(
+            name, intro_line(t), frontmatter_value(t, "last_edited") or "—", use_when(t),
+            frontmatter_value(t, "title") or "—",
+            (frontmatter_value(t, "needs") or "—").split()[0],
+            (frontmatter_value(t, "status") or "—").split()[0],
+        ))
+    rows.sort(key=lambda r: r.name)
     return rows
 
 
@@ -109,7 +127,7 @@ def write_triage_catalog(rows) -> bool:
     def entry(n, d, u):
         line = f"- `{n}` — {d}" if d else f"- `{n}`"
         return line + (f"\n  ↳ ใช้เมื่อ: {u}" if u else "")
-    catalog = "\n".join(entry(n, d, u) for n, d, _e, u in rows)
+    catalog = "\n".join(entry(r.name, r.intro, r.triggers) for r in rows)
     doc = TRIAGE.read_text(encoding="utf-8")
     if START not in doc or END not in doc:
         sys.exit(f"ERROR: router file {TRIAGE} is missing CATALOG markers "
@@ -122,14 +140,17 @@ def write_index(rows) -> bool:
     lines = [
         "# Skill Index — live links (auto-generated · อย่าแก้มือ)",
         "",
-        "**โหลดสด (auto-sync):** บอก AI ที่ต่อเน็ตได้ว่า *“ดึง skill จาก URL นี้มาใช้”* → ได้เวอร์ชัน",
-        "ล่าสุดบน `main` ทุกครั้ง. **ก๊อปเนื้อไฟล์** = snapshot แช่แข็ง (เสถียร/cite ได้).",
-        "อยากได้ทุก skill ในไฟล์เดียว → [`dist/all-skills.md`](../dist/all-skills.md) (สำหรับ AI context ใหญ่).",
+        "เริ่มที่ [SKILL.md](../SKILL.md) แล้วเลือกบทตามโจทย์ เปิดไฟล์จริงจากลิงก์ในแถวก่อนใช้",
+        "ลิงก์ชี้ไปที่ `main` วันที่มาจาก `last_edited` ของแต่ละบท สำเนาที่โหลดไว้จะไม่อัปเดตเอง",
+        "สถานะ `draft` คือฉบับร่าง ส่วน `semi-stable` คือระดับการทดสอบภายในโครงการ ทั้งสองสถานะยังไม่ใช่การรับรองทางคลินิก",
         "",
-        "| skill | live URL (raw) | updated |",
-        "|---|---|---|",
+        "| skill | ใช้ทำอะไร | needs | status | updated | live URL (raw) |",
+        "|---|---|---|---|---|---|",
     ]
-    lines += [f"| `{n}` | {RAW}{n}.md | {edited} |" for n, _d, edited, _u in rows]
+    for card in rows:
+        title = card.title.replace("|", r"\|")
+        lines.append(f"| `{card.name}` | {title} | {card.needs} | {card.status} | "
+                     f"{card.edited} | {RAW}{card.name}.md |")
     return _write_if_changed(INDEX, "\n".join(lines) + "\n")
 
 

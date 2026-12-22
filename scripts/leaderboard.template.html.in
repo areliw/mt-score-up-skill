@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MT Score UP · คลังสกิลและผลทดสอบ</title>
+<style>
+:root{color-scheme:light;--paper:#f6f8f7;--ink:#163632;--muted:#536b68;--green:#006c58;--mint:#e4f4ed;--border:#dce5e0;--amber:#8b4709;--red:#ac4035;--bg:#fff;--sans:"Leelawadee UI","Noto Sans Thai",Tahoma,system-ui,sans-serif;--mono:"Cascadia Mono",Consolas,monospace}
+*{box-sizing:border-box}
+body,h1,h2,h3,p{margin:0}
+body{background:var(--paper);font:16px/1.6 var(--sans);color:var(--ink)}
+button,input,select{font:inherit;color:inherit}
+button,select,summary{cursor:pointer}
+button,a{touch-action:manipulation}
+button{border:0;background:none;padding:0}
+a{color:var(--green);text-underline-offset:3px}
+:focus-visible{outline:3px solid #1584b4;outline-offset:2px}
+.wrap{width:min(1130px,calc(100% - 88px));margin-inline:auto}
+nav{background:white;border-bottom:1px solid var(--border)}
+nav .wrap,.flex,.brand,.reading,.search,.controls,.listbar,.actions{display:flex;align-items:center}
+nav .wrap{height:72px;justify-content:space-between}
+.brand{gap:12px;font:750 21px/1.2 system-ui,sans-serif;letter-spacing:-.75px}
+.brand span{color:var(--green)}
+.mark{width:36px;height:36px}
+.reading{gap:8px;color:var(--green);font-size:14px;font-weight:650;min-height:44px}
+.reading:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:1fr minmax(380px,43%);gap:32px;align-items:center;padding:35px 0 30px}
+.eyebrow{color:var(--green);font-weight:700;font-size:13px;letter-spacing:.05em}
+h1{font-size:clamp(30px,3.2vw,42px);letter-spacing:-.025em;line-height:1.34;margin:5px 0 7px}
+.description{color:var(--muted);font-size:15px;max-width:520px}
+.chart{padding:21px 23px;background:#fff;border:1px solid var(--border);border-radius:16px}
+.chart .flex,.listbar{justify-content:space-between;gap:8px}
+.chart h2{font-size:15px}
+.mini{font-size:12px;color:var(--muted)}
+.rail{display:flex;gap:3px;height:10px;border-radius:5px;overflow:hidden;margin:15px 0 10px}
+.rail span,.dot{background:var(--tone)}
+[data-effect=up]{--tone:#108069;--fg:#006955;--wash:#e5f5ed}
+[data-effect=neutral]{--tone:#95a8b7;--fg:#495f70;--wash:#ecf1f6}
+[data-effect=backfire]{--tone:#d66550;--fg:#a33827;--wash:#fff0eb}
+#effects{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.effectFilter{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;column-gap:7px;min-height:44px;border-radius:7px;border:1px solid transparent;font-size:14px;color:var(--fg)}
+.effectFilter strong{font:650 20px system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%}
+.effectFilter:hover,.effectFilter[aria-pressed=true]{background:var(--wash)}
+.effectFilter[aria-pressed=true]{border-color:var(--fg)}
+.controls{gap:10px;flex-wrap:wrap}
+.search,.controls select,.staleBtn{background:var(--bg);border:1px solid #cddbd5;border-radius:10px;min-height:49px}
+.search{flex:1 1 300px;gap:10px;padding:0 14px;color:var(--muted)}
+.search:focus-within{box-shadow:0 0 0 2px var(--green)}
+.search input{outline:none;border:0;background:none;padding:10px 0;min-width:0;width:100%;color:var(--ink)}
+.search input::placeholder{color:#627774}
+.search svg{flex:none}
+.controls select,.staleBtn{font-weight:600;font-size:14px;padding:10px 14px}
+.controls select{max-width:100%}
+.staleBtn{color:var(--amber);display:inline-flex;align-items:center;gap:8px}
+.staleBtn span{background:#ffedcf;font:600 14px system-ui;padding:2px 8px;border-radius:6px}
+.staleBtn[aria-pressed=true],.staleBtn:hover{background:#fff2d9;border-color:#aa672a}
+.listbar{margin:20px 0 12px;flex-wrap:wrap;font-size:14px}
+.listbar .flex{gap:12px;flex-wrap:wrap}
+#total{font-size:16px;font-weight:650}
+#clear{color:var(--green);text-decoration:underline;text-underline-offset:3px;min-height:32px}
+#sort{border:0;color:var(--muted);background:transparent;min-height:34px}
+.panel{border:1px solid var(--border);border-radius:15px;overflow:hidden;background:white}
+.row{display:grid;grid-template-columns:minmax(240px,2fr) minmax(106px,.72fr) minmax(95px,.58fr) minmax(128px,.92fr) minmax(95px,.58fr) 18px;gap:16px;align-items:center;padding:16px 23px}
+.labels{color:var(--muted);font-size:13px;font-weight:600;background:#edf3f0;padding-block:12px}
+details{border-top:1px solid var(--border)}
+summary{list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:focus-visible{outline-offset:-3px}
+summary:hover,details[open] summary{background:#f5faf8}
+.name{display:block;font-size:16px;line-height:1.5;font-weight:700;overflow-wrap:anywhere}
+.slug{display:block;font:12px/1.65 var(--mono);color:var(--muted);overflow-wrap:anywhere;margin-top:3px}
+.status,.method{color:var(--muted);font-size:13px}
+.status b{font-weight:600;display:block;color:#294944}
+.warn{font-size:12px;font-weight:650;color:var(--amber);background:#fff0d9;padding:1px 7px;border-radius:5px;display:inline-block}
+.delta{display:grid;grid-template-columns:minmax(46px,1fr) 56px;align-items:center;gap:8px;font:600 14px var(--mono);text-align:right}
+.track{position:relative;height:6px;background:#edf1f0;border-radius:4px}
+.track:after{content:"";position:absolute;left:50%;top:-3px;width:1px;height:12px;background:#869c97}
+.track i{position:absolute;border-radius:3px;height:100%;background:var(--tone)}
+.pill{justify-self:start;display:inline-flex;align-items:center;gap:7px;white-space:nowrap;padding:4px 11px;font-size:13px;font-weight:650;background:var(--wash);color:var(--fg);border-radius:999px}
+.chev{width:9px;height:9px;justify-self:center;border:solid #51746c;border-width:0 1.7px 1.7px 0;transform:rotate(45deg) translate(-1px,-1px)}
+details[open] .chev{transform:rotate(225deg)}
+.explain{display:grid;grid-template-columns:1.2fr 1fr;gap:16px 32px;padding:7px 23px 22px;background:#f5faf8;color:#3e5854;font-size:14px;overflow-wrap:anywhere}
+.explain h3{font-size:14px;color:var(--ink);margin:3px 0}
+.explain p+p{margin-top:7px}
+.explain .warning{color:var(--amber);font-weight:600}
+.actions{gap:12px;flex-wrap:wrap;grid-column:1/-1}
+.primary,.secondary{font-weight:650;padding:9px 16px;border-radius:9px;min-height:43px;text-decoration:none;font-size:14px}
+.primary{color:white;background:var(--green)}
+.primary:hover{background:#005445}
+.secondary{border:1px solid #bdd1c9;color:var(--green);background:white}
+.linkField{width:100%;min-width:0;font:13px var(--mono);padding:8px}
+#empty{text-align:center;padding:50px 20px;color:var(--muted)}
+#empty p{margin-bottom:16px}
+footer{padding:24px 0 48px;font-size:13px;color:var(--muted)}
+dialog{max-width:min(540px,93vw);color:var(--ink);border:0;border-radius:20px;box-shadow:0 16px 65px #14332b36;padding:28px}
+dialog::backdrop{background:#122d2b6b}
+dialog h2{font-size:22px}
+dialog p{font-size:15px;margin:14px 0}
+dialog form{text-align:right}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%);white-space:nowrap}
+@media(max-width:970px){
+.wrap{width:calc(100% - 48px)}
+.hero{gap:18px;grid-template-columns:1fr 1fr}
+.row{grid-template-columns:minmax(175px,1.35fr) 94px 74px minmax(76px,1fr) 95px 14px;gap:10px;padding-inline:16px}
+.chart{padding:16px}
+.controls select,.staleBtn{padding:9px 10px}
+.search{flex-basis:210px}
+}
+@media(max-width:760px){
+.wrap{width:calc(100% - 32px)}
+nav .wrap{height:60px}.brand{font-size:18px;gap:9px}.mark{width:31px;height:31px}
+.hero{grid-template-columns:1fr;padding:21px 0 16px;gap:15px}
+h1{font-size:28px}.description{font-size:14px}
+.chart{padding:14px 15px 9px;border-radius:12px}
+.rail{margin:10px 0 4px}
+.effectFilter{font-size:13px;gap:4px}.effectFilter strong{font-size:17px}
+.controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+.search{grid-column:1/-1;min-height:44px}.controls select,.staleBtn{min-height:44px;font-size:14px;width:100%}
+.staleBtn{grid-column:1/-1;justify-content:center;min-height:42px}
+.listbar{margin:13px 0 9px}.listbar .flex{gap:8px}#total{font-size:14px}#sort,#clear{font-size:13px}
+.labels{display:none}
+details:first-of-type{border-top:0}
+.row{grid-template-columns:minmax(0,1fr) auto 12px;grid-template-areas:"name effect arrow" "name score arrow" "meta meta meta";column-gap:9px;row-gap:5px;padding:15px 14px}
+.identity{grid-area:name}.name{font-size:15px}.slug{font-size:11px}.pill{grid-area:effect;justify-self:end;font-size:12px;padding:3px 8px}
+.delta{grid-area:score;display:block;justify-self:end;font-size:13px}.delta:before{content:"Δ ";color:var(--muted)}
+.track{display:none}.chev{grid-area:arrow}
+.status{grid-area:meta;display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px}
+.status b{display:inline}.status b:before{content:"ระดับ ";font-weight:400}
+.method{display:none}
+.explain{grid-template-columns:1fr;font-size:14px;padding:0 14px 16px;gap:11px}
+.actions{gap:8px}.primary,.secondary{font-size:13px;padding:9px 12px}
+}
+@media(max-width:380px){.effectFilter .dot{display:none}.chart .mini{font-size:11px}.chart h2{font-size:14px}#effects{gap:3px}.effectFilter{font-size:12px}.effectFilter strong{font-size:16px}}
+.start{display:inline-block;margin-top:12px;color:#006c58;font-size:16px;font-weight:700;text-underline-offset:4px}
+</style>
+</head>
+<body>
+<nav aria-label="เมนูหลัก"><div class="wrap">
+<div class="brand"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true">
+<rect width="40" height="40" rx="12" fill="#006c58"/>
+<path d="M10 28V19M19 28V14M28 28V9" stroke="#f4fff2" stroke-width="4.6" stroke-linecap="round"/>
+<circle cx="10" cy="12" r="2.6" fill="#b5e584"/></svg><div>MT Score <span>UP</span></div></div>
+<button id="help" class="reading" aria-haspopup="dialog"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M10 9v5m0-9v2"/></svg>วิธีอ่านผล</button>
+</div></nav>
+<main class="wrap">
+<header class="hero">
+<div><p class="eyebrow">สำหรับนักเทคนิคการแพทย์</p>
+<h1>คลังสกิลและผลทดสอบ</h1>
+<p class="description">ค้นหาสกิลตามงานที่ทำ แล้วเปิดดูว่า AI ตอบโจทย์จำลองได้ต่างกันแค่ไหนเมื่อใช้สกิลนั้น</p>
+<a class="start" href="https://github.com/areliw/mt-score-up-skill#ให้-ai-ดึงสกิลจาก-github">นำสกิลไปใช้กับ AI ↗</a></div>
+<section aria-labelledby="chartHeading" class="chart">
+<div class="flex"><h2 id="chartHeading">ผล A/B รายสกิล</h2><span class="mini" id="inventory"></span></div>
+<div class="rail" id="bar" aria-hidden="true"></div>
+<div id="effects" role="group" aria-label="กรองตามผลทดสอบเดิม"></div>
+</section></header>
+<section aria-label="ค้นหาและกรองสกิล">
+<div class="controls">
+<label class="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15.5 15.5 5 5"/></svg>
+<span class="sr">ค้นหาสกิลจากชื่อหรืองานที่ทำ</span><input id="query" type="search" placeholder="ค้นหา เช่น ธนาคารเลือด สถิติ หรือ QC" autocomplete="off"></label>
+<select id="category" aria-label="หมวดงาน"><option value="">ทุกหมวดงาน</option></select>
+<select id="status" aria-label="ระดับการทบทวน"><option value="">ทุกสถานะ</option></select>
+<button type="button" id="retest" class="staleBtn" aria-pressed="false"><svg width="17" height="17" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a7.2 7.2 0 1 1 .6 7M3 2v5h5M10 6v4l3 2"/></svg>รอทดสอบใหม่ <span id="staleCount"></span></button>
+</div>
+<div class="listbar"><div class="flex"><span id="total" role="status"></span><button id="clear" hidden>ล้างตัวกรอง</button></div>
+<select id="sort" aria-label="เรียงลำดับ"><option value="name">เรียงตามชื่อ</option><option value="desc">ผลต่างมากไปน้อย</option><option value="asc">ผลต่างน้อยไปมาก</option></select></div>
+</section>
+<section class="panel" aria-label="รายการสกิล">
+<div class="row labels" aria-hidden="true"><span>สกิล</span><span>สถานะ</span><span>วิธีทดสอบ</span><span>ผลต่างคะแนน (Δ)</span><span>ผลเดิม</span><span></span></div>
+<div id="rows"></div>
+<div id="empty" hidden><p>ไม่พบสกิลที่ตรงกับคำค้นและตัวกรองนี้</p><button class="secondary" id="reset">ดูสกิลทั้งหมด</button></div>
+</section>
+<noscript>เปิด JavaScript เพื่อใช้งานตัวกรอง หรือเปิด<a href="https://github.com/areliw/mt-score-up-skill/blob/main/skills/INDEX.md">ดัชนีสกิลใน GitHub</a></noscript>
+<footer>ผลจากโจทย์จำลองเพื่อการศึกษา การใช้กับผู้ป่วยต้องอิง SOP และการประเมินของผู้ประกอบวิชาชีพ<br>
+<a href="https://github.com/areliw/mt-score-up-skill/blob/main/eval/_ab_slim.json" target="_blank" rel="noopener noreferrer">ข้อมูล A/B บน GitHub ↗</a> · <a href="https://github.com/areliw/mt-score-up-skill/blob/main/eval/METHOD.md" target="_blank" rel="noopener noreferrer">วิธีทดสอบ ↗</a></footer>
+</main>
+<dialog id="guide" aria-labelledby="titleHelp">
+<h2 id="titleHelp">วิธีอ่านผล</h2>
+<p><b>ผลต่างคะแนน (Δ)</b> คือคะแนนเมื่อใช้สกิล ลบด้วยคะแนนเมื่อไม่ใช้ ในโจทย์เดียวกัน คะแนนแต่ละฝั่งอยู่ในช่วง 0–5 ระบบปัดเศษคะแนนแต่ละฝั่งกับผลต่างแยกกัน จึงอาจต่างกันเล็กน้อยเมื่อคำนวณย้อนกลับ โจทย์ต่างกันจึงใช้จัดอันดับคุณภาพข้ามสกิลไม่ได้</p>
+<p><b>ผลเดิม</b> ใช้ป้ายกำกับของการทดสอบรอบนั้น ผลบวกรวม lift และ rescued ผลไม่ชัดอาจมีผลต่างเล็กน้อยทั้งบวกและลบ กดที่กลุ่มผลด้านบนเพื่อกรองรายการได้</p>
+<p><b>วิธีทดสอบ</b> เลือกผลระดับ full ก่อน screen และ manual ถ้าระดับเท่ากันใช้แถวหลังสุด รุ่นเก่าไม่มีจำนวนรอบระบุไว้ ส่วนผล manual ใช้สำรวจเท่านั้น</p>
+<p><b>สถานะ</b> ร่าง (draft) ต้องตรวจทานเอง ระดับ semi-stable ผ่านเกณฑ์ภายใน และระดับ stable ต้องมีผู้เชี่ยวชาญลงนาม ทั้งหมดนี้ยังต้องประเมินแยกก่อนใช้จริง</p>
+<p><b>รอทดสอบใหม่</b> หมายถึงเนื้อหาเปลี่ยนจากทะเบียนเดิม ส่วนการตรงกับทะเบียนเก่าอย่างเดียวก็ยังยืนยันไม่ได้ว่าใช้ข้อความใดขณะทดสอบ</p>
+<form method="dialog"><button class="primary">ปิด</button></form>
+</dialog>
+<script type="application/json" id="report">__REPORT_JSON__</script>
+<script>
+"use strict";
+const report = JSON.parse(document.getElementById("report").textContent);
+const el = id => document.getElementById(id);
+const labels = {up:"ผลบวก", neutral:"ไม่ชัด", backfire:"ผลลบ"};
+const statusNames = {draft:"ร่าง", "semi-stable":"ทบทวนภายใน", stable:"ลงนามแล้ว"};
+const methods = {legacy:"รุ่นเก่า", x3:"×3 รอบ", x5:"×5 รอบ", manual:"Manual", screen:"คัดกรอง"};
+const group = row => ["lift","rescued"].includes(row.effect) ? "up" : row.effect;
+const fmt = n => (n>0 ? "+" : "") + n.toFixed(2).replace("-","−");
+const selected = {effect:"", stale:false};
+const norm = str => str.toLocaleLowerCase("th").normalize("NFC").replace(/[-_/]/g," ");
+const collate = new Intl.Collator("th");
+const pool = report.items.map(row=>({
+  ...row,
+  words:norm([row.slug,row.label,row.title,row.use_when,row.search_terms,report.categories[row.cat],row.status,row.method].join(" "))
+}));
+const $q = el("query"), $cat = el("category"), $status = el("status"), $sort = el("sort");
+function node(tag,cls="",text=""){
+  const part = document.createElement(tag);
+  if(cls) part.className=cls;
+  part.textContent=text;
+  return part;
+}
+function optionList(select, map, field){
+  for (const [key,name] of Object.entries(map)) {
+    const n=pool.filter(row=>row[field]===key).length;
+    if(n) select.add(new Option(name+" ("+n+")",key));
+  }
+}
+optionList($cat,report.categories,"cat");
+optionList($status,statusNames,"status");
+el("inventory").textContent=report.n+" สกิล จาก "+report.record_count+" บันทึก";
+el("staleCount").textContent=pool.filter(row=>row.stale).length;
+for (const [key,name] of Object.entries(labels)){
+  const count=pool.filter(row=>group(row)===key).length;
+  const band=node("span");
+  band.style.flexGrow=count;
+  band.dataset.effect=key;
+  el("bar").append(band);
+  const btn=node("button","effectFilter");
+  btn.dataset.effect=key;
+  btn.append(node("span","dot"),node("span","",name),node("strong","",count));
+  btn.addEventListener("click",()=>{ selected.effect = selected.effect===key ? "" : key; render(); });
+  el("effects").append(btn);
+}
+function explain(row){
+  const content=node("div","explain");
+  const use=node("div");
+  const source=node("div");
+  use.append(node("h3","","ใช้เมื่อ"),node("p","",row.use_when || "ดูขอบเขตและวิธีใช้ในไฟล์สกิล"));
+  const scored=Number.isFinite(row.without)&&Number.isFinite(row.with)&&!row.synthetic;
+  source.append(node("h3","",methods[row.method]+" · "+row.status+" · "+row.effect),
+    node("p","",scored ? "ไม่ใช้สกิล "+row.without+" คะแนน · ใช้สกิล "+row.with+" คะแนน" :
+      "แสดงเฉพาะผลต่าง เนื่องจากไม่มีคะแนนแยกฝั่งที่ยืนยันได้"));
+  if(scored && Math.abs(row.with-row.without-row.delta)>0.001)
+    source.append(node("p","mini","คะแนนแต่ละฝั่งกับผลต่างปัดเศษแยกกัน"));
+  if(row.stale) source.append(node("p","warning","เนื้อหาเปลี่ยนแล้ว คะแนนนี้เป็นผลของฉบับก่อน ต้องทดสอบใหม่"));
+  else source.append(node("p","","เนื้อหาตรงกับทะเบียนที่บันทึกไว้"));
+  if(row.method==="manual") source.append(node("p","warning","ผลสำรวจเบื้องต้น ใช้เลื่อนสถานะไม่ได้"));
+  if(row.lab) use.append(node("p","warning","สำหรับฝึกคิด ตรวจ SOP และทบทวนกับผู้รับผิดชอบก่อนใช้จริง"));
+  const actions=node("div","actions");
+  const link=node("a","primary","เปิดสกิลบน GitHub ↗");
+  link.href="https://github.com/areliw/mt-score-up-skill/blob/main/skills/"+encodeURIComponent(row.slug)+".md";
+  link.target="_blank"; link.rel="noopener noreferrer";
+  const copy=node("button","secondary","คัดลอกลิงก์ไฟล์");
+  const feedback=node("span","mini");
+  feedback.setAttribute("role","status");
+  const url="https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/"+encodeURIComponent(row.slug)+".md";
+  copy.addEventListener("click",async()=>{
+    try{
+      await navigator.clipboard.writeText(url);
+      feedback.textContent="คัดลอกลิงก์แล้ว";
+    }catch{
+      feedback.textContent="เลือกข้อความแล้วคัดลอกลิงก์ได้เลย";
+      const input=actions.querySelector("input")||node("input","linkField");
+      input.value=url; input.readOnly=true;
+      input.setAttribute("aria-label","ลิงก์ไฟล์สกิล");
+      actions.append(input); input.focus(); input.select();
+    }
+  });
+  actions.append(link,copy,feedback);
+  content.append(use,source,actions);
+  return content;
+}
+function card(row){
+  const details=node("details");
+  details.id=row.slug;
+  const head=node("summary","row");
+  const info=node("span","identity");
+  info.append(node("span","name",row.label),node("span","slug",row.slug));
+  const status=node("span","status");
+  status.append(node("b","",statusNames[row.status]));
+  status.append(node("span","",report.categories[row.cat]));
+  if(row.stale) status.append(node("span","warn","รอทดสอบใหม่"));
+  const delta=node("span","delta");
+  const bar=node("span","track");
+  const fill=node("i");
+  fill.style.width=Math.min(50,Math.abs(row.delta)*10)+"%";
+  fill.style.left=(50+Math.min(0,row.delta)*10)+"%";
+  bar.append(fill);
+  delta.append(bar,node("span","",fmt(row.delta)));
+  const effect=group(row);
+  head.dataset.effect=effect;
+  const badge=node("span","pill");
+  badge.append(node("span","dot"),node("span","",labels[effect]));
+  head.append(info,status,node("span","method",methods[row.method]),delta,badge,node("span","chev"));
+  details.append(head);
+  details.addEventListener("toggle",()=>{
+    if(details.open && details.children.length===1) details.append(explain(row));
+  });
+  return details;
+}
+function render(){
+  const terms=norm($q.value).trim().split(/\s+/);
+  const filtered=pool.filter(row=>
+    (!$cat.value || row.cat===$cat.value) && (!$status.value || row.status===$status.value) &&
+    (!selected.stale || row.stale) && (!selected.effect || group(row)===selected.effect) &&
+    terms.every(term=>row.words.includes(term)));
+  const order=({desc:-1,asc:1})[$sort.value]||0;
+  filtered.sort((a,b)=>order*(a.delta-b.delta) || collate.compare(a.label,b.label));
+  for(const btn of el("effects").children) btn.setAttribute("aria-pressed",String(btn.dataset.effect===selected.effect));
+  el("retest").setAttribute("aria-pressed",String(selected.stale));
+  el("clear").hidden=!($q.value||$status.value||$cat.value||selected.stale||selected.effect);
+  el("total").textContent=filtered.length===pool.length ? "ทั้งหมด "+pool.length+" สกิล" :
+    "พบ "+filtered.length+" จาก "+pool.length+" สกิล";
+  el("empty").hidden=filtered.length>0;
+  el("rows").replaceChildren(...filtered.map(card));
+}
+function reset(){
+  $q.value=$cat.value=$status.value=selected.effect="";
+  $sort.value="name"; selected.stale=false; render(); $q.focus();
+}
+el("help").addEventListener("click",()=>el("guide").showModal());
+el("retest").addEventListener("click",()=>{ selected.stale=!selected.stale; render(); });
+el("clear").addEventListener("click",reset);
+el("reset").addEventListener("click",reset);
+$q.addEventListener("input",render);
+for(const field of [$cat,$status,$sort]) field.addEventListener("change",render);
+render();
+if (location.hash.length > 1) {
+  const match=el(location.hash.slice(1));
+  if (match?.tagName==="DETAILS") { match.open=true; match.scrollIntoView(); }
+}
+</script>
+</body>
+</html>

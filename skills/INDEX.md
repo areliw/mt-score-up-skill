@@ -1,104 +1,104 @@
 # Skill Index — live links (auto-generated · อย่าแก้มือ)
 
-**โหลดสด (auto-sync):** บอก AI ที่ต่อเน็ตได้ว่า *“ดึง skill จาก URL นี้มาใช้”* → ได้เวอร์ชัน
-ล่าสุดบน `main` ทุกครั้ง. **ก๊อปเนื้อไฟล์** = snapshot แช่แข็ง (เสถียร/cite ได้).
-อยากได้ทุก skill ในไฟล์เดียว → [`dist/all-skills.md`](../dist/all-skills.md) (สำหรับ AI context ใหญ่).
+เริ่มที่ [SKILL.md](../SKILL.md) แล้วเลือกบทตามโจทย์ เปิดไฟล์จริงจากลิงก์ในแถวก่อนใช้
+ลิงก์ชี้ไปที่ `main` วันที่มาจาก `last_edited` ของแต่ละบท สำเนาที่โหลดไว้จะไม่อัปเดตเอง
+สถานะ `draft` คือฉบับร่าง ส่วน `semi-stable` คือระดับการทดสอบภายในโครงการ ทั้งสองสถานะยังไม่ใช่การรับรองทางคลินิก
 
-| skill | live URL (raw) | updated |
-|---|---|---|
-| `ab-test-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/ab-test-judgment.md | 2026-06-15 |
-| `ai-agent-team` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/ai-agent-team.md | 2026-10-08 |
-| `ai-assistant-calibration` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/ai-assistant-calibration.md | 2026-10-08 |
-| `ai-coding-guardrails` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/ai-coding-guardrails.md | 2026-10-08 |
-| `anti-hallucination` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/anti-hallucination.md | 2026-10-08 |
-| `applied-microbiology-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/applied-microbiology-judgment.md | 2026-10-08 |
-| `blood-donor-component-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/blood-donor-component-judgment.md | 2026-10-08 |
-| `bloodbank-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/bloodbank-judgment.md | 2026-12-01 |
-| `chemistry-interpretation-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/chemistry-interpretation-judgment.md | 2026-10-08 |
-| `choose-stat-test` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/choose-stat-test.md | 2026-06-04 |
-| `clinchem-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/clinchem-judgment.md | 2026-10-08 |
-| `clinical-correlation-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/clinical-correlation-judgment.md | 2026-10-08 |
-| `clinmicro-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/clinmicro-judgment.md | 2026-12-01 |
-| `content-creator-copyright` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/content-creator-copyright.md | 2026-10-08 |
-| `content-creator-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/content-creator-judgment.md | 2026-06-04 |
-| `critical-appraisal-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/critical-appraisal-judgment.md | 2026-06-04 |
-| `crm-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/crm-judgment.md | 2026-06-04 |
-| `cv-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/cv-judgment.md | 2026-10-08 |
-| `data-project-survival` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/data-project-survival.md | 2026-06-04 |
-| `data-science-workflow` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/data-science-workflow.md | 2026-06-08 |
-| `db-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/db-judgment.md | 2026-10-08 |
-| `debugging-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/debugging-judgment.md | 2026-06-08 |
-| `deep-research` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/deep-research.md | 2026-06-15 |
-| `digital-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/digital-judgment.md | 2026-10-08 |
-| `dx-company-brief` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/dx-company-brief.md | 2026-10-08 |
-| `explain-simply` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/explain-simply.md | 2026-10-08 |
-| `finance-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/finance-judgment.md | 2026-10-08 |
-| `financial-statement-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/financial-statement-judgment.md | 2026-06-04 |
-| `flow-cytometry-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/flow-cytometry-judgment.md | 2026-10-08 |
-| `git-workflow-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/git-workflow-judgment.md | 2026-06-11 |
-| `grill-my-plan` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/grill-my-plan.md | 2026-06-08 |
-| `hematology-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/hematology-judgment.md | 2026-10-08 |
-| `histotech-cytology-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/histotech-cytology-judgment.md | 2026-10-08 |
-| `humanize-ai-writing` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/humanize-ai-writing.md | 2026-06-15 |
-| `ikigai-finder` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/ikigai-finder.md | 2026-10-08 |
-| `immunoassay-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/immunoassay-judgment.md | 2026-10-08 |
-| `incident-postmortem-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/incident-postmortem-judgment.md | 2026-06-08 |
-| `infection-control-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/infection-control-judgment.md | 2026-10-08 |
-| `interactive-course` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/interactive-course.md | 2026-06-08 |
-| `interprofessional-communication-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/interprofessional-communication-judgment.md | 2026-06-15 |
-| `ivd-sales-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/ivd-sales-judgment.md | 2026-10-08 |
-| `know-yourself` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/know-yourself.md | 2026-10-08 |
-| `lab-clinic-business-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/lab-clinic-business-judgment.md | 2026-06-19 |
-| `lab-management-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/lab-management-judgment.md | 2026-10-08 |
-| `lead-intelligence-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/lead-intelligence-judgment.md | 2026-06-15 |
-| `literature-review-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/literature-review-judgment.md | 2026-06-08 |
-| `manuscript-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/manuscript-judgment.md | 2026-06-19 |
-| `market-research-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/market-research-judgment.md | 2026-06-08 |
-| `marketing-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/marketing-judgment.md | 2026-06-04 |
-| `method-validation-stats` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/method-validation-stats.md | 2026-10-08 |
-| `ml-engineering-workflow` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/ml-engineering-workflow.md | 2026-06-08 |
-| `ml-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/ml-judgment.md | 2026-10-08 |
-| `molecular-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/molecular-judgment.md | 2026-10-08 |
-| `mt-career-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/mt-career-judgment.md | 2026-10-08 |
-| `mt-databases` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/mt-databases.md | 2026-06-08 |
-| `mt-exam-strategy-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/mt-exam-strategy-judgment.md | 2026-06-04 |
-| `mt-law-ethics-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/mt-law-ethics-judgment.md | 2026-10-08 |
-| `never-lose-a-file` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/never-lose-a-file.md | 2026-10-08 |
-| `offload-to-automation` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/offload-to-automation.md | 2026-10-08 |
-| `optimization-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/optimization-judgment.md | 2026-10-08 |
-| `parasitology-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/parasitology-judgment.md | 2026-12-01 |
-| `pathology-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/pathology-judgment.md | 2026-10-08 |
-| `pharmacology-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/pharmacology-judgment.md | 2026-10-08 |
-| `phi-data-handling` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/phi-data-handling.md | 2026-10-08 |
-| `photography-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/photography-judgment.md | 2026-10-08 |
-| `poct-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/poct-judgment.md | 2026-10-08 |
-| `polite-but-clear` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/polite-but-clear.md | 2026-10-08 |
-| `pomodoro-focus` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/pomodoro-focus.md | 2026-06-08 |
-| `preanalytical-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/preanalytical-judgment.md | 2026-10-08 |
-| `professional-voice-exit-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/professional-voice-exit-judgment.md | 2026-06-15 |
-| `progress-tracker` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/progress-tracker.md | 2026-10-08 |
-| `prompt-optimizer` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/prompt-optimizer.md | 2026-06-08 |
-| `pubmed-search-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/pubmed-search-judgment.md | 2026-10-08 |
-| `python-coach` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/python-coach.md | 2026-06-04 |
-| `r2r-research-proposal` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/r2r-research-proposal.md | 2026-10-08 |
-| `r2r-stats` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/r2r-stats.md | 2026-06-04 |
-| `receiving-review-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/receiving-review-judgment.md | 2026-10-08 |
-| `report-up-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/report-up-judgment.md | 2026-10-08 |
-| `research-design-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/research-design-judgment.md | 2026-06-04 |
-| `research-section-drafting` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/research-section-drafting.md | 2026-07-03 |
-| `result-release-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/result-release-judgment.md | 2026-10-08 |
-| `sales-psychology-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/sales-psychology-judgment.md | 2026-06-04 |
-| `sample-size-power` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/sample-size-power.md | 2026-10-08 |
-| `self-development-coach` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/self-development-coach.md | 2026-10-08 |
-| `self-improving-agent` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/self-improving-agent.md | 2026-06-04 |
-| `source-credibility-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/source-credibility-judgment.md | 2026-10-08 |
-| `spreadsheet-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/spreadsheet-judgment.md | 2026-10-08 |
-| `tdd-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/tdd-judgment.md | 2026-06-08 |
-| `time-blocking` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/time-blocking.md | 2026-06-08 |
-| `token-budget-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/token-budget-judgment.md | 2026-06-08 |
-| `toxicology-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/toxicology-judgment.md | 2026-10-08 |
-| `urinalysis-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/urinalysis-judgment.md | 2026-10-08 |
-| `verification-panel` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/verification-panel.md | 2026-06-08 |
-| `what-skill-do-i-need` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/what-skill-do-i-need.md | 2026-10-08 |
-| `write-a-skill` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/write-a-skill.md | 2026-06-08 |
-| `writing-judgment` | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/writing-judgment.md | 2026-10-08 |
+| skill | ใช้ทำอะไร | needs | status | updated | live URL (raw) |
+|---|---|---|---|---|---|
+| `ab-test-judgment` | ทดสอบ prompt/skill ให้เชื่อผลได้ ไม่ไล่จับ noise (A/B Eval Judgment) | any | semi-stable | 2026-06-15 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/ab-test-judgment.md |
+| `ai-agent-team` | ตั้ง AI เป็นทีมแบบบริษัท (AI Specialist Team) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/ai-agent-team.md |
+| `ai-assistant-calibration` | คาลิเบรต AI ให้เป็นผู้ช่วยที่คม (AI Assistant Calibration) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/ai-assistant-calibration.md |
+| `ai-coding-guardrails` | กันกับดักตอนให้ AI เขียนโค้ด (AI Coding Guardrails) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/ai-coding-guardrails.md |
+| `anti-hallucination` | กัน AI มั่ว (hallucination) แล้วจับให้ทัน (Anti-Hallucination) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/anti-hallucination.md |
+| `applied-microbiology-judgment` | โค้ชจุลชีววิทยาประยุกต์ — อาหาร/อุตสาหกรรม/สิ่งแวดล้อม (Applied Microbiology Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/applied-microbiology-judgment.md |
+| `blood-donor-component-judgment` | ฝั่งผู้บริจาค/ผลิตเลือด — eligibility · apheresis · component QC · hemovigilance (Blood Donor & Component Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/blood-donor-component-judgment.md |
+| `bloodbank-judgment` | โค้ชธนาคารเลือด — ตัดสินใจหน้างาน ไม่ให้คนไข้ตาย (Blood Bank Judgment) | any | draft | 2026-12-01 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/bloodbank-judgment.md |
+| `chemistry-interpretation-judgment` | โค้ชแปลผลเคมีคลินิก — เลือก marker + อ่าน pattern (Clinical Chemistry Interpretation Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/chemistry-interpretation-judgment.md |
+| `choose-stat-test` | เลือกสถิติทดสอบให้ถูก (Choose the Right Stat Test) | any | semi-stable | 2026-06-04 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/choose-stat-test.md |
+| `clinchem-judgment` | ตัวช่วยตัดสินใจแล็บเคมีคลินิก (Clinical Chemistry Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/clinchem-judgment.md |
+| `clinical-correlation-judgment` | โค้ชอ่านผลแล็บข้ามแขนง — correlate + ตั้ง DDx ชี้ทางให้แพทย์ (Clinical Correlation Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/clinical-correlation-judgment.md |
+| `clinmicro-judgment` | ตัวช่วยตัดสินใจแล็บจุลชีววิทยาคลินิก (Clinical Micro Judgment) | any | draft | 2026-12-01 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/clinmicro-judgment.md |
+| `content-creator-copyright` | ลิขสิทธิ์ + ความปลอดภัยสื่อ สำหรับ MT ทำคอนเทนต์ให้ความรู้ (Content Creator Copyright & Media Safety) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/content-creator-copyright.md |
+| `content-creator-judgment` | โค้ชทำคอนเทนต์ให้ความรู้ — เลือกหัวข้อ + ไม่ทำให้เพจตาย (Content Creator Judgment) | any | draft | 2026-06-04 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/content-creator-judgment.md |
+| `critical-appraisal-judgment` | โค้ชอ่าน/ประเมินงานวิจัย + lit review — หา gap + ประเมิน test (Critical Appraisal & Lit-Review Judgment) | any | semi-stable | 2026-06-04 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/critical-appraisal-judgment.md |
+| `crm-judgment` | โค้ช CRM ขับเคลื่อนด้วยข้อมูล — สำหรับ MT สาย sales/คลินิก (Data-Driven CRM Judgment) | any | draft | 2026-06-04 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/crm-judgment.md |
+| `cv-judgment` | โค้ช Computer Vision — เลือกเทคนิคภาพให้ถูก (CV & Image Analysis Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/cv-judgment.md |
+| `data-project-survival` | รันโปรเจกต์ data/ML ให้ไม่ล้ม (Data Project Survival · CRISP-DM judgment) | any | semi-stable | 2026-06-04 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/data-project-survival.md |
+| `data-science-workflow` | เดินโปรเจกต์ Data Science ตาม CRISP-DM (Data Science Workflow) | any | semi-stable | 2026-06-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/data-science-workflow.md |
+| `db-judgment` | โค้ช SQL + ออกแบบ DB — ตัดสินใจถูก + ไม่ระเบิด (SQL & DB Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/db-judgment.md |
+| `debugging-judgment` | ดีบักอย่างมีวินัย หา root cause (Debugging Discipline) | any | draft | 2026-06-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/debugging-judgment.md |
+| `deep-research` | ค้นข้อมูลลึก หลายแหล่ง + verify + cite (Deep Research) | any | semi-stable | 2026-06-15 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/deep-research.md |
+| `digital-judgment` | โค้ชชีวิตดิจิทัล — privacy/security/PDPA/ลิขสิทธิ์/ลงทุน (Digital Literacy Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/digital-judgment.md |
+| `dx-company-brief` | ทำ brief บริษัท Diagnostics ก่อนสัมภาษณ์/ขาย (Dx Company Brief) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/dx-company-brief.md |
+| `explain-simply` | อธิบายให้เข้าใจง่ายแบบเด็ก ป.3 (Explain Simply) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/explain-simply.md |
+| `finance-judgment` | โค้ชการเงิน/ลงทุน/ธุรกิจ — ตัดสินใจเงินไม่ให้พลาด (Finance & Investing Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/finance-judgment.md |
+| `financial-statement-judgment` | โค้ชอ่านงบการเงิน — อ่านงบ 5 ฉบับ + จับ window-dressing (Financial Statement Reading Judgment) | any | draft | 2026-06-04 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/financial-statement-judgment.md |
+| `flow-cytometry-judgment` | โค้ช flow cytometry — gate ถูก + อ่าน pattern + correlate (Flow Cytometry Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/flow-cytometry-judgment.md |
+| `git-workflow-judgment` | โค้ช Git workflow — branch/commit/merge/conflict ไม่ให้งานหาย (Git Workflow Judgment) | any | semi-stable | 2026-06-11 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/git-workflow-judgment.md |
+| `grill-my-plan` | ให้ AI ซักไซ้แผนก่อนลงมือ (Grill My Plan) | any | draft | 2026-06-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/grill-my-plan.md |
+| `hematology-judgment` | ตัวช่วยตัดสินใจในแล็บโลหิตวิทยา (Hematology Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/hematology-judgment.md |
+| `histotech-cytology-judgment` | งานชิ้นเนื้อ/เซลล์วิทยา (histo/cyto) ให้เป็น — adequacy · fixation · stain QC · artifact vs จริง (Histotechnology & Cytology Process Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/histotech-cytology-judgment.md |
+| `humanize-ai-writing` | ทำให้งานที่ AI ร่าง อ่านเป็นคนเขียน (Humanize AI Writing) | any | semi-stable | 2026-06-15 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/humanize-ai-writing.md |
+| `ikigai-finder` | หา Ikigai แบบไม่หลอกตัวเอง (Honest Ikigai Finder) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/ikigai-finder.md |
+| `immunoassay-judgment` | ตัวช่วยตัดสินใจ Immunoassay และ Serology (Immunoassay & Serology Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/immunoassay-judgment.md |
+| `incident-postmortem-judgment` | ถอดบทเรียนหลังเหตุ + CAPA (Incident Post-mortem) | any | draft | 2026-06-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/incident-postmortem-judgment.md |
+| `infection-control-judgment` | โค้ชป้องกันการติดเชื้อ/biosafety — PPE/precaution/ห้องแยก (Infection Control & Biosafety Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/infection-control-judgment.md |
+| `interactive-course` | ให้ AI ติวแบบ interactive ทีละขั้น (Interactive Course) | any | draft | 2026-06-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/interactive-course.md |
+| `interprofessional-communication-judgment` | โค้ชสื่อสารสหวิชาชีพ — คุยภาษาหมอ/พยาบาล/เภสัช + golden-period (Interprofessional Communication) | any | draft | 2026-06-15 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/interprofessional-communication-judgment.md |
+| `ivd-sales-judgment` | โค้ชขาย IVD/Lab Dx — ขายผลลัพธ์บริหาร ไม่ใช่สเปก (IVD / Lab Diagnostics Sales Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/ivd-sales-judgment.md |
+| `know-yourself` | รู้จักตัวเองให้ลึก — สัมภาษณ์ตัวเอง สร้างโปรไฟล์ที่ AI เอาไปใช้ต่อได้ (Deep Self-Profile) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/know-yourself.md |
+| `lab-clinic-business-judgment` | ธุรกิจคลินิกแล็บ MT — เลือกโมเดล + กันคู่แข่ง (MT Lab-Clinic Business) | any | draft | 2026-06-19 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/lab-clinic-business-judgment.md |
+| `lab-management-judgment` | โค้ชบริหารแล็บ — QMS/accreditation/QC strategy/งบ (Lab Management Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/lab-management-judgment.md |
+| `lead-intelligence-judgment` | หา+คัดกรอง+เข้าหา lead B2B (Lead Intelligence) | any | semi-stable | 2026-06-15 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/lead-intelligence-judgment.md |
+| `literature-review-judgment` | รีวิววรรณกรรมให้เป็นระบบ (Literature Review) | any | semi-stable | 2026-06-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/literature-review-judgment.md |
+| `manuscript-judgment` | โค้ชเขียน manuscript/proposal — ให้ผ่าน reviewer (Manuscript & Publishing Judgment) | any | draft | 2026-06-19 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/manuscript-judgment.md |
+| `market-research-judgment` | วิจัยตลาด/คู่แข่ง/ขนาดตลาด (Market Research) | any | draft | 2026-06-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/market-research-judgment.md |
+| `marketing-judgment` | โค้ชการตลาด B2B — STP/buying center/pricing/positioning (Marketing Strategy Judgment) | any | draft | 2026-06-04 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/marketing-judgment.md |
+| `method-validation-stats` | สถิติเฉพาะ MT — method comparison / reference interval / diagnostic accuracy (Method & Validation Stats) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/method-validation-stats.md |
+| `ml-engineering-workflow` | นำโมเดล ML ขึ้นใช้จริงให้ไม่พัง (ML Engineering Workflow) | any | semi-stable | 2026-06-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/ml-engineering-workflow.md |
+| `ml-judgment` | โค้ช ML — เลือกโมเดล/metric/validation ให้ถูก (ML Model & Metric Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/ml-judgment.md |
+| `molecular-judgment` | โค้ช Molecular Dx — เลือก method/แปลผล/กัน false (Molecular Diagnostics Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/molecular-judgment.md |
+| `mt-career-judgment` | โค้ชเส้นทางอาชีพ MT — bench → industry/commercial/AI (MT Career Strategy) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/mt-career-judgment.md |
+| `mt-databases` | MT เก็บข้อมูล — Sheets vs Access vs SQL เมื่อไหร่ + ไม่ให้พัง (Databases for MT) | any | semi-stable | 2026-06-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/mt-databases.md |
+| `mt-exam-strategy-judgment` | โค้ชกลยุทธ์สอบใบประกอบฯ MT — บริหารเวลา/จับ distractor (MT Licensing Exam Strategy) | any | draft | 2026-06-04 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/mt-exam-strategy-judgment.md |
+| `mt-law-ethics-judgment` | โค้ชกฎหมาย/จรรยาบรรณวิชาชีพ MT — ขอบเขต/ความลับ/เครื่องมือแพทย์ (MT Law & Ethics Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/mt-law-ethics-judgment.md |
+| `never-lose-a-file` | จัดไฟล์ให้เป็นระเบียบ แล้วไม่หายอีก (Never-Lose-a-File System) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/never-lose-a-file.md |
+| `offload-to-automation` | งานที่ต้องเป๊ะ โยนให้ automation — AI แค่บังคับ+ตรวจ (Automate It, Don't Improvise) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/offload-to-automation.md |
+| `optimization-judgment` | โค้ช Optimization/OR — เลือกวิธีให้ถูก + คำตอบใช้ได้จริง (Optimization Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/optimization-judgment.md |
+| `parasitology-judgment` | ตัวช่วยตัดสินใจในแล็บปรสิตวิทยา (Parasitology Lab Judgment) | any | draft | 2026-12-01 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/parasitology-judgment.md |
+| `pathology-judgment` | โค้ชพยาธิวิทยา — อ่าน pattern + ให้เกณฑ์ + confirm (Pathology Pattern Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/pathology-judgment.md |
+| `pharmacology-judgment` | โค้ชยาเบื้องต้น — ADME/แพ้ยา/ยาตีกัน/pharmacogenomics (Pharmacology Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/pharmacology-judgment.md |
+| `phi-data-handling` | จัดการข้อมูลคนไข้/PHI ในงาน MT — PDPA + de-identify ให้จริง (PHI Data Handling) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/phi-data-handling.md |
+| `photography-judgment` | โค้ชถ่ายภาพ/วิดีโอ + photomicrography (Photography & Lab Documentation Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/photography-judgment.md |
+| `poct-judgment` | โค้ช POCT — แล็บนอกแล็บต้องเชื่อได้เท่าแล็บกลาง (Point-of-Care Testing Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/poct-judgment.md |
+| `polite-but-clear` | พูดให้สุภาพแต่ยังตรง (Polite but Clear) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/polite-but-clear.md |
+| `pomodoro-focus` | โฟกัสแบบ Pomodoro สำหรับคนเข้าเวร (Pomodoro Focus) | any | draft | 2026-06-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/pomodoro-focus.md |
+| `preanalytical-judgment` | โค้ช pre-analytical — เจาะ/หลอด/ระบุตัว/ขนส่ง ให้ตัวอย่างเชื่อได้ (Pre-Analytical & Phlebotomy Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/preanalytical-judgment.md |
+| `professional-voice-exit-judgment` | เสียง vs จากไป vs อยู่ต่อ — ตัดสินใจเมื่อไม่เห็นด้วยกับองค์กร/สภาวิชาชีพ (Voice–Exit–Loyalty Judgment) | any | draft | 2026-06-15 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/professional-voice-exit-judgment.md |
+| `progress-tracker` | ติดตามความคืบหน้าแบบเห็นภาพ — วางคู่สกิลไหนก็ได้ (Visual Progress Tracker) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/progress-tracker.md |
+| `prompt-optimizer` | เขียน prompt ให้ AI ตอบคม (Prompt Optimizer) | any | semi-stable | 2026-06-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/prompt-optimizer.md |
+| `pubmed-search-judgment` | ค้น PubMed ให้เจอของจริง (PubMed Search) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/pubmed-search-judgment.md |
+| `python-coach` | โค้ช Python — เลือกถูก + ไม่ตกหลุม (Python Judgment & Gotchas) | any | semi-stable | 2026-06-04 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/python-coach.md |
+| `r2r-research-proposal` | ผู้ช่วยปั้นโจทย์วิจัย R2R (R2R Proposal Builder) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/r2r-research-proposal.md |
+| `r2r-stats` | ผู้ช่วยสถิติงานวิจัย MT (R2R Stats Buddy) | code-interpreter | semi-stable | 2026-06-04 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/r2r-stats.md |
+| `receiving-review-judgment` | รับคำติ/รีวิวให้เป็น — take/drop/push-back ไม่ใช่ caved หรือ ego (Receiving Review Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/receiving-review-judgment.md |
+| `report-up-judgment` | สื่อสารขึ้นบน/หัวหน้า-ผู้บริหาร (Report Up) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/report-up-judgment.md |
+| `research-design-judgment` | โค้ชออกแบบวิจัย — เลือก design + กัน bias/confounder (Research Design Judgment) | any | semi-stable | 2026-06-04 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/research-design-judgment.md |
+| `research-section-drafting` | โค้ชร่าง 5 ส่วนงานวิจัยจากไอเดีย — บทนำ/วิธี/ผล/อภิปราย ให้เป๊ะ ไม่มั่ว (Research Section Drafting) | any | semi-stable | 2026-07-03 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/research-section-drafting.md |
+| `result-release-judgment` | ปล่อยผล/post-analytical ให้เป็น — delta-check · autoverify · critical · corrected (Result Release & Verification Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/result-release-judgment.md |
+| `sales-psychology-judgment` | โค้ชจิตวิทยาการขาย/อ่านคน — แรงจูงใจ/โน้มน้าว/เจรจา (Sales & People Psychology Judgment) | any | draft | 2026-06-04 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/sales-psychology-judgment.md |
+| `sample-size-power` | หาขนาดตัวอย่าง N ด้วย power analysis (Sample Size & Power) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/sample-size-power.md |
+| `self-development-coach` | โค้ชพัฒนาตัวเองแบบตรงไปตรงมา (No-BS Self-Development Coach) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/self-development-coach.md |
+| `self-improving-agent` | เอเจนต์ที่พัฒนาตัวเอง (Self-Improving Agent) | persistent-memory | semi-stable | 2026-06-04 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/self-improving-agent.md |
+| `source-credibility-judgment` | ประเมินความน่าเชื่อของแหล่ง/ผู้เขียน (Source Credibility) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/source-credibility-judgment.md |
+| `spreadsheet-judgment` | ใช้ Excel/Sheets ให้ถูก + กัน error เงียบ (Spreadsheet Judgment for MT) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/spreadsheet-judgment.md |
+| `tdd-judgment` | เขียนเทสต์ให้คุ้ม + TDD (Test Discipline) | any | draft | 2026-06-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/tdd-judgment.md |
+| `time-blocking` | จัดเวลาแบบ Time-Blocking รอบเวร (Time Blocking) | any | draft | 2026-06-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/time-blocking.md |
+| `token-budget-judgment` | คุมงบ token/บริบทของ AI (Token Budget) | any | semi-stable | 2026-06-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/token-budget-judgment.md |
+| `toxicology-judgment` | ตัวช่วยตัดสินใจงานพิษวิทยา/นิติพิษวิทยา (Toxicology Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/toxicology-judgment.md |
+| `urinalysis-judgment` | โค้ชยูริน + body fluid microscopy — strip↔micro↔clinical ให้ตรง (Urinalysis & Body-Fluid Judgment) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/urinalysis-judgment.md |
+| `verification-panel` | ตั้งคณะตรวจ 3 มุม ก่อนเชื่อคำตอบ AI (Verification Panel) | any | semi-stable | 2026-06-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/verification-panel.md |
+| `what-skill-do-i-need` | รู้ว่าต้องการ skill อะไร (What Do You Actually Need) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/what-skill-do-i-need.md |
+| `write-a-skill` | แพ็กวิจารณญาณของคุณเป็น skill (Write a Skill) | any | semi-stable | 2026-06-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/write-a-skill.md |
+| `writing-judgment` | เขียนงานยาวให้มีโครง+น้ำเสียง (Writing) | any | draft | 2026-10-08 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/writing-judgment.md |

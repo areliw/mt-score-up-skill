@@ -6,6 +6,10 @@
 > Windsurf, Zed, Jules, Factory, VS Code) read `AGENTS.md` natively.
 
 ## What this repo is
+When asked to **use or fetch MT Score UP skills**, start at [SKILL.md](./SKILL.md).
+Read the requested cards as references. A usage request does not authorize repo changes.
+The development commands below apply to maintaining the repo.
+
 Free, portable **judgment skills** for Thai Medical Technologists (MT) — one markdown
 file per skill, pasted into any AI chat (Claude / ChatGPT / Gemini), no install.
 The value is **"which to choose when + the traps a senior would warn you about"**,

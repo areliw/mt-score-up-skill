@@ -54,6 +54,8 @@ def test_report_matches_original_panel():
 
 
 def test_workflow_in_reach():
-    for file in ("README.md", "eval/README.md", "eval/IMPROVE-PLAYBOOK.md",
+    for file in ("README.md", "skills/INDEX.md", "eval/README.md", "eval/IMPROVE-PLAYBOOK.md",
                  "scripts/leaderboard.template.html.in", "eval/leaderboard.html"):
         assert "skill-value.md" in (value.ROOT / file).read_text(encoding="utf8")
+    index = (value.ROOT / "skills/INDEX.md").read_text(encoding="utf8")
+    assert "(../eval/skill-value.md) อ่านหลังจบการฝึกเท่านั้น" in index

@@ -4,6 +4,8 @@
 ลิงก์ชี้ไปที่ `main` วันที่มาจาก `last_edited` ของแต่ละบท สำเนาที่โหลดไว้จะไม่อัปเดตเอง
 สถานะ `draft` คือฉบับร่าง ส่วน `semi-stable` คือระดับการทดสอบภายในโครงการ ทั้งสองสถานะยังไม่ใช่การรับรองทางคลินิก
 
+สำหรับผู้ที่ขอทดลองเท่านั้น เปิด [ฉบับสั้น](../prompts/quick-checks.md) และ [ผลเปรียบเทียบ](../eval/quick-checks.md) แยกจากคะแนนบทเต็ม
+
 | skill | ใช้ทำอะไร | needs | status | updated | live URL (raw) |
 |---|---|---|---|---|---|
 | `ab-test-judgment` | ทดสอบ prompt/skill ให้เชื่อผลได้ ไม่ไล่จับ noise (A/B Eval Judgment) | any | semi-stable | 2026-06-15 | https://raw.githubusercontent.com/areliw/mt-score-up-skill/main/skills/ab-test-judgment.md |

@@ -260,7 +260,7 @@
       "method": "x3",
       "status": "draft",
       "effect": "backfire",
-      "stale": false,
+      "stale": true,
       "lab": false,
       "use_when": "เปิด/บริหารคลินิกแล็บ MT เอง — เลือกโมเดล + moat/unit economics",
       "search_terms": "คิดเปิดคลินิกแล็บ / ขยายสาขา / เลือกโมเดลธุรกิจ · ตัดสินว่าจะเข้าระบบรายได้รัฐ (เช่น Lab Anywhere/สปสช.) ไหม · ประเมินว่าคลินิกจะรอดภัยคุกคาม (รพ.เปิดศูนย์เอง, แล็บใหญ่, …"
@@ -278,10 +278,10 @@
       "method": "legacy",
       "status": "draft",
       "effect": "backfire",
-      "stale": false,
+      "stale": true,
       "lab": false,
-      "use_when": "ตั้ง AI เป็นทีมหลายตำแหน่งแบบบริษัท",
-      "search_terms": ""
+      "use_when": "แบ่งคนตรวจตามงาน ระบุผู้ปิดและหลักฐานตรงรุ่น",
+      "search_terms": "มีหลายฝ่ายที่ต้องส่งมอบหลักฐานต่างกัน หรือต้องกำหนดว่าใครตรวจและใครปิดงาน"
     },
     {
       "slug": "bloodbank-judgment",
@@ -314,7 +314,7 @@
       "method": "legacy",
       "status": "draft",
       "effect": "backfire",
-      "stale": false,
+      "stale": true,
       "lab": true,
       "use_when": "QC accept/reject (Westgard) + interference HIL + critical value + เครื่องล่ม/STAT triage",
       "search_terms": "ดู QC แล้วต้องตัดสิน accept หรือ reject run · Westgard ตัวไหน fire · L-J chart shift/trend แปลว่าอะไร · เจอ sample hemolyzed/lipemic/icteric/clotted → ปล่อยผลได้มั้ย ตัวไ… ควบคุมคุณภาพ เคมีคลินิก"
@@ -332,9 +332,9 @@
       "method": "legacy",
       "status": "draft",
       "effect": "backfire",
-      "stale": false,
+      "stale": true,
       "lab": false,
-      "use_when": "privacy/PDPA/security/ลิขสิทธิ์/ลงทุน — ไม่โดนหลอก",
+      "use_when": "แยกเรื่องบัญชีดิจิทัล ข้อมูล สิทธิ์สื่อ และข้อเสนอออนไลน์",
       "search_terms": "จะเก็บ/ใช้/แชร์ข้อมูลส่วนบุคคล (คนไข้/ผู้ใช้แอป) → ต้องทำตาม PDPA ยังไง · จะ de-identify ข้อมูลก่อนวิจัย/แชร์ · ทำคอนเทนต์ (กลัวผิดลิขสิทธิ์) · ตัดสินใจ security · ประเมิ…"
     },
     {
@@ -345,12 +345,12 @@
       "without": 5,
       "synthetic": false,
       "cat": "clinical",
-      "title": "โค้ชป้องกันการติดเชื้อ/biosafety — PPE/precaution/ห้องแยก (Infection Control & Biosafety Judgment)",
+      "title": "แยกงานควบคุมการติดเชื้อและความปลอดภัยด้านสารเคมี (Infection Control)",
       "tier": "back",
       "method": "legacy",
       "status": "draft",
       "effect": "backfire",
-      "stale": false,
+      "stale": true,
       "lab": true,
       "use_when": "IPC/biosafety + chemical/occupational safety — N95/precaution/เข็มตำ + formalin/spill/waste",
       "search_terms": "เคสนี้ใช้ PPE อะไร / precaution แบบไหน / ห้องความดันบวกหรือลบ · เข็มตำ/สัมผัสสารคัดหลั่ง → ทำอะไรต่อ · จัดการ specimen/เชื้อเสี่ยงในแล็บ (biosafety) · จัดการ สารเคมี/ไอระ…"
@@ -368,7 +368,7 @@
       "method": "legacy",
       "status": "draft",
       "effect": "backfire",
-      "stale": false,
+      "stale": true,
       "lab": false,
       "use_when": "สัมภาษณ์ตัวเองให้ลึก → master profile ที่ reuse ได้ (resume/สัมภาษณ์/pivot)",
       "search_terms": "จะทำ resume/CV/LinkedIn/cover letter แต่ \"ไม่รู้จะเขียนอะไรเกี่ยวกับตัวเอง\" · เตรียมสัมภาษณ์งาน / เปลี่ยนสาย / ตัดสินใจ career · อยากให้ AI (Claude/ChatGPT/Gemini) \"รู้จั…"
@@ -386,7 +386,7 @@
       "method": "legacy",
       "status": "draft",
       "effect": "backfire",
-      "stale": false,
+      "stale": true,
       "lab": false,
       "use_when": "จัดไฟล์ให้เป็นระเบียบ แล้วไม่หายอีก",
       "search_terms": ""
@@ -404,7 +404,7 @@
       "method": "legacy",
       "status": "draft",
       "effect": "backfire",
-      "stale": false,
+      "stale": true,
       "lab": true,
       "use_when": "screen vs confirm + antidote (OP/paraquat) + TDM timing",
       "search_terms": "\"screen แล้วต้อง confirm มั้ย?\" · \"positive รายงานเลยได้ไหม?\" · \"antidote ตัวนี้ให้อะไร?\" · OP / carbamate / paraquat / โลหะหนัก poisoning · \"เก็บ specimen อะไร / เจาะตอน…"
@@ -422,7 +422,7 @@
       "method": "legacy",
       "status": "draft",
       "effect": "backfire",
-      "stale": false,
+      "stale": true,
       "lab": false,
       "use_when": "งานเป๊ะให้ code ทำ AI เป็นคนคุม+ตรวจ",
       "search_terms": "งานมีการคำนวณ/จัดเรียง/แก้เงื่อนไขที่ต้องเป๊ะ (จัดเวร, คิดเงิน, สรุปตัวเลข, นับสต็อก) · เคยให้ AI ทำแล้วผลเพี้ยน/ไม่นิ่ง (ถามซ้ำได้คนละคำตอบ) · งานทำซ้ำบ่อย / ข้อมูลเยอะเ…"
@@ -743,15 +743,15 @@
       "without": 3.0,
       "synthetic": false,
       "cat": "tools",
-      "title": "ใช้ Excel/Sheets ให้ถูก + กัน error เงียบ (Spreadsheet Judgment for MT)",
+      "title": "ตรวจ Excel/Sheets และกระทบยอดทะเบียนต่างรุ่นหลังย้ายระบบ (Spreadsheet Judgment)",
       "tier": "gap",
       "method": "x5",
       "status": "draft",
       "effect": "lift",
-      "stale": false,
+      "stale": true,
       "lab": false,
-      "use_when": "ใช้ Excel/Sheets ให้ถูก + กัน silent error ในข้อมูลแล็บ",
-      "search_terms": "เก็บ log/ผล/สต็อก ใน Excel/Sheets แล้วอยากให้ใช้ต่อ/วิเคราะห์ได้ · สูตร VLOOKUP/IF เพี้ยน, ค่าผิดไม่รู้ทำไม, ข้อมูลเปลี่ยนเองหลัง paste · ไม่แน่ใจว่าควรอยู่ Excel ต่อ หรื…"
+      "use_when": "ตรวจ Excel/Sheets และกระทบยอดทะเบียนเมื่อรหัสเปลี่ยนความหมาย",
+      "search_terms": "กระทบยอดทะเบียนเก่ากับใหม่ ตามหาสำเนาซ้ำ รหัสขัดกัน หรือสถานะที่เปลี่ยนความหมาย · เก็บ log/ผล/สต็อก ใน Excel/Sheets แล้วอยากให้ใช้ต่อ/วิเคราะห์ได้ · สูตร VLOOKUP/IF เพี้ย…"
     },
     {
       "slug": "what-skill-do-i-need",
@@ -766,10 +766,10 @@
       "method": "legacy",
       "status": "draft",
       "effect": "rescued",
-      "stale": false,
+      "stale": true,
       "lab": false,
       "use_when": "วินิจฉัยว่าคุณต้องการ skill ไหนจริงๆ",
-      "search_terms": ""
+      "search_terms": "ไม่รู้จะเริ่มตรงไหน ขอเครื่องมือทั้งที่ยังตั้งโจทย์ไม่ได้ หรือติดข้อมูลและสิทธิ์เข้าถึง"
     },
     {
       "slug": "data-science-workflow",
@@ -1067,15 +1067,15 @@
       "without": 4,
       "synthetic": false,
       "cat": "tools",
-      "title": "รันโปรเจกต์ data/ML ให้ไม่ล้ม (Data Project Survival · CRISP-DM judgment)",
+      "title": "ประเมินความเสี่ยงโครงการข้อมูลและคำอ้างผู้ขาย (Data Project Survival)",
       "tier": "lift",
       "method": "legacy",
-      "status": "semi-stable",
+      "status": "draft",
       "effect": "lift",
-      "stale": false,
+      "stale": true,
       "lab": false,
-      "use_when": "โปรเจกต์ data/ML ไม่ให้ล้ม + ประเมิน vendor",
-      "search_terms": "จะเริ่ม/วางโครงโปรเจกต์วิเคราะห์ข้อมูล/ML (R2R ที่ใช้ ML, dashboard, ทำนายจากข้อมูล lab) · ติดว่าจะทำ data-prep ท่าไหน (missing/scale/imbalance) · ต้องประเมินคำโฆษณา \"AI/…"
+      "use_when": "ตัดสินใจเดินหน้าหรือพักโครงการ ตรวจข้อมูลรั่วและคำอ้างผู้ขาย",
+      "search_terms": "มีเป้าหมายแล้ว ต้องพิจารณาว่าจะทำต่อหรือหยุด และต้องใช้หลักฐานอะไร · ติดว่าจะทำ data-prep ท่าไหน (missing/scale/imbalance) · ต้องประเมินคำโฆษณา \"AI/ML\" ของ vendor ว่าน่าเ…"
     },
     {
       "slug": "financial-statement-judgment",
@@ -1198,7 +1198,7 @@
       "method": "legacy",
       "status": "draft",
       "effect": "lift",
-      "stale": false,
+      "stale": true,
       "lab": false,
       "use_when": "ถ่ายภาพ/วิดีโอ + photomicrography (สไลด์/colony/gel) ให้คม",
       "search_terms": "ตั้งกล้อง/มือถือ แล้วไม่รู้ปรับอะไร (ภาพมืด/ไหว/ฉากหลังรก) · อยากได้ภาพเล่าเรื่อง/thumbnail เด่น · ถ่ายสไลด์/colony/gel ใต้กล้องให้คม-สีตรงสำหรับ documentation/portfolio …"
@@ -1216,7 +1216,7 @@
       "method": "x3",
       "status": "draft",
       "effect": "neutral",
-      "stale": false,
+      "stale": true,
       "lab": true,
       "use_when": "pre-analytical/phlebotomy — ลำดับเจาะ/หลอด/ระบุตัว ให้ตัวอย่างเชื่อได้",
       "search_terms": "ค่าผิดปกติ/delta check fail → analytic หรือ pre-analytical? รีรันหรือเจาะใหม่? · สงสัย hemolysis/icteric/lipemic (HIL) → analyte ไหนพัง? reject หรือ report-with-comment? … รับสิ่งส่งตรวจ เก็บสิ่งส่งตรวจ เจาะเลือด ส่งตัวอย่าง"
@@ -1396,7 +1396,7 @@
       "method": "x3",
       "status": "draft",
       "effect": "neutral",
-      "stale": false,
+      "stale": true,
       "lab": false,
       "use_when": "วิจัยตลาด/คู่แข่ง — TAM/SAM/SOM + แหล่งเชื่อได้ vs marketing",
       "search_terms": "จะประเมินตลาดแล็บ/IVD ไทย ว่าใหญ่แค่ไหน โตมั้ย คุ้มเข้ามั้ย · จะอ่านคู่แข่ง (เจ้าตลาด IVD, แล็บเอกชน, แอป/ทูล MT) ว่าจริงๆ เก่ง/อ่อนตรงไหน · จะเปิดคลินิกแล็บ / ทำ Score-U…"
@@ -1481,14 +1481,14 @@
       "without": 4.2,
       "synthetic": false,
       "cat": "career",
-      "title": "โค้ชเส้นทางอาชีพ MT — bench → industry/commercial/AI (MT Career Strategy)",
+      "title": "เส้นทางอาชีพ MT งานราชการ เทียบข้อเสนอ หรือเขียนเรซูเม่ (MT Career)",
       "tier": "tie",
       "method": "x5",
       "status": "draft",
       "effect": "lift",
-      "stale": false,
+      "stale": true,
       "lab": false,
-      "use_when": "เส้นทางอาชีพ MT — bench→industry/commercial/AI + โครงรายได้/skill gap",
+      "use_when": "เลือกเส้นทางอาชีพ MT งานราชการ เทียบข้อเสนอ หรือเขียนประวัติสมัครงาน",
       "search_terms": "รู้สึกตันที่ bench / อยากเปลี่ยนสาย แต่ไม่รู้มีทางไหนบ้าง + เข้ายังไง · เล็งสาย industry/commercial (sales/product) หรือ data/AI แต่ไม่รู้ขาดอะไร · ทำงาน รพ.รัฐมาหลายปียั…"
     },
     {
@@ -1607,14 +1607,14 @@
       "without": 4.0,
       "synthetic": false,
       "cat": "career",
-      "title": "โค้ชกฎหมาย/จรรยาบรรณวิชาชีพ MT — ขอบเขต/ความลับ/เครื่องมือแพทย์ (MT Law & Ethics Judgment)",
+      "title": "ทวนขอบเขตวิชาชีพ MT ความลับ สื่อสาธารณะ และการจ้างงาน (MT Law and Ethics)",
       "tier": "tie",
       "method": "x5",
       "status": "draft",
       "effect": "neutral",
-      "stale": false,
+      "stale": true,
       "lab": false,
-      "use_when": "กฎหมาย/จรรยาบรรณ MT — ใบอนุญาต/ขอบเขตวิชาชีพ + ความลับ/PDPA",
+      "use_when": "แยกขอบเขตวิชาชีพ ความลับ การเผยแพร่ และการจ้างงาน",
       "search_terms": "ไม่แน่ใจว่างานนี้ MT ทำได้เอง / ต้องมี request / ต้องมีแพทย์ / ทำไม่ได้ · จะเอาข้อมูลคนไข้/เคสออกจากแล็บ (demo/case study/วิจัย) → ต้องทำอะไรก่อน · ขาย/demo เครื่องมือแพท…"
     },
     {
@@ -1751,15 +1751,15 @@
       "without": 5,
       "synthetic": false,
       "cat": "AImeta",
-      "title": "ติดตามความคืบหน้าแบบเห็นภาพ — วางคู่สกิลไหนก็ได้ (Visual Progress Tracker)",
+      "title": "ติดตามงานหลายขั้นข้ามรอบหรือเมื่อขอแผงสถานะ (Progress Tracker)",
       "tier": "tie",
       "method": "legacy",
       "status": "draft",
       "effect": "neutral",
-      "stale": false,
+      "stale": true,
       "lab": false,
-      "use_when": "วางคู่สกิลไหนก็ได้ → AI โชว์ checklist/flowchart ว่าทำถึงไหน",
-      "search_terms": "วางคู่สกิลที่มีหลายขั้น/แตกกิ่ง (bloodbank, choose-stat-test, data-project-survival, r2r flow ฯลฯ) แล้วอยากเห็น progress · งานยาวหลาย step อยากรู้ว่า AI ทำถึงไหน + เหลืออ…"
+      "use_when": "ติดตามงานข้ามรอบหรือเมื่อขอแผง ข้ามงานสั้นและสถานะเดิม",
+      "search_terms": "ผู้ใช้ขอแผงความคืบหน้า เช็กลิสต์ หรือผังขั้นตอน · งานหลายขั้นที่ต้องติดตามข้ามรอบหรือรอผู้รับยืนยัน"
     },
     {
       "slug": "python-coach",
@@ -1787,15 +1787,15 @@
       "without": 5,
       "synthetic": false,
       "cat": "research",
-      "title": "ผู้ช่วยสถิติงานวิจัย MT (R2R Stats Buddy)",
+      "title": "รันและแปลผลสถิติ R2R จากแผนวิเคราะห์ที่ตรวจแล้ว",
       "tier": "tie",
       "method": "legacy",
-      "status": "semi-stable",
+      "status": "draft",
       "effect": "neutral",
-      "stale": false,
+      "stale": true,
       "lab": false,
-      "use_when": "รัน + แปลผลสถิติ R2R",
-      "search_terms": ""
+      "use_when": "รันและแปลผล R2R ตามแผนที่เลือกไว้ ตรวจผลจากการรันจริง",
+      "search_terms": "ต้องการผลจากไฟล์ข้อมูลจริงตามแผนวิเคราะห์ หรือทวนผลรันก่อนเขียนรายงาน"
     },
     {
       "slug": "write-a-skill",
@@ -1841,15 +1841,15 @@
       "without": 3.7,
       "synthetic": false,
       "cat": "comms",
-      "title": "โค้ชสื่อสารสหวิชาชีพ — คุยภาษาหมอ/พยาบาล/เภสัช + golden-period (Interprofessional Communication)",
+      "title": "สื่อสารสหวิชาชีพและตรวจช่วงรับส่งงานข้ามเวร (Interprofessional Communication)",
       "tier": "tie",
       "method": "x5",
       "status": "draft",
       "effect": "neutral",
-      "stale": false,
+      "stale": true,
       "lab": false,
-      "use_when": "คุยสหวิชาชีพด้วยภาษาของเขา + golden-period: แจ้งเร็วสำคัญกว่าแจ้งครบ",
-      "search_terms": "ต้องโทร/คุยกับ แพทย์: ผลที่ขัดกัน, critical value, ผลเครื่อง vs manual ไม่ตรง, จะ challenge การ request/การยืนยันทำ · คุยกับ พยาบาล: ผลที่กระทบการ manage คนไข้ / specimen…"
+      "use_when": "สื่อสารสหวิชาชีพ ทวนรับและตรวจช่วงส่งงานข้ามเวร",
+      "search_terms": "ซ้อมส่งเวรเอกสาร ตรวจช่วงที่ผู้รับผิดชอบขาดหรือซ้อนกัน และติดตามการทวนรับ · ต้องโทร/คุยกับ แพทย์: ผลที่ขัดกัน, critical value, ผลเครื่อง vs manual ไม่ตรง, จะ challenge กา…"
     },
     {
       "slug": "content-creator-copyright",
@@ -1882,7 +1882,7 @@
       "method": "x3",
       "status": "draft",
       "effect": "neutral",
-      "stale": false,
+      "stale": true,
       "lab": false,
       "use_when": "ให้ AI ซักไซ้แผนก่อนลงมือ — หาจุดอ่อน/worst-case ก่อน decision แก้ยาก",
       "search_terms": "กำลังจะตัดสินใจที่ แก้ยาก/แพง/กระทบยาว: เปลี่ยนงาน, ลาออก, ลงเงินก้อน, เลือกหัวข้อ thesis, ซื้อของแพง · รู้สึก \"มั่นใจเกินไป\" กับแผน — อยากให้มีคนหาจุดที่ตัวเองมองข้าม · …"
@@ -1918,7 +1918,7 @@
       "method": "legacy",
       "status": "draft",
       "effect": "neutral",
-      "stale": false,
+      "stale": true,
       "lab": false,
       "use_when": "อธิบายเรื่องยากแบบเด็ก ป.3 (ไม่ผิด)",
       "search_terms": "อ่านคำตอบ/เอกสารแล้วงง อยากให้อธิบายใหม่ให้เข้าใจ · ต้องอธิบายให้ คนไข้ / คนในบ้าน / คนนอกสาย เข้าใจ · สอนน้อง/นักศึกษา"
@@ -1972,7 +1972,7 @@
       "method": "x3",
       "status": "draft",
       "effect": "neutral",
-      "stale": false,
+      "stale": true,
       "lab": true,
       "use_when": "Point-of-care testing — ให้แล็บนอกแล็บเชื่อได้เท่าแล็บกลาง + QC/connectivity",
       "search_terms": "ตัดสินใจว่างานนี้ควรใช้ POCT หรือส่งแล็บกลาง · วางระบบ QC/competency/connectivity สำหรับ POCT ในหน่วยงาน · เจอผล POCT ที่ขัดอาการ/ขัดแล็บกลาง → เชื่อตัวไหน"
@@ -1990,7 +1990,7 @@
       "method": "x3",
       "status": "draft",
       "effect": "backfire",
-      "stale": false,
+      "stale": true,
       "lab": false,
       "use_when": "เปิด/บริหารคลินิกแล็บ MT เอง — เลือกโมเดล + moat/unit economics",
       "search_terms": "คิดเปิดคลินิกแล็บ / ขยายสาขา / เลือกโมเดลธุรกิจ · ตัดสินว่าจะเข้าระบบรายได้รัฐ (เช่น Lab Anywhere/สปสช.) ไหม · ประเมินว่าคลินิกจะรอดภัยคุกคาม (รพ.เปิดศูนย์เอง, แล็บใหญ่, …"
@@ -2008,10 +2008,10 @@
       "method": "legacy",
       "status": "draft",
       "effect": "backfire",
-      "stale": false,
+      "stale": true,
       "lab": false,
-      "use_when": "ตั้ง AI เป็นทีมหลายตำแหน่งแบบบริษัท",
-      "search_terms": ""
+      "use_when": "แบ่งคนตรวจตามงาน ระบุผู้ปิดและหลักฐานตรงรุ่น",
+      "search_terms": "มีหลายฝ่ายที่ต้องส่งมอบหลักฐานต่างกัน หรือต้องกำหนดว่าใครตรวจและใครปิดงาน"
     },
     {
       "slug": "bloodbank-judgment",
@@ -2044,7 +2044,7 @@
       "method": "legacy",
       "status": "draft",
       "effect": "backfire",
-      "stale": false,
+      "stale": true,
       "lab": true,
       "use_when": "QC accept/reject (Westgard) + interference HIL + critical value + เครื่องล่ม/STAT triage",
       "search_terms": "ดู QC แล้วต้องตัดสิน accept หรือ reject run · Westgard ตัวไหน fire · L-J chart shift/trend แปลว่าอะไร · เจอ sample hemolyzed/lipemic/icteric/clotted → ปล่อยผลได้มั้ย ตัวไ… ควบคุมคุณภาพ เคมีคลินิก"
@@ -2062,9 +2062,9 @@
       "method": "legacy",
       "status": "draft",
       "effect": "backfire",
-      "stale": false,
+      "stale": true,
       "lab": false,
-      "use_when": "privacy/PDPA/security/ลิขสิทธิ์/ลงทุน — ไม่โดนหลอก",
+      "use_when": "แยกเรื่องบัญชีดิจิทัล ข้อมูล สิทธิ์สื่อ และข้อเสนอออนไลน์",
       "search_terms": "จะเก็บ/ใช้/แชร์ข้อมูลส่วนบุคคล (คนไข้/ผู้ใช้แอป) → ต้องทำตาม PDPA ยังไง · จะ de-identify ข้อมูลก่อนวิจัย/แชร์ · ทำคอนเทนต์ (กลัวผิดลิขสิทธิ์) · ตัดสินใจ security · ประเมิ…"
     },
     {
@@ -2075,12 +2075,12 @@
       "without": 5,
       "synthetic": false,
       "cat": "clinical",
-      "title": "โค้ชป้องกันการติดเชื้อ/biosafety — PPE/precaution/ห้องแยก (Infection Control & Biosafety Judgment)",
+      "title": "แยกงานควบคุมการติดเชื้อและความปลอดภัยด้านสารเคมี (Infection Control)",
       "tier": "back",
       "method": "legacy",
       "status": "draft",
       "effect": "backfire",
-      "stale": false,
+      "stale": true,
       "lab": true,
       "use_when": "IPC/biosafety + chemical/occupational safety — N95/precaution/เข็มตำ + formalin/spill/waste",
       "search_terms": "เคสนี้ใช้ PPE อะไร / precaution แบบไหน / ห้องความดันบวกหรือลบ · เข็มตำ/สัมผัสสารคัดหลั่ง → ทำอะไรต่อ · จัดการ specimen/เชื้อเสี่ยงในแล็บ (biosafety) · จัดการ สารเคมี/ไอระ…"
@@ -2098,7 +2098,7 @@
       "method": "legacy",
       "status": "draft",
       "effect": "backfire",
-      "stale": false,
+      "stale": true,
       "lab": false,
       "use_when": "สัมภาษณ์ตัวเองให้ลึก → master profile ที่ reuse ได้ (resume/สัมภาษณ์/pivot)",
       "search_terms": "จะทำ resume/CV/LinkedIn/cover letter แต่ \"ไม่รู้จะเขียนอะไรเกี่ยวกับตัวเอง\" · เตรียมสัมภาษณ์งาน / เปลี่ยนสาย / ตัดสินใจ career · อยากให้ AI (Claude/ChatGPT/Gemini) \"รู้จั…"
@@ -2116,7 +2116,7 @@
       "method": "legacy",
       "status": "draft",
       "effect": "backfire",
-      "stale": false,
+      "stale": true,
       "lab": false,
       "use_when": "จัดไฟล์ให้เป็นระเบียบ แล้วไม่หายอีก",
       "search_terms": ""
@@ -2134,7 +2134,7 @@
       "method": "legacy",
       "status": "draft",
       "effect": "backfire",
-      "stale": false,
+      "stale": true,
       "lab": true,
       "use_when": "screen vs confirm + antidote (OP/paraquat) + TDM timing",
       "search_terms": "\"screen แล้วต้อง confirm มั้ย?\" · \"positive รายงานเลยได้ไหม?\" · \"antidote ตัวนี้ให้อะไร?\" · OP / carbamate / paraquat / โลหะหนัก poisoning · \"เก็บ specimen อะไร / เจาะตอน…"
@@ -2152,7 +2152,7 @@
       "method": "legacy",
       "status": "draft",
       "effect": "backfire",
-      "stale": false,
+      "stale": true,
       "lab": false,
       "use_when": "งานเป๊ะให้ code ทำ AI เป็นคนคุม+ตรวจ",
       "search_terms": "งานมีการคำนวณ/จัดเรียง/แก้เงื่อนไขที่ต้องเป๊ะ (จัดเวร, คิดเงิน, สรุปตัวเลข, นับสต็อก) · เคยให้ AI ทำแล้วผลเพี้ยน/ไม่นิ่ง (ถามซ้ำได้คนละคำตอบ) · งานทำซ้ำบ่อย / ข้อมูลเยอะเ…"

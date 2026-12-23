@@ -53,13 +53,13 @@
 
 ### 🤖 ใช้ AI อย่างคม / ปลอดภัย
 - **ai-assistant-calibration** — ปรับ "นิสัยการตอบ" ของ AI ให้คม ตรงสไตล์คุณ `CALIBRATION`
-- **ai-agent-team** — ตั้ง AI เป็นทีมผู้เชี่ยวชาญหลายตำแหน่ง + หัวหน้าคอย route/รวบ `CALIBRATION`
+- **ai-agent-team** — ใช้เมื่อมีงานตรวจแยกฝ่ายหรือสิทธิ์ปิดงานต่างกัน `CALIBRATION`
 - **self-improving-agent** — ให้ agent จดบทเรียนจากความผิดพลาด เก่งขึ้นข้ามวัน `needs: persistent-memory`
 - **ab-test-judgment** — วัด prompt/skill ดีขึ้นจริงไหม ไม่ไล่จับ noise: control + delta-of-deltas · noise floor · weak vs frontier answerer · เมื่อไหร่ตัดสินด้วย review แทนเลข
 - **what-skill-do-i-need** — วินิจฉัยว่าคุณต้องการอะไรจริงๆ (skill? tool? ลงมือ? คนจริง?)
 - **offload-to-automation** — งานที่ต้องเป๊ะ (เลข/จัดเวร) โยนให้ code AI เป็นคนคุม+ตรวจ `CALIBRATION`
 - **anti-hallucination** — กัน + จับ AI มั่วข้อเท็จจริง/ตัวเลข/citation (สำคัญสายแพทย์) `CALIBRATION`
-- **progress-tracker** — วางคู่สกิลไหนก็ได้ → AI โชว์ความคืบหน้าเป็น checklist/flowchart (ทำถึงไหน·เลือกกิ่งไหน) `CALIBRATION`
+- **progress-tracker** — เปิดเมื่อขอแผงหรือต้องตามงานหลายขั้นข้ามรอบ ข้ามแผงเมื่อสถานะไม่เปลี่ยน `CALIBRATION`
 - **prompt-optimizer** — วินิจฉัยว่า prompt ของคุณ "พัง" ตรงไหน แล้วซ่อมให้ AI ตอบตรงเป้า — เน้น แก้สาเหตุที่ใช่ก่อน ไม่ใช่เติมคำสั่งมั่วจนยาวเฟื้อ
 - **verification-panel** — ก่อนเชื่อคำตอบสำคัญ ให้ AI ตั้ง "คณะตรวจ 3 มุม" ที่พยายาม หักล้างตัวเอง ไม่ใช่ปรบมือให้ตัวเอง — เน้น เจอจุดพังก่อนส่ง ไม่ใช่ส่งไปแล้วค่อยรู้ว่าพลาด
 - **token-budget-judgment** — AI จำได้แค่ "หน้าต่างความจำ" จำกัด — ใส่เกินมันจะลืมต้นแชต/มั่ว/ช้า; สกิลนี้สอนว่าเมื่อไหร่ควรแตกงาน สรุปย่อ หรือเริ่มแชตใหม่ ไม่ใช่ท่องตัวเลข token เ…
@@ -74,7 +74,7 @@
 - **humanize-ai-writing** — เกลางานที่ AI ร่างให้อ่านเหมือน คนเขียนจริง — ตัด "สัญญาณ AI" ที่อ่านแล้วรู้ทันที โดย คงข้อเท็จจริงและศัพท์เทคนิคให้ครบ ไม่ใช่ขัดให้ลื่นจนเนื้อเพี้ยน
 - **writing-judgment** — ช่วยตัดสินว่างานเขียนยาวชิ้นนี้ควร วางโครงแบบไหน + วางน้ำเสียงยังไง ให้ตรงจุดประสงค์และคนอ่าน — ไม่ใช่สั่ง AI เขียนรวดเดียวแล้วได้ของจืดๆ เหมือนกันทุก…
 - **report-up-judgment** — แปลงเรื่องเทคนิคในแล็บ → สารที่หัวหน้าแล็บ/ผอ.รพ./ฝ่ายบริหาร/คณะกรรมการ "อ่านปุ๊บรู้ปั๊บ" ว่ากระทบอะไรและต้องตัดสินใจอะไร — โดยไม่บิดข้อเท็จจริง
-- **interprofessional-communication-judgment** — คุยกับสหวิชาชีพแนวราบด้วย "ภาษาเขา": หมอ=ผลกระทบต่อคนไข้ (ไม่ใช่ภาษา vendor/แล็บ) · พยาบาล=ผูกการ manage คนไข้ + สร้างสัมพันธ์ · ห้องยา/TDM/PGx=ภาษายา + **golden-period** (เจอปัญหารีบแจ้งตามสาย เร็ว>ครบ ก่อนพ้นหน้าต่างที่ยังแก้ง่าย) — คู่แนวราบของ report-up
+- **interprofessional-communication-judgment** — ทวนช่วงส่งงานข้ามเวรในแบบฝึกเอกสาร · คุยกับสหวิชาชีพแนวราบด้วย "ภาษาเขา": หมอ=ผลกระทบต่อคนไข้ (ไม่ใช่ภาษา vendor/แล็บ) · พยาบาล=ผูกการ manage คนไข้ + สร้างสัมพันธ์ · ห้องยา/TDM/PGx=ภาษายา + **golden-period** (เจอปัญหารีบแจ้งตามสาย เร็ว>ครบ ก่อนพ้นหน้าต่างที่ยังแก้ง่าย) — คู่แนวราบของ report-up
 - **receiving-review-judgment** — รับ feedback (code review/รีวิวเปเปอร์/หัวหน้าติ/codex-CI) ให้เป็น: triage **take/drop/push-back** · เมื่อไหร่แย้ง (ไม่ caved/ไม่ ego) + disagree-and-commit **ยกเว้น correctness/security/legal** · อ่าน nit ที่ชี้ root · feedback จาก AI = **verify ก่อน apply** ไม่เชื่อดิบ
 - **interactive-course** — เปลี่ยน AI จาก "เครื่องเทเนื้อหายาว" → ติวเตอร์ที่พาเดินทีละขั้น — อธิบายสั้น → หยุดถามเช็ค → ปรับระดับตามคำตอบ ไม่ใช่ lecture รวดเดียวจบ
 
@@ -111,13 +111,13 @@
 - **ml-judgment** — เลือก paradigm/classifier/metric/validation (6 decision forks) + กับดัก ML (leakage, tune บน test)
 - **cv-judgment** — เลือกเทคนิควิเคราะห์ภาพ (preprocess/edge/feature/classical-vs-deep/segment) + เลน blood-smear/cell ML
 - **optimization-judgment** — เลือกวิธี optimize (LP vs heuristic vs simulation) + อ่าน shadow price + กับดัก (ลืม constraint)
-- **data-project-survival** — รันโปรเจกต์ data/ML ตาม CRISP-DM (9 จุดตัดสินใจ: phase/goal/missing/scale/SMOTE/eval) + ประเมิน vendor
+- **data-project-survival** — พิจารณาเดินหน้าหรือหยุดโครงการ ตรวจข้อมูลรั่วและคำอ้างของผู้ขาย
 - **data-science-workflow** — จะทำโปรเจกต์ data science แล้วงงว่า "ตอนนี้อยู่ตรงไหน · ทำอะไรต่อ · เมื่อไหร่ต้องวนกลับ" → โค้ชนี้เป็น แผนที่ phase ทั้งโปรเจกต์ ตอบว่า "อยู่ phase ไห…
 - **ml-engineering-workflow** — เลือกโมเดลเสร็จแล้ว ทีนี้จะ train→deploy→monitor ยังไงให้ใช้จริงได้นานโดยไม่พังเงียบ — โค้ชนี้ตอบ "ทำอะไรเมื่อไหร่" กับ "พังตรงไหน" ของงานวิศวกรรมหลัง…
 - **debugging-judgment** — โค้ด/สคริปต์พังแล้วงงว่า "ผิดตรงไหน" → skill นี้ช่วย วางลำดับไล่บั๊กให้มีวินัย เพื่อเจอ *สาเหตุจริง* ไม่ใช่เดาแล้วแปะแก้มั่วจนพังเพิ่ม
 - **tdd-judgment** — เขียนสคริปต์คำนวณ/parse ผลแล็บแล้วไม่แน่ใจว่า "ต้องเทสต์อะไร เทสต์ตอนไหน" → skill นี้ช่วย เลือกว่าอันไหนคุ้มเทสต์ + จับเทสต์ที่ผ่านแต่ไม่จับบั๊ก ไม่ใช…
 - **ai-coding-guardrails** — คุณไม่ต้องเขียนโค้ดเป็นก็คุม AI ได้ — skill นี้ให้ "กฎสั่งงาน" ที่กันไม่ให้ AI เขียนเกินจำเป็น เดาเงียบๆ หรือรื้อของที่ใช้อยู่จนพัง
-- **spreadsheet-judgment** — ใช้ Excel/Sheets กับข้อมูลแล็บให้ถูก + กัน silent error (date auto-convert · เลขกลายเป็นข้อความ · copy เพี้ยน) — เน้น จุดที่ spreadsheet โกหกเงียบๆ
+- **spreadsheet-judgment** — กระทบยอดทะเบียนหลังย้ายระบบ · ใช้ Excel/Sheets กับข้อมูลแล็บให้ถูก + กัน silent error (date auto-convert · เลขกลายเป็นข้อความ · copy เพี้ยน) — เน้น จุดที่ spreadsheet โกหกเงียบๆ
 - **mt-databases** — เก็บข้อมูล MT ควรใช้ Sheets vs Access vs SQL เมื่อไหร่ · ออกแบบ structure กันพัง · backup/สิทธิ์เข้าถึง — เน้น เลือกเครื่องมือตามขนาด/ความเสี่ยง ไม่ over-engineer
 - **git-workflow-judgment** — git หน้างาน: branch/commit/merge/resolve conflict · main protect + PR flow · กู้งานที่ "หาย" (orphan commit/reflog) · CRLF/CI drift ข้าม platform — ยึด `git diff` เป็นความจริง ไม่เชื่อ "done"
 
@@ -139,7 +139,7 @@
 `critical-appraisal-judgment` (อ่าน lit + หา gap) → `r2r-research-proposal` (โจทย์) → `research-design-judgment` (design+bias+IRB) → `sample-size-power` (N) → `choose-stat-test` (test) → `r2r-stats` (รัน) → `research-section-drafting` (ร่าง 5 ส่วน) → `manuscript-judgment` (เขียน/ตีพิมพ์) + `polite-but-clear` (ตอบ reviewer)
 
 **💻 โปรเจกต์ data/ML**
-`data-project-survival` (วางโครง) → `ml-judgment` (เลือกโมเดล/metric) → `cv-judgment` (ถ้าเป็นภาพ) → `python-coach`/`db-judgment` (เขียนจริง) → `offload-to-automation` + `anti-hallucination` (กันพลาด + verify)
+`data-science-workflow` (วางโครง) → `data-project-survival` (เมื่อประเมินความเสี่ยงหรือผู้ขาย) → `ml-judgment` (เลือกโมเดล/metric) → `cv-judgment` (ถ้าเป็นภาพ) → `python-coach`/`db-judgment` (เขียนจริง) → `offload-to-automation` + `anti-hallucination` (กันพลาด + verify)
 
 **🤖 ใช้ AI ให้คม + ปลอดภัย**
 `what-skill-do-i-need` (ขาดอะไร) → `ai-assistant-calibration` (ตั้งนิสัย) → `ai-agent-team` (ตั้งทีม) → `offload-to-automation` + `anti-hallucination` (กันพลาด) → `self-improving-agent` (เก่งขึ้นข้ามวัน)
@@ -156,7 +156,7 @@
 **🛠️ จัดการงาน / ทรัพยากร**
 `never-lose-a-file` (จัดไฟล์) + `optimization-judgment` (จัดเวร/จัดสรร) + `offload-to-automation` (อัตโนมัติ)
 
-> เคล็ด: ไม่รู้จะเริ่ม combo ไหน → เริ่มที่ `what-skill-do-i-need` · อยากให้ AI route เอง → ใช้ `ai-agent-team` เป็นหัวหน้าทีม · **อยากเห็น AI ทำถึงไหน → วาง `progress-tracker` คู่ combo ไหนก็ได้**
+> เคล็ด: ไม่รู้จะเริ่ม combo ไหน → เริ่มที่ `what-skill-do-i-need` · แยกคนตรวจเมื่อจำเป็นด้วย `ai-agent-team` · เปิด `progress-tracker` เมื่อขอแผงหรือต้องตามงานหลายขั้นข้ามรอบ
 
 ---
 

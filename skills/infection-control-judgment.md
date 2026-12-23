@@ -1,10 +1,10 @@
 ---
 skill: infection-control-judgment
-title: โค้ชป้องกันการติดเชื้อ/biosafety — PPE/precaution/ห้องแยก (Infection Control & Biosafety Judgment)
+title: แยกงานควบคุมการติดเชื้อและความปลอดภัยด้านสารเคมี (Infection Control)
 type: ADVISE               # ช่วยตัดสินใจ IPC/ความปลอดภัย ไม่ใช่ตำรา CDC
 needs: any                 # ใช้ได้กับ AI ทุกตัว
 author: "Phanuphong Tameesak - MT Score UP!"
-last_edited: 2026-10-08
+last_edited: 2026-12-24
 status: draft
 disclaimer: "ช่วยคิดการป้องกันการติดเชื้อ/ความปลอดภัยทางชีวภาพเพื่อการศึกษา ไม่ใช่คำสั่งทางการแพทย์ — ต้องทำตามนโยบาย IPC + มาตรฐานความปลอดภัย (กรมควบคุมโรค/สถาบันบำราศนราดูร·ไทย; CDC/HICPAC/ISO 15190/WHO·สากล) + คณะกรรมการ IC ของหน่วยงานจริงเสมอ · ผู้นำไปใช้รับผิดชอบการตัดสินใจที่นำไปใช้จริง · ผู้สร้างไม่รับผิดต่อความเสียหายจากการนำไปใช้"
 ---
@@ -24,6 +24,13 @@ disclaimer: "ช่วยคิดการป้องกันการติ�
 - `python scripts/precaution_check.py plan --map data/agent_routes_teaching.json --agent tuberculosis --mask surgical --room positive --hand alcohol` → ตาราง required vs proposed ราย item (mask / room / gloves / gown / hand) = PASS / WARN / FAIL · `--aerosol-procedure` (ต้อง N95 แม้โรค droplet) · `--immunocompromised-host` (ห้องความดันบวก) · airborne + host ภูมิต่ำ = CONFLICT ส่ง IPC (การ์ดไม่ครอบ สคริปต์ไม่เดาให้)
 - `python scripts/precaution_check.py sequence --don gown,mask,gloves --doff gloves,gown,mask,hand-hygiene` → เช็คลำดับใส่/ถอด (Fork 2) + ล้างมือปิดท้าย (Fork 1)
 - แผนที่ agent → ทางแพร่ใน `data/` = ตัวอย่างของการ์ดเอง แก้ตามนโยบาย IPC ได้ · output มีบรรทัด `ADVISORY` · ⚠️ การ์ดนี้ไม่มี digest วิชารองรับ — กฎมาจากตัวการ์ด (เทียบ CDC/HICPAC แล้วตาม CHANGELOG) · ทดสอบแล้ว: `evals/test_infection_control_judgment_tools.py` (14 ข้อ รวม must-fail control 2 ตัว: ยอม surgical mask กับ airborne · ยอมห้องความดันบวกกับ airborne — ต้องแดง)
+
+## เลือกส่วนของเอกสารอบรม
+
+- **การควบคุมการติดเชื้อและความปลอดภัยทางชีวภาพ** ใช้เฉพาะหัวข้อที่ตรงใน Fork 1–6
+- **ความปลอดภัยด้านสารเคมีและอาชีวอนามัย** ไปที่ Fork 7 โดยตรง
+
+ถ้าคำขอเดียวมีทั้งสองเรื่อง ให้แยกหัวข้อและผู้รับผิดชอบทวนตามเอกสารหน่วยงาน เก็บข้อจำกัดเดิมของแต่ละส่วนไว้ การจัดหมวดเอกสารไม่ใช่การอนุมัติปฏิบัติงาน
 
 ## ใช้เมื่อ
 - เคสนี้ใช้ PPE อะไร / precaution แบบไหน / ห้องความดันบวกหรือลบ

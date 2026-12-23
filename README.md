@@ -67,13 +67,13 @@
 | [ml-judgment](./skills/ml-judgment.md) | เลือกโมเดล/metric/validation ML + เลี่ยงกับดัก |
 | [cv-judgment](./skills/cv-judgment.md) | เลือกเทคนิควิเคราะห์ภาพ + เลน blood smear/เซลล์ |
 | [optimization-judgment](./skills/optimization-judgment.md) | เลือกวิธี optimize (LP/heuristic/sim) จัดเวร/ทรัพยากร |
-| [data-project-survival](./skills/data-project-survival.md) | โปรเจกต์ data/ML ไม่ให้ล้ม + ประเมิน vendor |
+| [data-project-survival](./skills/data-project-survival.md) | ตัดสินใจเดินหน้าหรือพักโครงการ ตรวจข้อมูลรั่วและคำอ้างผู้ขาย |
 | [data-science-workflow](./skills/data-science-workflow.md) | เดินโปรเจกต์ DS ตาม CRISP-DM — อยู่ phase ไหน + กัน data leakage |
 | [ml-engineering-workflow](./skills/ml-engineering-workflow.md) | นำโมเดลขึ้นใช้จริง — train ซ้ำได้ + monitor drift/rollback |
 | [tdd-judgment](./skills/tdd-judgment.md) | เขียนเทสต์ให้คุ้ม + TDD — เทสต์อะไรก่อน ไม่หลงว่าผ่านแล้วชัวร์ |
 | [debugging-judgment](./skills/debugging-judgment.md) | ดีบักมีวินัย — reproduce→trace→falsify หา root cause ไม่ปะ symptom |
 | [ai-coding-guardrails](./skills/ai-coding-guardrails.md) | กันกับดักให้ AI เขียนโค้ด — ขอบเขตแคบ + กัน over-engineer |
-| [spreadsheet-judgment](./skills/spreadsheet-judgment.md) | ใช้ Excel/Sheets ให้ถูก + กัน silent error ในข้อมูลแล็บ |
+| [spreadsheet-judgment](./skills/spreadsheet-judgment.md) | ตรวจ Excel/Sheets และกระทบยอดทะเบียนเมื่อรหัสเปลี่ยนความหมาย |
 | [mt-databases](./skills/mt-databases.md) | เก็บข้อมูล MT — Sheets vs Access vs SQL เลือกเมื่อไหร่ + กันพัง |
 | [git-workflow-judgment](./skills/git-workflow-judgment.md) | Git — branch/commit/merge/conflict ไม่ให้งานหาย + กู้ commit ที่หาย |
 
@@ -84,7 +84,7 @@
 | [research-design-judgment](./skills/research-design-judgment.md) | เลือก study design + กัน bias/confounder + gate IRB |
 | [choose-stat-test](./skills/choose-stat-test.md) | เลือก statistical test ให้ถูกตัว |
 | [sample-size-power](./skills/sample-size-power.md) | หาขนาดตัวอย่าง N (power analysis) |
-| [r2r-stats](./skills/r2r-stats.md) | รัน + แปลผลสถิติ R2R |
+| [r2r-stats](./skills/r2r-stats.md) | รันและแปลผล R2R ตามแผนที่เลือกไว้ ตรวจผลจากการรันจริง |
 | [research-section-drafting](./skills/research-section-drafting.md) | ร่าง 5 ส่วนงานวิจัยจากไอเดีย (บทนำ/วิธี/ผล/อภิปราย) — ไม่ให้ AI มั่วผล/อ้างอิง |
 | [manuscript-judgment](./skills/manuscript-judgment.md) | เขียน manuscript/proposal (IMRaD) ให้ผ่าน reviewer |
 | [critical-appraisal-judgment](./skills/critical-appraisal-judgment.md) | อ่าน/ประเมินงานวิจัย + หา gap + ประเมิน test (sens/spec/PPV) |
@@ -98,12 +98,12 @@
 | skill | ช่วยอะไร |
 |---|---|
 | [ai-assistant-calibration](./skills/ai-assistant-calibration.md) | คาลิเบรต AI ให้ตอบคม ตรงนิสัยคุณ |
-| [ai-agent-team](./skills/ai-agent-team.md) | ตั้ง AI เป็นทีมหลายตำแหน่งแบบบริษัท |
+| [ai-agent-team](./skills/ai-agent-team.md) | แบ่งคนตรวจตามงาน ระบุผู้ปิดและหลักฐานตรงรุ่น |
 | [self-improving-agent](./skills/self-improving-agent.md) | ให้ agent เรียนรู้จากความผิดพลาด |
 | [what-skill-do-i-need](./skills/what-skill-do-i-need.md) | วินิจฉัยว่าคุณต้องการ skill ไหนจริงๆ |
 | [offload-to-automation](./skills/offload-to-automation.md) | งานเป๊ะให้ code ทำ AI เป็นคนคุม+ตรวจ |
 | [anti-hallucination](./skills/anti-hallucination.md) | กัน + จับ AI มั่วข้อเท็จจริง/อ้างอิง |
-| [progress-tracker](./skills/progress-tracker.md) | วางคู่สกิลไหนก็ได้ → AI โชว์ checklist/flowchart ว่าทำถึงไหน |
+| [progress-tracker](./skills/progress-tracker.md) | ติดตามงานข้ามรอบหรือเมื่อขอแผง ข้ามงานสั้นและสถานะเดิม |
 | [ab-test-judgment](./skills/ab-test-judgment.md) | วัด prompt/skill ดีขึ้นจริงไหม — ไม่ไล่จับ noise + รู้ noise floor |
 | [prompt-optimizer](./skills/prompt-optimizer.md) | เขียน/ซ่อม prompt ให้ AI ตอบตรง — แก้ที่สาเหตุ ไม่ยัดยาวเฟ้อ |
 | [verification-panel](./skills/verification-panel.md) | ตั้งคณะตรวจ 3 มุม (Factual/Logic/Context) ก่อนเชื่อคำตอบ high-stakes |
@@ -121,7 +121,7 @@
 | [humanize-ai-writing](./skills/humanize-ai-writing.md) | เกลางานที่ AI ร่างให้เป็นคนเขียน — ตัดสัญญาณ AI โดยคงความถูกต้อง |
 | [writing-judgment](./skills/writing-judgment.md) | เขียนงานยาวมีโครง+น้ำเสียง — เลือกโครงตามผู้อ่าน (≠ manuscript วิชาการ) |
 | [report-up-judgment](./skills/report-up-judgment.md) | สื่อสารขึ้นผู้บริหาร — bottom-line first + แปลเทคนิค→ผลกระทบ |
-| [interprofessional-communication-judgment](./skills/interprofessional-communication-judgment.md) | คุยสหวิชาชีพด้วยภาษาของเขา + golden-period: แจ้งเร็วสำคัญกว่าแจ้งครบ |
+| [interprofessional-communication-judgment](./skills/interprofessional-communication-judgment.md) | สื่อสารสหวิชาชีพ ทวนรับและตรวจช่วงส่งงานข้ามเวร |
 | [receiving-review-judgment](./skills/receiving-review-judgment.md) | รับรีวิว/คำติ — take/drop/push-back ไม่ caved ไม่ ego + อ่าน nit ทะลุ |
 
 ### 🧭 ชีวิต / อาชีพ
@@ -130,12 +130,12 @@
 | [ikigai-finder](./skills/ikigai-finder.md) | หา ikigai แบบไม่หลอกตัวเอง |
 | [self-development-coach](./skills/self-development-coach.md) | โค้ชพัฒนาตัวเองแบบตรงไปตรงมา |
 | [know-yourself](./skills/know-yourself.md) | สัมภาษณ์ตัวเองให้ลึก → master profile ที่ reuse ได้ (resume/สัมภาษณ์/pivot) |
-| [mt-career-judgment](./skills/mt-career-judgment.md) | เส้นทางอาชีพ MT — bench→industry/commercial/AI + โครงรายได้/skill gap |
+| [mt-career-judgment](./skills/mt-career-judgment.md) | เลือกเส้นทางอาชีพ MT งานราชการ เทียบข้อเสนอ หรือเขียนประวัติสมัครงาน |
 | [professional-voice-exit-judgment](./skills/professional-voice-exit-judgment.md) | ไม่เห็นด้วยกับองค์กร/สภาวิชาชีพ → voice/exit/loyalty + อ่าน governance |
-| [digital-judgment](./skills/digital-judgment.md) | privacy/PDPA/security/ลิขสิทธิ์/ลงทุน — ไม่โดนหลอก |
+| [digital-judgment](./skills/digital-judgment.md) | แยกเรื่องบัญชีดิจิทัล ข้อมูล สิทธิ์สื่อ และข้อเสนอออนไลน์ |
 | [finance-judgment](./skills/finance-judgment.md) | การเงิน/ลงทุน/อ่านงบ/ธุรกิจ — ลำดับเงิน + กันกับดัก/scam |
 | [financial-statement-judgment](./skills/financial-statement-judgment.md) | อ่านงบ 5 ฉบับ + คุณภาพกำไร (CFO) + จับ window-dressing |
-| [mt-law-ethics-judgment](./skills/mt-law-ethics-judgment.md) | กฎหมาย/จรรยาบรรณ MT — ใบอนุญาต/ขอบเขตวิชาชีพ + ความลับ/PDPA |
+| [mt-law-ethics-judgment](./skills/mt-law-ethics-judgment.md) | แยกขอบเขตวิชาชีพ ความลับ การเผยแพร่ และการจ้างงาน |
 | [mt-exam-strategy-judgment](./skills/mt-exam-strategy-judgment.md) | กลยุทธ์สอบใบประกอบฯ MT — บริหารเวลา/blueprint + จับ distractor |
 | [grill-my-plan](./skills/grill-my-plan.md) | ให้ AI ซักไซ้แผนก่อนลงมือ — หาจุดอ่อน/worst-case ก่อน decision แก้ยาก |
 | [pomodoro-focus](./skills/pomodoro-focus.md) | โฟกัสแบบ Pomodoro สำหรับคนเข้าเวร — เลือก cycle ตามงาน/พลังงาน |

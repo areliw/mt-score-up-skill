@@ -4,7 +4,7 @@ title: โค้ช pre-analytical — เจาะ/หลอด/ระบุต
 type: ADVISE               # ช่วยตัดสินใจคุณภาพตัวอย่าง ไม่ใช่ตำราเทคนิคเจาะ
 needs: any                 # ใช้ได้กับ AI ทุกตัว
 author: "Phanuphong Tameesak - MT Score UP!"
-last_edited: 2026-10-08
+last_edited: 2026-12-24
 status: draft
 disclaimer: "ช่วยคิดเรื่องคุณภาพตัวอย่างก่อนวิเคราะห์เพื่อการศึกษา ไม่ใช่คำสั่งทางการแพทย์และไม่ตัดสินใจแทน · ตัวอย่างผิด = ผลผิด = หมอรักษาผิด → ทุก reject/accept/แก้ค่า ต้องทำตาม SOP แลบ + ยืนยันกับ MT ผู้รับผิดชอบ; การระบุตัวผู้ป่วย/wrong-blood-in-tube เกี่ยวชีวิตโดยตรง · ผู้นำไปใช้รับผิดชอบการตัดสินใจที่นำไปใช้จริง · ผู้สร้างไม่รับผิดต่อความเสียหายจากการนำไปใช้"
 ---
@@ -23,6 +23,12 @@ disclaimer: "ช่วยคิดเรื่องคุณภาพตัว�
 - `python scripts/order_of_draw.py serum edta citrate --winged` — หลอดเรียงตามที่เจาะจริง → ตารางลำดับ + คู่ที่กลับลำดับพร้อมผล carryover (EDTA → K↑ Ca↓ ปลอม) + เตือน discard tube · เขียน `tube:test+test` (เช่น `citrate:PT edta:CBC serum:K`) เพื่อเช็คว่า test อยู่ถูกหลอด (K จาก EDTA, BUN-urease ในหลอด NaF, PCR ในหลอด heparin = `FAIL`) · test ที่สคริปต์ไม่มีกฎ = `NO-RULE` ไม่ได้แปลว่าผ่าน
 - `python scripts/specimen_check.py specimen.json --hi-limit <SOP> --min-fill <SOP> --max-hours <SOP>` — ไล่ checklist: identity (2 identifiers, label ข้างเตียง) → HIL → clot/fill/Hct → IV line → ขนส่ง/stability → บอก analyte ที่ **ห้ามรายงาน (now)** + ACCEPT/HOLD/RECOLLECT/REJECT · cutoff HIL/fill/stability = ค่าของแล็บ ต้องใส่เอง · ช่องที่ไม่ได้กรอก = `NOT CHECKED` (identity ไม่ได้กรอก = HOLD) ไม่นับว่าผ่าน
 - สคริปต์ = ตัวช่วยตรวจ ไม่ใช่ผู้ตัดสิน: ทุก output มีบรรทัด `ADVISORY` · reject/accept จริงตาม SOP + MT ผู้รับผิดชอบ · ทดสอบแล้ว: `evals/test_preanalytical_tools.py` (32 ข้อ รวม must-fail control: ตารางลำดับที่ให้ EDTA มาก่อน serum, รายชื่อ hemolysis ที่ไม่มี K, และการนับช่องว่างเป็นผ่าน — ทั้งสามต้องแดง)
+
+## เมื่อโจทย์เป็นการส่งมอบเอกสารจำลอง
+
+แยกเวลานัด เวลาที่ส่ง และเวลารับจริงตามหลักฐาน จัดเหตุการณ์ตามลำดับแล้วระบุเวลาเริ่ม สิ้นสุด และระยะห่างเป็นนาทีของช่วงที่ยังยืนยันผู้รับไม่ได้ พร้อมเอกสารที่ต้องตามทวน ป้ายจองหรือเวลาที่เพิ่งกรอกย้อนหลังยังยืนยันการรับจริงไม่ได้
+
+ถ้าต้องตรวจความต่อเนื่องข้ามเวร ให้ใช้ส่วนตรวจช่วงส่งงานใน [interprofessional-communication-judgment](../skills/interprofessional-communication-judgment.md) แล้วส่งต่อเฉพาะช่วงที่ติดปัญหา ข้อสรุปนี้ใช้กับแบบฝึกเอกสารเท่านั้น
 
 ## ใช้เมื่อ
 - ค่าผิดปกติ/delta check fail → analytic หรือ pre-analytical? รีรันหรือเจาะใหม่?

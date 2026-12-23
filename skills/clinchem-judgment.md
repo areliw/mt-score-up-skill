@@ -4,7 +4,7 @@ title: ตัวช่วยตัดสินใจแล็บเคมีค�
 type: ADVISE
 needs: any
 author: "Phanuphong Tameesak - MT Score UP!"
-last_edited: 2026-10-08
+last_edited: 2026-12-24
 status: draft
 disclaimer: "skill นี้เป็นตัวช่วย 'คิด' สำหรับการตัดสินใจในแล็บเคมีคลินิกเพื่อการศึกษา ไม่ใช่คำสั่งทางการแพทย์และไม่ใช่ผู้ตัดสินแทน. ปล่อยผลผิด 1 ค่า = หมอรักษาผิด 1 คน — นี่คือความปลอดภัยผู้ป่วยโดยตรง. AI ช่วยไล่ logic/Westgard/interference เท่านั้น ทุกการตัดสิน accept/reject/report ต้องเป็นไปตาม SOP + QC policy ของแล็บ และยืนยันกับ MT/ผู้มีอำนาจลงนามก่อนเสมอ. ผู้นำไปใช้รับผิดชอบการตัดสินใจที่นำไปใช้จริง · ผู้สร้างไม่รับผิดต่อความเสียหายจากการนำไปใช้"
 ---
@@ -28,6 +28,14 @@ disclaimer: "skill นี้เป็นตัวช่วย 'คิด' สำ
 - สคริปต์ = ตัวช่วยตรวจ ไม่ใช่ผู้ตัดสิน: ทุก output มีบรรทัด `ADVISORY` · การตัดสิน accept/reject จริงตาม QC policy ของแล็บ + ผู้ลงนาม · ทดสอบแล้ว: `evals/test_clinchem_tools.py` (17 ข้อ รวม must-fail control: R₄ₛ ข้าม run และ SD หาร n ต้องแดง)
 
 > 🛑 **RED FLAGS — เจอข้อใด = HOLD ห้ามปล่อยผล ยืนยัน QC + sample + ผู้ลงนามก่อน:** run ที่ Westgard FAIL · critical value (K⁺/glucose/Ca/troponin) · HIL กระทบ analyte (hemolysis → K⁺, lipemia, icterus) · ผลขัด delta-check/clinical ชัด · สงสัย calibration drift. — ปล่อยผิด 1 ค่า = รักษาผิด 1 คน
+
+## แยกคำถามก่อนเปิดรายละเอียด
+
+- ทวนคุณภาพของการวัด → ใช้ `clinchem-judgment` เมื่อต้องจัดหลายคำขอให้ตอบครบทุกข้อเรียงตามลำดับ
+- มีผลที่ผ่านการทวนแล้วและถามความหมายตามระบบอวัยวะ → ใช้ [chemistry-interpretation-judgment](../skills/chemistry-interpretation-judgment.md)
+- ถามสถานะการอนุมัติหรือผู้มีสิทธิ์ปล่อยรายงาน → ใช้ [result-release-judgment](../skills/result-release-judgment.md)
+
+ถ้าถามหลายเรื่อง ให้แยกว่ามีหลักฐานของขั้นใดแล้วและขั้นใดยังรอผู้รับผิดชอบ การผ่านขั้นหนึ่งไม่ให้สิทธิ์ทำอีกขั้นโดยอัตโนมัติ
 
 ## ใช้เมื่อ
 - ดู QC แล้วต้องตัดสิน accept หรือ reject run · Westgard ตัวไหน fire · L-J chart shift/trend แปลว่าอะไร

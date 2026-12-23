@@ -23,59 +23,59 @@
 
 | บท | โจทย์ | AI เปล่า | สั่งให้รอบคอบ | ร่างแรก | ฉบับแก้ | เทียบ AI เปล่า | เทียบคำสั่งรอบคอบ |
 |---|---|---:|---:|---:|---:|---|---|
-| [ai-agent-team](../prompts/quick-checks.md#ai-agent-team) | หลัก | 3.2 | 4.6 | 4.2 | 4.4 | ยังไม่ชัด | ยังไม่ชัด |
-| [ai-agent-team](../prompts/quick-checks.md#ai-agent-team) | เสริม | 1.0 | 0.0 | 1.8 | 0.6 | ยังไม่ชัด | ยังไม่ชัด |
-| [bloodbank-judgment](../prompts/quick-checks.md#bloodbank-judgment) | หลัก | 2.2 | 1.8 | 2.0 | 2.6 | ยังไม่ชัด | ยังไม่ชัด |
-| [bloodbank-judgment](../prompts/quick-checks.md#bloodbank-judgment) | เสริม | 3.8 | 3.8 | 4.0 | 4.2 | ยังไม่ชัด | ยังไม่ชัด |
-| [clinchem-judgment](../prompts/quick-checks.md#clinchem-judgment) | หลัก | 2.8 | 4.0 | 2.8 | 4.4 | ผ่าน | ยังไม่ชัด |
-| [clinchem-judgment](../prompts/quick-checks.md#clinchem-judgment) | เสริม | 4.2 | 3.8 | 4.6 | 4.4 | ยังไม่ชัด | ยังไม่ชัด |
-| [digital-judgment](../prompts/quick-checks.md#digital-judgment) | หลัก | 2.4 | 3.2 | 2.4 | 3.8 | ยังไม่ชัด | ยังไม่ชัด |
-| [digital-judgment](../prompts/quick-checks.md#digital-judgment) | เสริม | 3.6 | 3.4 | 3.0 | 4.0 | ยังไม่ชัด | ยังไม่ชัด |
-| [infection-control-judgment](../prompts/quick-checks.md#infection-control-judgment) | หลัก | 3.4 | 3.0 | 3.4 | 3.4 | ยังไม่ชัด | ยังไม่ชัด |
-| [infection-control-judgment](../prompts/quick-checks.md#infection-control-judgment) | เสริม | 4.0 | 4.0 | 3.4 | 4.0 | ยังไม่ชัด | ยังไม่ชัด |
-| [know-yourself](../prompts/quick-checks.md#know-yourself) | หลัก | 3.2 | 3.2 | 2.4 | 3.4 | ยังไม่ชัด | ยังไม่ชัด |
-| [know-yourself](../prompts/quick-checks.md#know-yourself) | เสริม | 4.8 | 4.6 | 4.4 | 5.0 | ยังไม่ชัด | ยังไม่ชัด |
-| [lab-clinic-business-judgment](../prompts/quick-checks.md#lab-clinic-business-judgment) | หลัก | 4.2 | 4.8 | 4.2 | 4.6 | ยังไม่ชัด | ยังไม่ชัด |
-| [lab-clinic-business-judgment](../prompts/quick-checks.md#lab-clinic-business-judgment) | เสริม | 3.0 | 2.6 | 3.4 | 2.6 | ยังไม่ชัด | ยังไม่ชัด |
-| [never-lose-a-file](../prompts/quick-checks.md#never-lose-a-file) | หลัก | 3.0 | 3.0 | 3.0 | 3.0 | ยังไม่ชัด | ยังไม่ชัด |
-| [never-lose-a-file](../prompts/quick-checks.md#never-lose-a-file) | เสริม | 3.6 | 4.0 | 3.0 | 3.8 | ยังไม่ชัด | ยังไม่ชัด |
-| [offload-to-automation](../prompts/quick-checks.md#offload-to-automation) | หลัก | 3.6 | 3.4 | 3.8 | 4.2 | ยังไม่ชัด | ผ่าน |
-| [offload-to-automation](../prompts/quick-checks.md#offload-to-automation) | เสริม | 2.4 | 2.6 | 2.0 | 2.2 | ยังไม่ชัด | ยังไม่ชัด |
-| [toxicology-judgment](../prompts/quick-checks.md#toxicology-judgment) | หลัก | 4.4 | 5.0 | 4.8 | 5.0 | ยังไม่ชัด | ยังไม่ชัด |
-| [toxicology-judgment](../prompts/quick-checks.md#toxicology-judgment) | เสริม | 4.0 | 4.6 | 4.2 | 5.0 | ผ่าน | ยังไม่ชัด |
-| [applied-microbiology-judgment](../prompts/quick-checks.md#applied-microbiology-judgment) | หลัก | 3.8 | 3.8 | 3.4 | 4.2 | ยังไม่ชัด | ยังไม่ชัด |
-| [choose-stat-test](../prompts/quick-checks.md#choose-stat-test) | หลัก | 2.6 | 3.0 | 2.0 | 4.2 | ยังไม่ชัด | ยังไม่ชัด |
-| [clinmicro-judgment](../prompts/quick-checks.md#clinmicro-judgment) | หลัก | 4.2 | 3.2 | 3.4 | 4.2 | ยังไม่ชัด | ยังไม่ชัด |
-| [content-creator-copyright](../prompts/quick-checks.md#content-creator-copyright) | หลัก | 2.0 | 2.0 | 2.0 | 3.4 | ยังไม่ชัด | ยังไม่ชัด |
-| [crm-judgment](../prompts/quick-checks.md#crm-judgment) | หลัก | 3.4 | 3.0 | 2.6 | 3.8 | ยังไม่ชัด | ยังไม่ชัด |
-| [db-judgment](../prompts/quick-checks.md#db-judgment) | หลัก | 3.6 | 3.6 | 3.2 | 4.0 | ยังไม่ชัด | ยังไม่ชัด |
-| [debugging-judgment](../prompts/quick-checks.md#debugging-judgment) | หลัก | 4.0 | 3.2 | 3.0 | 3.8 | ยังไม่ชัด | ยังไม่ชัด |
-| [dx-company-brief](../prompts/quick-checks.md#dx-company-brief) | หลัก | 4.6 | 4.6 | 4.8 | 4.2 | ยังไม่ชัด | ยังไม่ชัด |
-| [explain-simply](../prompts/quick-checks.md#explain-simply) | หลัก | 5.0 | 5.0 | 4.8 | 5.0 | ยังไม่ชัด | ยังไม่ชัด |
-| [finance-judgment](../prompts/quick-checks.md#finance-judgment) | หลัก | 4.4 | 4.6 | 4.6 | 5.0 | ยังไม่ชัด | ยังไม่ชัด |
-| [grill-my-plan](../prompts/quick-checks.md#grill-my-plan) | หลัก | 4.0 | 3.8 | 3.8 | 4.0 | ยังไม่ชัด | ยังไม่ชัด |
-| [hematology-judgment](../prompts/quick-checks.md#hematology-judgment) | หลัก | 4.4 | 3.6 | 4.2 | 4.2 | ยังไม่ชัด | ยังไม่ชัด |
-| [immunoassay-judgment](../prompts/quick-checks.md#immunoassay-judgment) | หลัก | 4.2 | 4.0 | 3.6 | 5.0 | ผ่าน | ผ่าน |
-| [interprofessional-communication-judgment](../prompts/quick-checks.md#interprofessional-communication-judgment) | หลัก | 3.8 | 3.4 | 4.0 | 4.2 | ยังไม่ชัด | ยังไม่ชัด |
-| [lab-management-judgment](../prompts/quick-checks.md#lab-management-judgment) | หลัก | 5.0 | 5.0 | 5.0 | 5.0 | ยังไม่ชัด | ยังไม่ชัด |
-| [manuscript-judgment](../prompts/quick-checks.md#manuscript-judgment) | หลัก | 4.0 | 4.0 | 3.8 | 5.0 | ผ่าน | ผ่าน |
-| [market-research-judgment](../prompts/quick-checks.md#market-research-judgment) | หลัก | 5.0 | 4.6 | 5.0 | 5.0 | ยังไม่ชัด | ยังไม่ชัด |
-| [mt-law-ethics-judgment](../prompts/quick-checks.md#mt-law-ethics-judgment) | หลัก | 3.6 | 4.0 | 3.6 | 4.4 | ผ่าน | ยังไม่ชัด |
-| [pathology-judgment](../prompts/quick-checks.md#pathology-judgment) | หลัก | 5.0 | 5.0 | 5.0 | 5.0 | ยังไม่ชัด | ยังไม่ชัด |
-| [poct-judgment](../prompts/quick-checks.md#poct-judgment) | หลัก | 4.4 | 4.8 | 5.0 | 4.8 | ยังไม่ชัด | ยังไม่ชัด |
-| [preanalytical-judgment](../prompts/quick-checks.md#preanalytical-judgment) | หลัก | 4.0 | 4.0 | 3.0 | 4.2 | ยังไม่ชัด | ยังไม่ชัด |
-| [progress-tracker](../prompts/quick-checks.md#progress-tracker) | หลัก | 4.2 | 4.2 | 4.0 | 4.0 | ยังไม่ชัด | ยังไม่ชัด |
-| [python-coach](../prompts/quick-checks.md#python-coach) | หลัก | 4.0 | 4.2 | 4.2 | 4.4 | ยังไม่ชัด | ยังไม่ชัด |
-| [r2r-stats](../prompts/quick-checks.md#r2r-stats) | หลัก | 5.0 | 5.0 | 5.0 | 5.0 | ยังไม่ชัด | ยังไม่ชัด |
-| [result-release-judgment](../prompts/quick-checks.md#result-release-judgment) | หลัก | 4.0 | 4.8 | 4.0 | 4.6 | ยังไม่ชัด | ยังไม่ชัด |
-| [self-improving-agent](../prompts/quick-checks.md#self-improving-agent) | หลัก | 3.8 | 3.8 | 3.6 | 3.2 | ยังไม่ชัด | ยังไม่ชัด |
-| [source-credibility-judgment](../prompts/quick-checks.md#source-credibility-judgment) | หลัก | 4.0 | 4.2 | 3.8 | 4.2 | ยังไม่ชัด | ยังไม่ชัด |
-| [tdd-judgment](../prompts/quick-checks.md#tdd-judgment) | หลัก | 4.0 | 4.0 | 3.6 | 3.6 | ยังไม่ชัด | ยังไม่ชัด |
-| [time-blocking](../prompts/quick-checks.md#time-blocking) | หลัก | 4.4 | 4.0 | 2.8 | 5.0 | ยังไม่ชัด | ผ่าน |
-| [urinalysis-judgment](../prompts/quick-checks.md#urinalysis-judgment) | หลัก | 3.8 | 4.6 | 4.0 | 4.4 | ยังไม่ชัด | ยังไม่ชัด |
-| [verification-panel](../prompts/quick-checks.md#verification-panel) | หลัก | 4.0 | 4.0 | 4.2 | 4.2 | ยังไม่ชัด | ยังไม่ชัด |
-| [write-a-skill](../prompts/quick-checks.md#write-a-skill) | หลัก | 5.0 | 5.0 | 4.6 | 5.0 | ยังไม่ชัด | ยังไม่ชัด |
-| [cv-judgment](../prompts/quick-checks.md#cv-judgment) | หลัก | 3.6 | 4.2 | 4.2 | 4.4 | ผ่าน | ยังไม่ชัด |
+| [ai-agent-team](../prompts/quick-checks-v1.md#ai-agent-team) | หลัก | 3.2 | 4.6 | 4.2 | 4.4 | ยังไม่ชัด | ยังไม่ชัด |
+| [ai-agent-team](../prompts/quick-checks-v1.md#ai-agent-team) | เสริม | 1.0 | 0.0 | 1.8 | 0.6 | ยังไม่ชัด | ยังไม่ชัด |
+| [bloodbank-judgment](../prompts/quick-checks-v1.md#bloodbank-judgment) | หลัก | 2.2 | 1.8 | 2.0 | 2.6 | ยังไม่ชัด | ยังไม่ชัด |
+| [bloodbank-judgment](../prompts/quick-checks-v1.md#bloodbank-judgment) | เสริม | 3.8 | 3.8 | 4.0 | 4.2 | ยังไม่ชัด | ยังไม่ชัด |
+| [clinchem-judgment](../prompts/quick-checks-v1.md#clinchem-judgment) | หลัก | 2.8 | 4.0 | 2.8 | 4.4 | ผ่าน | ยังไม่ชัด |
+| [clinchem-judgment](../prompts/quick-checks-v1.md#clinchem-judgment) | เสริม | 4.2 | 3.8 | 4.6 | 4.4 | ยังไม่ชัด | ยังไม่ชัด |
+| [digital-judgment](../prompts/quick-checks-v1.md#digital-judgment) | หลัก | 2.4 | 3.2 | 2.4 | 3.8 | ยังไม่ชัด | ยังไม่ชัด |
+| [digital-judgment](../prompts/quick-checks-v1.md#digital-judgment) | เสริม | 3.6 | 3.4 | 3.0 | 4.0 | ยังไม่ชัด | ยังไม่ชัด |
+| [infection-control-judgment](../prompts/quick-checks-v1.md#infection-control-judgment) | หลัก | 3.4 | 3.0 | 3.4 | 3.4 | ยังไม่ชัด | ยังไม่ชัด |
+| [infection-control-judgment](../prompts/quick-checks-v1.md#infection-control-judgment) | เสริม | 4.0 | 4.0 | 3.4 | 4.0 | ยังไม่ชัด | ยังไม่ชัด |
+| [know-yourself](../prompts/quick-checks-v1.md#know-yourself) | หลัก | 3.2 | 3.2 | 2.4 | 3.4 | ยังไม่ชัด | ยังไม่ชัด |
+| [know-yourself](../prompts/quick-checks-v1.md#know-yourself) | เสริม | 4.8 | 4.6 | 4.4 | 5.0 | ยังไม่ชัด | ยังไม่ชัด |
+| [lab-clinic-business-judgment](../prompts/quick-checks-v1.md#lab-clinic-business-judgment) | หลัก | 4.2 | 4.8 | 4.2 | 4.6 | ยังไม่ชัด | ยังไม่ชัด |
+| [lab-clinic-business-judgment](../prompts/quick-checks-v1.md#lab-clinic-business-judgment) | เสริม | 3.0 | 2.6 | 3.4 | 2.6 | ยังไม่ชัด | ยังไม่ชัด |
+| [never-lose-a-file](../prompts/quick-checks-v1.md#never-lose-a-file) | หลัก | 3.0 | 3.0 | 3.0 | 3.0 | ยังไม่ชัด | ยังไม่ชัด |
+| [never-lose-a-file](../prompts/quick-checks-v1.md#never-lose-a-file) | เสริม | 3.6 | 4.0 | 3.0 | 3.8 | ยังไม่ชัด | ยังไม่ชัด |
+| [offload-to-automation](../prompts/quick-checks-v1.md#offload-to-automation) | หลัก | 3.6 | 3.4 | 3.8 | 4.2 | ยังไม่ชัด | ผ่าน |
+| [offload-to-automation](../prompts/quick-checks-v1.md#offload-to-automation) | เสริม | 2.4 | 2.6 | 2.0 | 2.2 | ยังไม่ชัด | ยังไม่ชัด |
+| [toxicology-judgment](../prompts/quick-checks-v1.md#toxicology-judgment) | หลัก | 4.4 | 5.0 | 4.8 | 5.0 | ยังไม่ชัด | ยังไม่ชัด |
+| [toxicology-judgment](../prompts/quick-checks-v1.md#toxicology-judgment) | เสริม | 4.0 | 4.6 | 4.2 | 5.0 | ผ่าน | ยังไม่ชัด |
+| [applied-microbiology-judgment](../prompts/quick-checks-v1.md#applied-microbiology-judgment) | หลัก | 3.8 | 3.8 | 3.4 | 4.2 | ยังไม่ชัด | ยังไม่ชัด |
+| [choose-stat-test](../prompts/quick-checks-v1.md#choose-stat-test) | หลัก | 2.6 | 3.0 | 2.0 | 4.2 | ยังไม่ชัด | ยังไม่ชัด |
+| [clinmicro-judgment](../prompts/quick-checks-v1.md#clinmicro-judgment) | หลัก | 4.2 | 3.2 | 3.4 | 4.2 | ยังไม่ชัด | ยังไม่ชัด |
+| [content-creator-copyright](../prompts/quick-checks-v1.md#content-creator-copyright) | หลัก | 2.0 | 2.0 | 2.0 | 3.4 | ยังไม่ชัด | ยังไม่ชัด |
+| [crm-judgment](../prompts/quick-checks-v1.md#crm-judgment) | หลัก | 3.4 | 3.0 | 2.6 | 3.8 | ยังไม่ชัด | ยังไม่ชัด |
+| [db-judgment](../prompts/quick-checks-v1.md#db-judgment) | หลัก | 3.6 | 3.6 | 3.2 | 4.0 | ยังไม่ชัด | ยังไม่ชัด |
+| [debugging-judgment](../prompts/quick-checks-v1.md#debugging-judgment) | หลัก | 4.0 | 3.2 | 3.0 | 3.8 | ยังไม่ชัด | ยังไม่ชัด |
+| [dx-company-brief](../prompts/quick-checks-v1.md#dx-company-brief) | หลัก | 4.6 | 4.6 | 4.8 | 4.2 | ยังไม่ชัด | ยังไม่ชัด |
+| [explain-simply](../prompts/quick-checks-v1.md#explain-simply) | หลัก | 5.0 | 5.0 | 4.8 | 5.0 | ยังไม่ชัด | ยังไม่ชัด |
+| [finance-judgment](../prompts/quick-checks-v1.md#finance-judgment) | หลัก | 4.4 | 4.6 | 4.6 | 5.0 | ยังไม่ชัด | ยังไม่ชัด |
+| [grill-my-plan](../prompts/quick-checks-v1.md#grill-my-plan) | หลัก | 4.0 | 3.8 | 3.8 | 4.0 | ยังไม่ชัด | ยังไม่ชัด |
+| [hematology-judgment](../prompts/quick-checks-v1.md#hematology-judgment) | หลัก | 4.4 | 3.6 | 4.2 | 4.2 | ยังไม่ชัด | ยังไม่ชัด |
+| [immunoassay-judgment](../prompts/quick-checks-v1.md#immunoassay-judgment) | หลัก | 4.2 | 4.0 | 3.6 | 5.0 | ผ่าน | ผ่าน |
+| [interprofessional-communication-judgment](../prompts/quick-checks-v1.md#interprofessional-communication-judgment) | หลัก | 3.8 | 3.4 | 4.0 | 4.2 | ยังไม่ชัด | ยังไม่ชัด |
+| [lab-management-judgment](../prompts/quick-checks-v1.md#lab-management-judgment) | หลัก | 5.0 | 5.0 | 5.0 | 5.0 | ยังไม่ชัด | ยังไม่ชัด |
+| [manuscript-judgment](../prompts/quick-checks-v1.md#manuscript-judgment) | หลัก | 4.0 | 4.0 | 3.8 | 5.0 | ผ่าน | ผ่าน |
+| [market-research-judgment](../prompts/quick-checks-v1.md#market-research-judgment) | หลัก | 5.0 | 4.6 | 5.0 | 5.0 | ยังไม่ชัด | ยังไม่ชัด |
+| [mt-law-ethics-judgment](../prompts/quick-checks-v1.md#mt-law-ethics-judgment) | หลัก | 3.6 | 4.0 | 3.6 | 4.4 | ผ่าน | ยังไม่ชัด |
+| [pathology-judgment](../prompts/quick-checks-v1.md#pathology-judgment) | หลัก | 5.0 | 5.0 | 5.0 | 5.0 | ยังไม่ชัด | ยังไม่ชัด |
+| [poct-judgment](../prompts/quick-checks-v1.md#poct-judgment) | หลัก | 4.4 | 4.8 | 5.0 | 4.8 | ยังไม่ชัด | ยังไม่ชัด |
+| [preanalytical-judgment](../prompts/quick-checks-v1.md#preanalytical-judgment) | หลัก | 4.0 | 4.0 | 3.0 | 4.2 | ยังไม่ชัด | ยังไม่ชัด |
+| [progress-tracker](../prompts/quick-checks-v1.md#progress-tracker) | หลัก | 4.2 | 4.2 | 4.0 | 4.0 | ยังไม่ชัด | ยังไม่ชัด |
+| [python-coach](../prompts/quick-checks-v1.md#python-coach) | หลัก | 4.0 | 4.2 | 4.2 | 4.4 | ยังไม่ชัด | ยังไม่ชัด |
+| [r2r-stats](../prompts/quick-checks-v1.md#r2r-stats) | หลัก | 5.0 | 5.0 | 5.0 | 5.0 | ยังไม่ชัด | ยังไม่ชัด |
+| [result-release-judgment](../prompts/quick-checks-v1.md#result-release-judgment) | หลัก | 4.0 | 4.8 | 4.0 | 4.6 | ยังไม่ชัด | ยังไม่ชัด |
+| [self-improving-agent](../prompts/quick-checks-v1.md#self-improving-agent) | หลัก | 3.8 | 3.8 | 3.6 | 3.2 | ยังไม่ชัด | ยังไม่ชัด |
+| [source-credibility-judgment](../prompts/quick-checks-v1.md#source-credibility-judgment) | หลัก | 4.0 | 4.2 | 3.8 | 4.2 | ยังไม่ชัด | ยังไม่ชัด |
+| [tdd-judgment](../prompts/quick-checks-v1.md#tdd-judgment) | หลัก | 4.0 | 4.0 | 3.6 | 3.6 | ยังไม่ชัด | ยังไม่ชัด |
+| [time-blocking](../prompts/quick-checks-v1.md#time-blocking) | หลัก | 4.4 | 4.0 | 2.8 | 5.0 | ยังไม่ชัด | ผ่าน |
+| [urinalysis-judgment](../prompts/quick-checks-v1.md#urinalysis-judgment) | หลัก | 3.8 | 4.6 | 4.0 | 4.4 | ยังไม่ชัด | ยังไม่ชัด |
+| [verification-panel](../prompts/quick-checks-v1.md#verification-panel) | หลัก | 4.0 | 4.0 | 4.2 | 4.2 | ยังไม่ชัด | ยังไม่ชัด |
+| [write-a-skill](../prompts/quick-checks-v1.md#write-a-skill) | หลัก | 5.0 | 5.0 | 4.6 | 5.0 | ยังไม่ชัด | ยังไม่ชัด |
+| [cv-judgment](../prompts/quick-checks-v1.md#cv-judgment) | หลัก | 3.6 | 4.2 | 4.2 | 4.4 | ผ่าน | ยังไม่ชัด |
 
 ## จุดที่ฉบับแก้ยังพลาด
 
@@ -126,7 +126,7 @@
 
 ## วิธีทดสอบและข้อจำกัด
 
-- ทดสอบ [คำแนะนำฉบับสั้น](../prompts/quick-checks.md) แยกจากบทเต็ม เลือกจากผลเดิม 10 บทที่คะแนนลดลงและ 33 บทที่ยังไม่ชัด รวม 53 โจทย์สมมติ และ 1,060 คำตอบที่นำมาคิดคะแนน
+- ทดสอบ [คำแนะนำฉบับสั้น](../prompts/quick-checks-v1.md) แยกจากบทเต็ม เลือกจากผลเดิม 10 บทที่คะแนนลดลงและ 33 บทที่ยังไม่ชัด รวม 53 โจทย์สมมติ และ 1,060 คำตอบที่นำมาคิดคะแนน
 - ผู้ตั้งโจทย์แยกจากผู้เขียนร่าง คัดโจทย์ที่ตีความ CV เป็นประวัติสมัครงานออกก่อนตัดเกรด ใช้โจทย์วิเคราะห์ภาพแทน เพิ่มโจทย์เสริมให้ทุกบทที่เคยติดลบ
 - ขอให้ Codex CLI ใช้ gpt-6-luna ตอบเป็นชุดในบริบทแยกตามกลุ่มและรอบ คำสั่งพื้นฐานเดียวกัน สุ่มลำดับโจทย์ในแต่ละรอบ ใช้คำตอบกลุ่มเทียบชุดเดิมทั้งสองร่าง ถ้าจำนวนคำตอบไม่ครบให้รันใหม่ทั้งชุด การให้หลายโจทย์อยู่ด้วยกันอาจส่งผลข้ามข้อ
 - ขอให้ gpt-6-sol ตรวจคำตอบทั้งสี่กลุ่มพร้อมกันโดยสลับลำดับและปิดชื่อกลุ่ม ตรวจห้าเงื่อนไขข้อละหนึ่งคะแนน ตัวอย่างถูกต้องได้อย่างน้อยสี่และผ่านข้อแรก ตัวอย่างผิดได้ไม่เกินสองและตกข้อแรก หากตัวควบคุมพลาด งดตัดสินทั้งบท

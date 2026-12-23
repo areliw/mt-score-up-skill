@@ -148,9 +148,10 @@ details:first-of-type{border-top:0}
 <div><p class="eyebrow">สำหรับนักเทคนิคการแพทย์</p>
 <h1>คลังสกิลและผลทดสอบ</h1>
 <p class="description">ค้นหาสกิลตามงานที่ทำ แล้วเปิดดูว่า AI ตอบโจทย์จำลองได้ต่างกันแค่ไหนเมื่อใช้สกิลนั้น</p>
-<a class="start" href="https://github.com/areliw/mt-score-up-skill#ให้-ai-ดึงสกิลจาก-github">นำสกิลไปใช้กับ AI ↗</a></div>
+<a class="start" href="https://github.com/areliw/mt-score-up-skill#ให้-ai-ดึงสกิลจาก-github">นำสกิลไปใช้กับ AI ↗</a>
+<br><a class="start" href="https://github.com/areliw/mt-score-up-skill/blob/main/eval/quick-checks.md">ดูผลทดสอบฉบับสั้น 43 บท ↗</a></div>
 <section aria-labelledby="chartHeading" class="chart">
-<div class="flex"><h2 id="chartHeading">ผล A/B รายสกิล</h2><span class="mini" id="inventory"></span></div>
+<div class="flex"><h2 id="chartHeading">ผล A/B เดิมรายสกิล</h2><span class="mini" id="inventory"></span></div>
 <div class="rail" id="bar" aria-hidden="true"></div>
 <div id="effects" role="group" aria-label="กรองตามผลทดสอบเดิม"></div>
 </section></header>

@@ -4,6 +4,10 @@ Distilled from 3 A/B rounds + an improve loop + a controlled before/after experi
 Two halves: **how to improve a skill**, and the harder half — **how to tell whether the
 improvement was real or just noise.**
 
+## Before spending another evaluation batch
+
+Start with the [paired decision report](skill-value.md). Run `python scripts/check_skill_value.py` from the repository root to reproduce it offline. Identify a real failure, the cost of that failure, and which evidence would change the decision to [keep, merge, separate, create or retire](../docs/skill-registry-spec.md#skill-value) a skill. If only the last decimal changes, check whether the action changes too. Keep existing safety gates in force.
+
 ## Part 1 — The recipe (lift a weak/low skill toward tie-or-better)
 
 Diagnose first — *why* is it low? Then apply the matching fix. (Evidence = where it worked in

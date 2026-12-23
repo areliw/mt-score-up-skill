@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 TRIAL = ROOT / "eval" / "quick-checks.json"
 REPORT = TRIAL.with_suffix(".md")
-NOTES = ROOT / "prompts" / "quick-checks.md"
+NOTES = ROOT / "prompts" / "quick-checks-v1.md"
 ARMS = "PCST"
 N = 5
 LABELS = ("ผ่าน", "ยังไม่ชัด", "ลดลง", "ตรวจไม่ได้")
@@ -141,7 +141,7 @@ def report(data):
             scores = row["scores"]
             marks = [f"{sum(map(grade, scores[a])) / N:.1f}" for a in ARMS]
             which = "เสริม" if row["panel"] == "challenge" else "หลัก"
-            details.append(f"| [{slug}](../prompts/quick-checks.md#{slug}) | {which} | "
+            details.append(f"| [{slug}](../prompts/quick-checks-v1.md#{slug}) | {which} | "
                            + " | ".join(marks)
                            + f" | {compare(scores, 'P')} | {compare(scores, 'C')} |")
     n = len(grouped)
@@ -197,7 +197,7 @@ def report(data):
         "| บท | โจทย์ | เกณฑ์ที่ยังทำได้ไม่ครบ | รอบที่พลาด |", "|---|---|---|---:|",
         *gaps, "",
         "## วิธีทดสอบและข้อจำกัด", "",
-        f"- ทดสอบ [คำแนะนำฉบับสั้น](../prompts/quick-checks.md) แยกจากบทเต็ม เลือกจากผลเดิม "
+        f"- ทดสอบ [คำแนะนำฉบับสั้น](../prompts/quick-checks-v1.md) แยกจากบทเต็ม เลือกจากผลเดิม "
         f"10 บทที่คะแนนลดลงและ 33 บทที่ยังไม่ชัด รวม {len(details)} โจทย์สมมติ "
         f"และ {len(details) * N * len(ARMS):,} คำตอบที่นำมาคิดคะแนน",
         "- ผู้ตั้งโจทย์แยกจากผู้เขียนร่าง คัดโจทย์ที่ตีความ CV เป็นประวัติสมัครงานออกก่อนตัดเกรด "

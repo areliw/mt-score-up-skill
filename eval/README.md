@@ -10,6 +10,7 @@ Read the threats to validity before trusting any single number.
 
 | file | what it answers |
 |---|---|
+| [`skill-value.md`](skill-value.md) | Which primary decisions improved or regressed against plain AI and a short reminder? |
 | [`METHOD.md`](METHOD.md) | how we tested it (4 layers) + threats to validity |
 | [`RESULTS.md`](RESULTS.md) | **the honest verdict** — what helped, what didn't, what could hurt |
 | [`ab-scorecard.md`](ab-scorecard.md) | all 53 skills graded: rescued / better / tie / style-cost / no-rescue / regression |
